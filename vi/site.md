@@ -85,7 +85,7 @@ Khuyến nghị hơn dùng CookieCloud đồng bộ hàng loạt Cookie trong tr
 2. Trong MoviePilot tại `Cài đặt -> Trang nguồn` bảo trì tốt các tham số liên quan và bật đồng bộ CookieCloud, trong đó máy chủ CookieCloud có thể dùng dịch vụ tại máy hoặc dịch vụ từ xa, giữ nhất quán với địa chỉ trong tiện ích trình duyệt là được.
 3. Trong `Cài đặt -> Dịch vụ` chạy một lần dịch vụ `Đồng bộ trang nguồn CookieCloud`, lúc này sẽ tự động thêm trang nguồn, sinh liên kết RSS trang nguồn và biểu tượng trang nguồn.
 
-Trang nguồn thuần âm nhạc cần thêm thủ công, CookieCloud không tự động dò tìm hay kết nối; trang đã ngừng dùng cũng không vì đồng bộ mà bật lại. Sau khi tắt [tính năng âm nhạc](/music#开启或关闭音乐), hệ thống mặc định ngừng truy cập trang nguồn thuần âm nhạc, thông tin đăng nhập và cấu hình đã lưu sẽ được giữ lại; nếu cần tiếp tục điểm danh và làm mới trạng thái tài khoản, có thể bật "Giữ truy cập trang nguồn sau khi tắt âm nhạc". Trang hỗn hợp kiêm tài nguyên phim vẫn dùng được cho nghiệp vụ phim.
+Trang nguồn thuần âm nhạc cần thêm thủ công, CookieCloud không tự động dò tìm hay kết nối; trang đã ngừng dùng cũng không vì đồng bộ mà bật lại. Sau khi tắt [tính năng âm nhạc](/vi/music), hệ thống mặc định ngừng truy cập trang nguồn thuần âm nhạc, thông tin đăng nhập và cấu hình đã lưu sẽ được giữ lại; nếu cần tiếp tục điểm danh và làm mới trạng thái tài khoản, có thể bật "Giữ truy cập trang nguồn sau khi tắt âm nhạc". Trang hỗn hợp kiêm tài nguyên phim vẫn dùng được cho nghiệp vụ phim.
 
 # Cập nhật Cookie trang nguồn
 

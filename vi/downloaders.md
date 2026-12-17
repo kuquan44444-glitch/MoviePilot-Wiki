@@ -76,4 +76,4 @@ Các hành động bắt đầu, tạm dừng, xóa, kiểm chứng, di chuyển
 | Có nhiều trình tải, tác vụ đi sang máy khác | Phiên bản mặc định, mục chỉ định của đăng ký theo dõi/quy trình và tùy chọn tải lần này |
 | Sắp xếp thành công nhưng không seed tiếp được | Có dùng di chuyển, viết lại tập tin nguồn, hoặc đường dẫn trình tải hết hiệu lực không |
 
-Đọc tiếp: [Tải xuống](/vi/download), [Sắp xếp tập tin](/reorganize), [Máy chủ media](/vi/mediaserver).
+Đọc tiếp: [Tải xuống](/vi/download), [Sắp xếp tập tin](/vi/reorganize), [Máy chủ media](/vi/mediaserver).

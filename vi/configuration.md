@@ -91,7 +91,7 @@ Có thể do reverse proxy lớp ngoài quản lý HTTPS, cũng có thể cấu 
 | `AUTO_ISSUE_CERT` | Công tắc tự động cấp chứng chỉ, khi bật cần chuẩn bị xác minh DNS |
 | `DNS_PROVIDER` / `ACME_ENV_*` | Nhà cung cấp DNS acme.sh và tham số ủy quyền của nó |
 
-Chứng chỉ thủ công dùng `/config/certs/latest/fullchain.pem` và `privkey.pem`. Năng lực xin chứng chỉ chỉ giải quyết chứng chỉ và lắng nghe, không thay thế phân giải tên miền, chuyển tiếp cổng hoặc kiểm soát truy cập. Yêu cầu reverse proxy, phản hồi trực tuyến và khóa truy cập xem [Tên miền và reverse proxy](/reverse-proxy).
+Chứng chỉ thủ công dùng `/config/certs/latest/fullchain.pem` và `privkey.pem`. Năng lực xin chứng chỉ chỉ giải quyết chứng chỉ và lắng nghe, không thay thế phân giải tên miền, chuyển tiếp cổng hoặc kiểm soát truy cập. Yêu cầu reverse proxy, phản hồi trực tuyến và khóa truy cập xem [Tên miền và reverse proxy](/vi/reverse-proxy).
 
 # Tập tin cấu hình
 
@@ -124,7 +124,7 @@ Tham số danh sách hoặc từ điển dùng JSON hợp lệ. Đừng công kh
 | Lối vào | Nội dung thường gặp |
 | --- | --- |
 | `Cài đặt → Hệ thống` | Nhóm cơ bản, nâng cao, mạng, tìm kiếm, đăng ký theo dõi, trang nguồn, trợ lý thông minh và phòng thí nghiệm... |
-| `Cài đặt → Cài đặt nâng cao → Media` | Công tắc tổng [tính năng âm nhạc](/music#开启或关闭音乐), mặc định bật; khi tắt ẩn tính năng và cài đặt âm nhạc, dừng nhánh âm nhạc nền, giữ riêng truy cập trang âm nhạc được |
+| `Cài đặt → Cài đặt nâng cao → Media` | Công tắc tổng [tính năng âm nhạc](/vi/music), mặc định bật; khi tắt ẩn tính năng và cài đặt âm nhạc, dừng nhánh âm nhạc nền, giữ riêng truy cập trang âm nhạc được |
 | `Cài đặt → Kết nối` | Trình tải và máy chủ media |
 | `Cài đặt → Thư mục` | Lưu trữ, thư mục nguồn và đích, sắp xếp, lấy thông tin phim và phân loại tự động |
 | `Cài đặt → Thông báo` | Kênh thông báo, loại tin nhắn và phạm vi gửi |
@@ -136,7 +136,7 @@ Nhóm cụ thể điều chỉnh theo frontend tương thích, tên lấy phiên
 
 ## Cấu hình cơ bản
 
-`APP_DOMAIN` là địa chỉ gốc tên miền người dùng truy cập thực tế; `API_V1_STR` mặc định `/api/v1`, thường không cần sửa; `FRONTEND_PATH` do quy trình cài đặt image hoặc CLI quản lý. Khác biệt quản trị viên, người dùng thường và API Key xem [Người dùng và bảo mật](/security).
+`APP_DOMAIN` là địa chỉ gốc tên miền người dùng truy cập thực tế; `API_V1_STR` mặc định `/api/v1`, thường không cần sửa; `FRONTEND_PATH` do quy trình cài đặt image hoặc CLI quản lý. Khác biệt quản trị viên, người dùng thường và API Key xem [Người dùng và bảo mật](/vi/security).
 
 ## Mạng & proxy
 
@@ -150,15 +150,15 @@ Nhóm cụ thể điều chỉnh theo frontend tương thích, tên lấy phiên
 - `AUTO_UPDATE_RESOURCE`: kiểm soát độc lập kiểm tra tài nguyên trang nguồn; cài tài nguyên vẫn cần xác nhận và áp dụng khi khởi động lại.
 - `MOVIEPILOT_UPDATE_DEV`: công tắc chế độ phát triển độc lập; Docker khởi động theo dõi nhánh phát triển, CLI tại máy ảnh hưởng chế độ mặc định của `update` thủ công.
 
-Khởi động lại thông thường, nâng cấp ổn định và dựng lại image giải thích riêng trong [Nâng cấp](/upgrade). Chuyển đổi tương thích giá trị cũ `dev/release` không làm cách điền hiện tại được.
+Khởi động lại thông thường, nâng cấp ổn định và dựng lại image giải thích riêng trong [Nâng cấp](/vi/upgrade). Chuyển đổi tương thích giá trị cũ `dev/release` không làm cách điền hiện tại được.
 
 ## Bộ nhớ đệm
 
-Mặc định `CACHE_BACKEND_TYPE=cachetools`. Redis kết nối qua `CACHE_BACKEND_URL`, không thay thế cơ sở dữ liệu chính. Bộ nhớ đệm hình ảnh, gói và tập tin tạm còn cấu hình dung lượng hoặc giữ lại riêng, xem [Cơ sở dữ liệu và bộ nhớ đệm](/database) và [Vận hành](/operations).
+Mặc định `CACHE_BACKEND_TYPE=cachetools`. Redis kết nối qua `CACHE_BACKEND_URL`, không thay thế cơ sở dữ liệu chính. Bộ nhớ đệm hình ảnh, gói và tập tin tạm còn cấu hình dung lượng hoặc giữ lại riêng, xem [Cơ sở dữ liệu và bộ nhớ đệm](/vi/database) và [Vận hành](/vi/operations).
 
 ## Cấu hình cơ sở dữ liệu
 
-Mặc định SQLite; dùng PostgreSQL cấu hình `DB_TYPE` và `DB_POSTGRESQL_*`. Chuyển kết nối không di chuyển dữ liệu cũ, đừng sửa thủ công `alembic_version` vòng qua di chuyển cấu trúc. Ranh giới triển khai và di chuyển xem [Cơ sở dữ liệu và bộ nhớ đệm](/database), cấu hình sao lưu tự động xem [Sao lưu và khôi phục](/backup).
+Mặc định SQLite; dùng PostgreSQL cấu hình `DB_TYPE` và `DB_POSTGRESQL_*`. Chuyển kết nối không di chuyển dữ liệu cũ, đừng sửa thủ công `alembic_version` vòng qua di chuyển cấu trúc. Ranh giới triển khai và di chuyển xem [Cơ sở dữ liệu và bộ nhớ đệm](/vi/database), cấu hình sao lưu tự động xem [Sao lưu và khôi phục](/vi/backup).
 
 ## Cấu hình xác thực bảo mật
 
@@ -166,11 +166,11 @@ Mặc định SQLite; dùng PostgreSQL cấu hình `DB_TYPE` và `DB_POSTGRESQL_
 
 ## Cấu hình nhật ký
 
-Cấp nhật ký, dung lượng luân chuyển và số bản giữ do `LOG_LEVEL`, `LOG_MAX_FILE_SIZE`, `LOG_BACKUP_COUNT`... kiểm soát. Định dạng nhật ký và mục tương thích ghi bất đồng bộ xem [Chỉ mục mục cấu hình](/configuration-reference), đọc và che thông tin nhạy cảm xem [Vận hành](/operations).
+Cấp nhật ký, dung lượng luân chuyển và số bản giữ do `LOG_LEVEL`, `LOG_MAX_FILE_SIZE`, `LOG_BACKUP_COUNT`... kiểm soát. Định dạng nhật ký và mục tương thích ghi bất đồng bộ xem [Chỉ mục mục cấu hình](/configuration-reference), đọc và che thông tin nhạy cảm xem [Vận hành](/vi/operations).
 
 ## Bảo mật
 
-Cấu hình tên miền proxy hình ảnh và cho qua mạng riêng ảnh hưởng phòng hộ SSRF; chỉ cấu hình cho nguồn cần rõ ràng, không dùng cách ký tự đại diện loại trừ mọi kiểm tra. Phạm vi dữ liệu mã plugin, khóa MCP và đính kèm AI xem [Người dùng và bảo mật](/security).
+Cấu hình tên miền proxy hình ảnh và cho qua mạng riêng ảnh hưởng phòng hộ SSRF; chỉ cấu hình cho nguồn cần rõ ràng, không dùng cách ký tự đại diện loại trừ mọi kiểm tra. Phạm vi dữ liệu mã plugin, khóa MCP và đính kèm AI xem [Người dùng và bảo mật](/vi/security).
 
 ## Trợ lý thông minh
 
@@ -186,7 +186,7 @@ Tình huống sử dụng và giải thích kênh xem [Trợ lý thông minh](/a
 
 ## Sắp xếp media
 
-Trang thư mục duy trì nguồn, đích, cách giám sát, cách sắp xếp và chế độ ghi đè. `MOVIE_RENAME_FORMAT`, `TV_RENAME_FORMAT`, `MUSIC_RENAME_FORMAT` ảnh hưởng đặt tên; luồng sắp xếp, hết thời gian nhiệm vụ, thử lại khi thất bại có tham số độc lập khác. Xem trước rồi thực thi, xem [Thư mục và đường dẫn](/vi/directories), [Sắp xếp tập tin](/reorganize).
+Trang thư mục duy trì nguồn, đích, cách giám sát, cách sắp xếp và chế độ ghi đè. `MOVIE_RENAME_FORMAT`, `TV_RENAME_FORMAT`, `MUSIC_RENAME_FORMAT` ảnh hưởng đặt tên; luồng sắp xếp, hết thời gian nhiệm vụ, thử lại khi thất bại có tham số độc lập khác. Xem trước rồi thực thi, xem [Thư mục và đường dẫn](/vi/directories), [Sắp xếp tập tin](/vi/reorganize).
 
 ## Nhận diện media
 
@@ -218,23 +218,23 @@ ID nhiệm vụ lấy danh sách điều phối hiện tại làm chuẩn, xem q
 
 ## Plugin
 
-Chợ plugin và cấu hình từng plugin duy trì riêng. `PLUGIN_INSTALL_FROM_RELEASE`, `PLUGIN_RELEASE_TIMEOUT`, `PLUGIN_AUTO_RELOAD`... kiểm soát hành vi cài đặt máy chủ và phát triển; yêu cầu phụ thuộc và tương thích V3 xem [Plugin](/plugin), [Phát triển plugin](/plugindev).
+Chợ plugin và cấu hình từng plugin duy trì riêng. `PLUGIN_INSTALL_FROM_RELEASE`, `PLUGIN_RELEASE_TIMEOUT`, `PLUGIN_AUTO_RELOAD`... kiểm soát hành vi cài đặt máy chủ và phát triển; yêu cầu phụ thuộc và tương thích V3 xem [Plugin](/vi/plugin), [Phát triển plugin](/vi/plugindev).
 
 ## Chia sẻ
 
-Thống kê sử dụng, thống kê plugin, đăng ký theo dõi và chia sẻ quy trình có công tắc riêng. Trước khi bật tìm hiểu phạm vi gửi, không chia sẻ thông tin đăng nhập, RSS riêng tư hoặc quy trình chưa che thông tin nhạy cảm. Trách nhiệm dịch vụ trung tâm xem [Bản đồ dự án và tính năng](/projects).
+Thống kê sử dụng, thống kê plugin, đăng ký theo dõi và chia sẻ quy trình có công tắc riêng. Trước khi bật tìm hiểu phạm vi gửi, không chia sẻ thông tin đăng nhập, RSS riêng tư hoặc quy trình chưa che thông tin nhạy cảm. Trách nhiệm dịch vụ trung tâm xem [Bản đồ dự án và tính năng](/vi/projects).
 
 ## Ổ đĩa đám mây
 
-Ổ đĩa đám mây Alibaba, 115 và lưu trữ gộp hoàn thành ủy quyền và kiểm chứng truy cập ở trang thư mục trước. Định danh nền tảng mở chương trình chính không phải thông tin đăng nhập của chính người dùng; đừng chỉ sửa định danh toàn cục thay thế ủy quyền tài khoản thực tế. Xem [Lưu trữ và quản lý tập tin](/storage).
+Ổ đĩa đám mây Alibaba, 115 và lưu trữ gộp hoàn thành ủy quyền và kiểm chứng truy cập ở trang thư mục trước. Định danh nền tảng mở chương trình chính không phải thông tin đăng nhập của chính người dùng; đừng chỉ sửa định danh toàn cục thay thế ủy quyền tài khoản thực tế. Xem [Lưu trữ và quản lý tập tin](/vi/storage).
 
 ## Cá nhân hóa
 
-Cài đặt giao diện, hình nền, màu chính... nằm trong phạm vi áp dụng người dùng hoặc ứng dụng khách, mục điều chỉnh được của App và web thông thường cũng khác. Xác nhận đang điều chỉnh tài khoản hiện tại và lối vào hiện tại trước, xem [iOS và PWA](/mobile) và [Phong cách giao diện](/themedev).
+Cài đặt giao diện, hình nền, màu chính... nằm trong phạm vi áp dụng người dùng hoặc ứng dụng khách, mục điều chỉnh được của App và web thông thường cũng khác. Xác nhận đang điều chỉnh tài khoản hiện tại và lối vào hiện tại trước, xem [iOS và PWA](/vi/mobile) và [Phong cách giao diện](/vi/themedev).
 
 ## Hiệu năng
 
-`RUST_ACCEL`, `BIG_MEMORY_MODE`, dò mã hóa và đồng thời nền ảnh hưởng khâu khác nhau. Xem tải và nút thắt trước, rồi điều chỉnh từng mục; đừng qua nâng `API_WORKERS` tăng số tiến trình nền của phiên bản đầy đủ tính năng. Xem [Vận hành](/operations).
+`RUST_ACCEL`, `BIG_MEMORY_MODE`, dò mã hóa và đồng thời nền ảnh hưởng khâu khác nhau. Xem tải và nút thắt trước, rồi điều chỉnh từng mục; đừng qua nâng `API_WORKERS` tăng số tiến trình nền của phiên bản đầy đủ tính năng. Xem [Vận hành](/vi/operations).
 
 ## Dọn dữ liệu
 
@@ -246,7 +246,7 @@ Sau khi bật dọn dữ liệu hẹn giờ, vòng đăng ký theo dõi sinh t�
 - `DATA_CLEANUP_SUBSCRIBE_ACTIVITY_DAYS` mặc định giữ vòng trạng thái cuối khác 90 ngày.
 
 Một mục đặt `0` tắt dọn theo thời gian của loại vòng đó. Vòng đang tiến hành, chờ thử lại và sự kiện vòng đời đăng ký sẽ giữ.
-Khi cần giải phóng không gian đĩa cơ sở dữ liệu chính SQLite chiếm, có thể sắp xếp nén khi dừng máy. Xem [Cơ sở dữ liệu và bộ nhớ đệm](/database#sqlite).
+Khi cần giải phóng không gian đĩa cơ sở dữ liệu chính SQLite chiếm, có thể sắp xếp nén khi dừng máy. Xem [Cơ sở dữ liệu và bộ nhớ đệm](/vi/database#sqlite).
 
 # Bảng đối chiếu mục cài đặt và biến
 
@@ -261,11 +261,11 @@ Chỉ mục không hiển thị giá trị chạy thật. Quản lý bên ngoài
 
 # Cài Redis
 
-Triển khai lần đầu không bắt buộc. Khi cần bộ nhớ đệm bên ngoài, đặt xác thực, mạng, lưu bền vững và URL kết nối theo [Cơ sở dữ liệu và bộ nhớ đệm](/database); triển khai tổ hợp đầy đủ xem [Hướng dẫn cài đặt](/vi/install). Đừng phán đoán nhầm `PING` ẩn danh của Redis có mật khẩu thất bại là dịch vụ chưa khởi động.
+Triển khai lần đầu không bắt buộc. Khi cần bộ nhớ đệm bên ngoài, đặt xác thực, mạng, lưu bền vững và URL kết nối theo [Cơ sở dữ liệu và bộ nhớ đệm](/vi/database); triển khai tổ hợp đầy đủ xem [Hướng dẫn cài đặt](/vi/install). Đừng phán đoán nhầm `PING` ẩn danh của Redis có mật khẩu thất bại là dịch vụ chưa khởi động.
 
 # Cài Postgresql
 
-Triển khai lần đầu không bắt buộc. Khác biệt triển khai mới và thư mục phiên bản xem [Cơ sở dữ liệu và bộ nhớ đệm](/database); trước di chuyển dùng [Sao lưu và khôi phục](/backup) tạo sao lưu nhất quán, không sao chép revision cố định cũ hoặc script xóa bảng.
+Triển khai lần đầu không bắt buộc. Khác biệt triển khai mới và thư mục phiên bản xem [Cơ sở dữ liệu và bộ nhớ đệm](/vi/database); trước di chuyển dùng [Sao lưu và khôi phục](/vi/backup) tạo sao lưu nhất quán, không sao chép revision cố định cũ hoặc script xóa bảng.
 
 # Đường dẫn dịch vụ đối ngoại
 
@@ -275,4 +275,4 @@ Triển khai lần đầu không bắt buộc. Khác biệt triển khai mới v
 - Webhook: `/api/v1/webhook?token=<API_TOKEN>&source=<tên-cấu-hình>`.
 - HTTP MCP: `/api/v1/mcp`, ưu tiên dùng đầu yêu cầu `X-API-KEY`.
 
-Kênh thông báo khác nhau không nhất định đều dùng cùng gọi ngược HTTP. Xác thực đầy đủ và phạm vi áp dụng xem [Tích hợp bên ngoài](/vi/integrations), [Thông báo](/notification), [MCP](/mcp).
+Kênh thông báo khác nhau không nhất định đều dùng cùng gọi ngược HTTP. Xác thực đầy đủ và phạm vi áp dụng xem [Tích hợp bên ngoài](/vi/integrations), [Thông báo](/vi/notification), [MCP](/vi/mcp).

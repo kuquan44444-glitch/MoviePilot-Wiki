@@ -39,16 +39,61 @@ Giữ nguyên: tên riêng, lệnh, biến cấu hình, placeholder, đường d
 | [mediaserver.md](mediaserver.md) | Máy chủ media: kết nối, đồng bộ tồn kho, làm mới, phát, âm nhạc |
 | [integrations.md](integrations.md) | Tích hợp bên ngoài: Seerr, Webhook, OCR, MoviePilot-Server/AppPush, API |
 
+## Đã dịch thêm — checkpoint 3 (2026-12-17)
+
+Ưu tiên cấu hình nâng cao, sắp xếp, nhạc, workflow, bảo mật, di động, sao lưu, xử lý sự cố và phát triển plugin, đồng thời dịch nốt gần hết các trang còn lại. Đồng thời cập nhật liên kết chéo trong mọi trang đã dịch trước đó trỏ tới các trang này sang `/vi/...` (113 dòng).
+
+Sử dụng và cấu hình nâng cao:
+
+| Trang | Nội dung |
+| --- | --- |
+| [advanced.md](advanced.md) | Nâng cao: độ ưu tiên, từ nhận diện, đổi tên, nhiều thư mục/phân loại cấp hai, sắp xếp hàng loạt |
+| [reorganize.md](reorganize.md) | Sắp xếp tập tin: tự động, nhiều tài khoản, âm nhạc, cách sắp xếp/ghi đè, thủ công, lịch sử |
+| [music.md](music.md) | Âm nhạc: bật/tắt, tìm kiếm/tải/đăng ký, sắp xếp, bìa/lời bài hát, lệnh từ xa |
+| [classification.md](classification.md) | Phân loại tự động: danh mục, quy tắc, xem trước, phân tích ảnh hưởng, phát hành |
+| [storage.md](storage.md) | Lưu trữ và quản lý tập tin: tại máy/SMB/Rclone/ổ đĩa mạng, nhiều tài khoản, xuyên lưu trữ |
+| [workflow.md](workflow.md) | Quy trình công việc: kích hoạt, hành động, ví dụ, chia sẻ, xử lý sự cố |
+
+Kết nối, bảo mật và mở rộng:
+
+| Trang | Nội dung |
+| --- | --- |
+| [notification.md](notification.md) | Thông báo: cách ly theo người dùng, WeChat/Telegram/QQ/Slack/Discord/WebPush |
+| [security.md](security.md) | Người dùng và bảo mật: xác thực, quyền, OTP/khóa truy cập, ủy quyền kênh, API Key |
+| [mobile.md](mobile.md) | App di động và PWA: cài iOS, kết nối, thông báo, tiện ích nhỏ |
+| [plugin.md](plugin.md) | Plugin: chợ, cài/nâng cấp, Release, dữ liệu/bảng điều khiển, xử lý sự cố |
+| [mcp.md](mcp.md) | MCP Server: kết nối Agent bên thứ ba, xác thực, công cụ, vấn đề thường gặp |
+| [ecosystem.md](ecosystem.md) | Dự án xung quanh: Windows, di động, Apple TV, phần mở rộng trình duyệt |
+
+Bảo trì và xử lý sự cố:
+
+| Trang | Nội dung |
+| --- | --- |
+| [backup.md](backup.md) | Sao lưu và khôi phục: cơ sở dữ liệu, thư mục cấu hình, khôi phục ngoại tuyến, nghiệm thu |
+| [upgrade.md](upgrade.md) | Nâng cấp: cập nhật V3, chuyển V2→V3, hạ cấp V3→V2, theo nền tảng |
+| [database.md](database.md) | Cơ sở dữ liệu và bộ nhớ đệm: SQLite, PostgreSQL, Redis, di chuyển |
+| [reverse-proxy.md](reverse-proxy.md) | Tên miền và proxy ngược: Nginx, luồng, APP_DOMAIN/khóa truy cập, gọi lại |
+| [operations.md](operations.md) | Vận hành bảo trì: đầu dò sức khỏe, nhật ký, tác vụ nền, không gian |
+| [doctor.md](doctor.md) | Doctor: chẩn đoán ngoại tuyến, tự cứu, chế độ an toàn |
+| [release.md](release.md) | Giải thích phát hành: thay đổi lớn v3.0.0 và các bản lịch sử |
+| [cli.md](cli.md) | CLI tại máy: cài đặt, khởi tạo, dịch vụ, cập nhật, sao lưu, công cụ |
+| [v3.md](v3.md) | Giải thích phiên bản V3: ranh giới, khởi tạo, âm nhạc, App iOS |
+| [tencent_cdn_qywx.md](tencent_cdn_qywx.md) | Hướng dẫn lịch sử CDN đám mây Tencent cho WeChat doanh nghiệp |
+
+Nhà phát triển và khác:
+
+| Trang | Nội dung |
+| --- | --- |
+| [projects.md](projects.md) | Bản đồ dự án và chức năng: trách nhiệm từng kho, phản hồi vấn đề |
+| [development.md](development.md) | Nhập môn phát triển: phần phụ trợ, giao diện, plugin, tài nguyên, Rust/App |
+| [plugindev.md](plugindev.md) | Phát triển plugin: lối vào hợp đồng V3, chuyên đề, phát hành |
+| [themedev.md](themedev.md) | Phong cách chủ đề: CSS tùy chỉnh |
+| [documentation.md](documentation.md) | Cùng xây tài liệu: định dạng Wiki.js, kiểm chứng mã nguồn, kiểm tra tại máy |
+
 ## Chưa dịch — danh sách còn lại
 
-Các trang dưới đây vẫn là bản gốc tiếng Trung ở thư mục gốc, sẽ dịch ở checkpoint tiếp theo theo thứ tự người dùng cần (sử dụng → kết nối/mở rộng → bảo trì → nhà phát triển). Không dịch máy móc hàng loạt để giữ chất lượng thuật ngữ.
+- `agent` (trợ lý thông minh, trang dịch thủ công cuối cùng còn lại)
+- `configuration-reference` (chỉ mục sinh tự động từ mã nguồn, không dịch thủ công)
+- `community` (bảng vinh danh sinh tự động, không dịch thủ công)
 
-Sử dụng: `reorganize`, `music`, `classification`, `storage`, `workflow`, `advanced`
-
-Kết nối và mở rộng: `notification`, `security`, `plugin`, `agent`, `mcp`, `mobile`, `ecosystem`
-
-Bảo trì và xử lý sự cố: `upgrade`, `backup`, `database`, `reverse-proxy`, `operations`, `doctor`, `release`, `cli`, `v3`, `tencent_cdn_qywx`
-
-Nhà phát triển và khác: `projects`, `development`, `plugindev`, `themedev`, `documentation`, `configuration-reference` (chỉ mục sinh tự động từ mã nguồn), `community` (bảng vinh danh sinh tự động, không dịch thủ công)
-
-Tổng: 45 trang gốc (không tính README kho mã); đã dịch 15 (checkpoint 1: 7, checkpoint 2: 8), còn lại 30 (trong đó `configuration-reference` và `community` là trang sinh tự động).
+Tổng: 45 trang gốc (không tính README kho mã); đã dịch 42 (checkpoint 1: 7, checkpoint 2: 8, checkpoint 3: 27), còn lại 3 (trong đó `configuration-reference` và `community` là trang sinh tự động).

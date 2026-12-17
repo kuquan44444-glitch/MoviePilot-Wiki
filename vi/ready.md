@@ -38,7 +38,7 @@ Trung chuyển bên thứ ba có thể tiếp xúc nội dung nó chuyển tiế
 
 - Đặt thư mục cấu hình và media trên lưu trữ tin cậy, lưu bền vững, chừa không gian cho cơ sở dữ liệu, sao lưu, nhật ký và thao tác tạm.
 - Triển khai container kiểm tra gắn kết máy chủ, UID/GID người dùng và ACL của NAS; chỉ có quyền root máy chủ không có nghĩa danh tính container ghi được.
-- V3 tại máy do trình cài đặt chuẩn bị môi trường Python 3.14+, uv, chi tiết xem [CLI tại máy](/cli).
+- V3 tại máy do trình cài đặt chuẩn bị môi trường Python 3.14+, uv, chi tiết xem [CLI tại máy](/vi/cli).
 - Khi dùng giám sát sự kiện thư mục, Linux cần đủ hạn ngạch inotify. Chỉ khi nhật ký xuất hiện lỗi thiếu tương ứng mới điều chỉnh giới hạn máy chủ theo quy mô giám sát thực tế.
 
 Linux có thể kiểm tra chỉ đọc trước:
@@ -74,7 +74,7 @@ Dùng để đồng bộ Cookie trang nguồn từ trình duyệt, có thể dù
 
 Sửa được Compose, xem nhật ký, kéo image và dựng lại container là dùng được, không cần vì MoviePilot mà phơi thêm một bảng quản lý container. Trước thao tác chính thức xác nhận thư mục cấu hình, ổ dữ liệu và biến môi trường giữ được.
 
-Container đơn V3 dùng SQLite và bộ nhớ đệm trong tiến trình là bắt đầu được; PostgreSQL, Redis là tùy chọn, xem [Cơ sở dữ liệu và bộ nhớ đệm](/database).
+Container đơn V3 dùng SQLite và bộ nhớ đệm trong tiến trình là bắt đầu được; PostgreSQL, Redis là tùy chọn, xem [Cơ sở dữ liệu và bộ nhớ đệm](/vi/database).
 
 ### Overseerr/Jellyseerr
 

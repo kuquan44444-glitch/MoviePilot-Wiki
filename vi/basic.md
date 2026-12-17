@@ -26,7 +26,7 @@ Sau khi đăng nhập có thể đổi mật khẩu trong `Cài đặt -> Ngư�
 {.is-danger}
 
 # API_TOKEN
-Cài đặt Web mới V3 sinh và lưu API Key tại trang khởi tạo, sau khi đăng nhập duy trì trong cài đặt cơ bản hệ thống. Đây là thông tin tích hợp cấp quản trị, tối thiểu 16 ký tự; đừng dựa vào nhật ký khởi động để tìm hoặc công khai in nguyên văn. Sau khi thay cần đồng bộ cập nhật các bên sử dụng như MCP, Webhook, gọi ngược tin nhắn. Quyền đầy đủ và hướng dẫn luân chuyển xem [Người dùng và bảo mật](/security).
+Cài đặt Web mới V3 sinh và lưu API Key tại trang khởi tạo, sau khi đăng nhập duy trì trong cài đặt cơ bản hệ thống. Đây là thông tin tích hợp cấp quản trị, tối thiểu 16 ký tự; đừng dựa vào nhật ký khởi động để tìm hoặc công khai in nguyên văn. Sau khi thay cần đồng bộ cập nhật các bên sử dụng như MCP, Webhook, gọi ngược tin nhắn. Quyền đầy đủ và hướng dẫn luân chuyển xem [Người dùng và bảo mật](/vi/security).
 
 Dưới đây là hành vi lịch sử V2:
 
@@ -34,7 +34,7 @@ Dưới đây là hành vi lịch sử V2:
 
 - Đường dẫn tập tin nhật ký là tập tin `logs/moviepilot.log` dưới thư mục ánh xạ tương ứng `/config`.
 - Có thể tìm từ khóa `API_TOKEN` để định vị nhanh nội dung nhật ký liên quan.
-- Nếu bạn muốn nối MoviePilot trong công cụ Agent bên thứ ba như OpenClaw, Claude Code, cũng dùng cùng `API_TOKEN` làm khóa xác thực MCP, tham khảo [MCP Server](/mcp).
+- Nếu bạn muốn nối MoviePilot trong công cụ Agent bên thứ ba như OpenClaw, Claude Code, cũng dùng cùng `API_TOKEN` làm khóa xác thực MCP, tham khảo [MCP Server](/vi/mcp).
 
 # Xác thực người dùng
 **Để kiểm soát số lượng người dùng, tránh lạm dụng quy mô lớn**, MoviePilot đưa vào cơ chế xác thực người dùng PT, bạn cần có tài khoản trong phạm vi trang xác thực mới dùng được tính năng tìm kiếm tài nguyên, đăng ký theo dõi và tải xuống của phần mềm; hạ sách này không liên quan lợi ích, là bất đắc dĩ rút kinh nghiệm thất bại trên chặng đường NAStool.
@@ -59,8 +59,8 @@ MoviePilot phân tích tên tài nguyên theo quy tắc tích hợp, trích từ
 Trình hướng dẫn cài đặt lần đầu V1, V2 mặc định dùng `themoviedb` làm nguồn nhận diện, để giảm lệch nhận diện do chuyển nguồn khi dùng lần đầu. Khởi tạo lần đầu V3 chỉ phụ trách tạo quản trị viên và API Key, các cài đặt đầy đủ như nguồn nhận diện điều chỉnh theo nhu cầu sau khi đăng nhập.
 
 Chương trình nhận diện tích hợp của MoviePilot tối ưu cho tài nguyên trang PT, nhưng thực tế không phải mọi tài nguyên đều đặt tên quy chuẩn, đặc biệt tài nguyên **ổ đĩa đám mây, BT và anime**; ngoài dùng quy tắc nhận diện tích hợp, hiện còn các cách sau nâng tỷ lệ nhận diện:
-- `Từ nhận diện tùy chỉnh`: đặt quy tắc thủ công tiền xử lý tiêu đề tài nguyên để đạt yêu cầu định dạng nhận diện, cụ thể tham khảo giải thích liên quan chương [Nâng cao](/advanced).
-- `Tăng cường nhận diện`: ví dụ plugin `ChatGPT` bật nhận diện tăng cường rồi, có thể dùng năng lực AI của ChatGPT hỗ trợ MoviePilot phân tích tên tài nguyên, bổ sung thông tin nhận diện, cụ thể tham khảo giải thích liên quan chương [Plugin](/plugin).
+- `Từ nhận diện tùy chỉnh`: đặt quy tắc thủ công tiền xử lý tiêu đề tài nguyên để đạt yêu cầu định dạng nhận diện, cụ thể tham khảo giải thích liên quan chương [Nâng cao](/vi/advanced).
+- `Tăng cường nhận diện`: ví dụ plugin `ChatGPT` bật nhận diện tăng cường rồi, có thể dùng năng lực AI của ChatGPT hỗ trợ MoviePilot phân tích tên tài nguyên, bổ sung thông tin nhận diện, cụ thể tham khảo giải thích liên quan chương [Plugin](/vi/plugin).
 - `Hoàn thiện metadata`: đăng nhập trang http://www.themoviedb.org, thêm metadata, thêm tên khác, tên dịch, tiện cho mình cũng tiện cho người khác.
 
 > Góc trên phải giao diện quản lý WEB `Lối tắt -> Nhận diện` mở được cửa sổ kiểm tra nhận diện, xác định nhanh tình hình nhận diện tên tài nguyên.
@@ -80,6 +80,6 @@ Vì vậy tìm kiếm và đăng ký theo dõi ở chế độ mặc định c�
 Cần hiểu độ ưu tiên theo ngữ nghĩa từng cài đặt: cấu hình có thứ tự như thư mục thường ưu tiên dùng mục phía trước, giao diện hỗ trợ thì kéo thả điều chỉnh được. Quy tắc lọc tài nguyên khớp trước và điểm chất lượng lưu khi nâng cấp bản tốt hơn không cùng một loại số thứ tự, đừng so trực tiếp giá trị các trang khác nhau.
 
 - `Độ ưu tiên trang nguồn`: ở chế độ ưu tiên trang nguồn, ưu tiên tải tài nguyên của trang xếp phía trước, chi tiết tham khảo giải thích chương [Trang nguồn](/vi/site).
-- `Độ ưu tiên thư mục`: ưu tiên khớp thư mục tải xuống và thư mục thư viện xếp phía trước, khớp là dùng, chi tiết tham khảo giải thích chương [Tải xuống](/vi/download) và [Sắp xếp tập tin](/reorganize).
+- `Độ ưu tiên thư mục`: ưu tiên khớp thư mục tải xuống và thư mục thư viện xếp phía trước, khớp là dùng, chi tiết tham khảo giải thích chương [Tải xuống](/vi/download) và [Sắp xếp tập tin](/vi/reorganize).
 - `Độ ưu tiên quy tắc lọc`: khớp lần lượt theo thứ tự ưu tiên quy tắc, lấy độ ưu tiên của quy tắc đầu tiên khớp đạt làm độ ưu tiên của tài nguyên này, tất cả không khớp thì tài nguyên bị lọc, chi tiết tham khảo giải thích chương [Đăng ký theo dõi](/vi/subscribe).
-- `Độ ưu tiên chiến lược phân loại`: khớp từ trên xuống theo thứ tự cấu hình, khớp là dùng danh mục đó, chi tiết tham khảo giải thích chương [Nâng cao](/advanced).
+- `Độ ưu tiên chiến lược phân loại`: khớp từ trên xuống theo thứ tự cấu hình, khớp là dùng danh mục đó, chi tiết tham khảo giải thích chương [Nâng cao](/vi/advanced).

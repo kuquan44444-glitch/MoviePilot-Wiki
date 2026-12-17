@@ -14,10 +14,10 @@ dateCreated: 2026-11-19T00:00:00.000Z
 | --- | --- | --- |
 | Nhiều người dùng chọn phim, xin và phê duyệt | Dự án loại Seerr, qua giao diện tương thích Radarr/Sonarr | Trang này |
 | Máy chủ media gửi sự kiện cho MoviePilot | Webhook | Trang này và cấu hình phía máy chủ |
-| Tương tác từ ứng dụng khách tin nhắn | Kênh thông báo và ủy quyền kênh | [Thông báo](/notification), [Người dùng và bảo mật](/security) |
-| AI bên thứ ba quản lý phiên bản | HTTP MCP | [MCP](/mcp) |
+| Tương tác từ ứng dụng khách tin nhắn | Kênh thông báo và ủy quyền kênh | [Thông báo](/vi/notification), [Người dùng và bảo mật](/vi/security) |
+| AI bên thứ ba quản lý phiên bản | HTTP MCP | [MCP](/vi/mcp) |
 | Nhận diện mã xác minh trang nguồn | MoviePilot-OCR | Trang này |
-| Chuyển tiếp thông báo hệ thống iOS | AppPush và MoviePilot-Server | [iOS và PWA](/mobile) và trang này |
+| Chuyển tiếp thông báo hệ thống iOS | AppPush và MoviePilot-Server | [iOS và PWA](/vi/mobile) và trang này |
 
 # Quản lý yêu cầu loại Seerr
 
@@ -44,7 +44,7 @@ Bảng trên là mẫu đường dẫn, nội dung trong ngoặc nhọn cần th
 
 Gọi lại có sinh hành động kỳ vọng hay không còn phụ thuộc sự kiện máy chủ media, kênh thông báo, plugin lắng nghe và quyền người dùng. Dịch vụ bên ngoài phải truy cập được địa chỉ gọi lại; chính MoviePilot truy cập được URL đó không đủ chứng minh gọi lại bên ngoài thành công.
 
-Cố gắng dùng HTTPS, và phòng ngừa URL Token đầy đủ vào nhật ký công khai. Cấu hình proxy xem [Tên miền và reverse proxy](/reverse-proxy).
+Cố gắng dùng HTTPS, và phòng ngừa URL Token đầy đủ vào nhật ký công khai. Cấu hình proxy xem [Tên miền và reverse proxy](/vi/reverse-proxy).
 
 # OCR tự dựng
 
@@ -80,4 +80,4 @@ Quy tắc triển khai và luân chuyển đầy đủ xem [tài liệu đẩy r
 
 REST API thông thường của chương trình chính và MCP dùng bao gói khác nhau: REST thường trả `success`, `message`, `data`; MCP dùng JSON-RPC và kết quả công cụ. API động plugin còn có thể giữ định dạng phản hồi riêng của nó.
 
-Khi gỡ lỗi kiểm tra riêng trạng thái truyền, kết quả nghiệp vụ và trạng thái cuối cùng của tác vụ. Xác nhận thao tác ghi như tải xuống, sắp xếp đã sinh kết quả chưa, rồi quyết định có thử lại không. Thêm lối vào xem [Nhập môn phát triển](/development).
+Khi gỡ lỗi kiểm tra riêng trạng thái truyền, kết quả nghiệp vụ và trạng thái cuối cùng của tác vụ. Xác nhận thao tác ghi như tải xuống, sắp xếp đã sinh kết quả chưa, rồi quyết định có thử lại không. Thêm lối vào xem [Nhập môn phát triển](/vi/development).

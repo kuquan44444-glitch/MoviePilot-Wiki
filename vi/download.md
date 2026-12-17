@@ -14,7 +14,7 @@ Thêm cấu hình thư mục tải trong `Cài đặt`. Nếu bạn dùng môi t
 
 Đường dẫn tải nên tương ứng góc nhìn thực tế của trình tải; cùng máy ưu tiên dùng đường dẫn nhất quán, không nhất quán hoặc trình tải từ xa qua ánh xạ đường dẫn chuyển đổi. Ánh xạ không phụ trách gắn hoặc truyền tập tin, ví dụ đầy đủ xem [Thư mục và đường dẫn](/vi/directories), [Kết nối trình tải](/vi/downloaders).
 
-Xem thêm chương hỗ trợ nhiều thư mục và phân loại tại [Nâng cao](/advanced).
+Xem thêm chương hỗ trợ nhiều thư mục và phân loại tại [Nâng cao](/vi/advanced).
 
 # Tải thủ công
 - Trong hộp thoại tải V3 có thể chọn trình tải hiện dùng được và thư mục lưu đã cấu hình, mục mặc định do ngữ cảnh nghiệp vụ và cấu hình thư mục quyết định.
@@ -31,7 +31,7 @@ Tải âm nhạc không tạo thư viện âm nhạc tích hợp của MoviePilo
 
 # Tải từ xa
 
-Sau khi kênh tin nhắn kết nối và lấy được ủy quyền kênh tương ứng, có thể qua ứng dụng khách tin nhắn hoặc trợ lý thông minh có kiểm soát tìm kiếm và tải xuống. Ranh giới xin, phê duyệt, thành viên thường và quản trị viên của V3 hiện tại xem [Người dùng và bảo mật](/security). Khi chưa bật trợ lý thông minh, cũng có thể dùng định dạng sau khởi tạo tương tác âm nhạc (lệnh giữ nguyên tiếng Trung):
+Sau khi kênh tin nhắn kết nối và lấy được ủy quyền kênh tương ứng, có thể qua ứng dụng khách tin nhắn hoặc trợ lý thông minh có kiểm soát tìm kiếm và tải xuống. Ranh giới xin, phê duyệt, thành viên thường và quản trị viên của V3 hiện tại xem [Người dùng và bảo mật](/vi/security). Khi chưa bật trợ lý thông minh, cũng có thể dùng định dạng sau khởi tạo tương tác âm nhạc (lệnh giữ nguyên tiếng Trung):
 
 - `音乐 搜索 周杰伦 晴天` (âm nhạc tìm kiếm Châu Kiệt Luân Ngày nắng) hoặc `搜歌 周杰伦 晴天` (tìm bài hát): sau khi chọn bài đơn hoặc album tìm tài nguyên trang nguồn tương ứng.
 - `音乐 下载 周杰伦 晴天` (âm nhạc tải xuống): ngay cả khi âm nhạc đã trong thư viện media, cũng có thể chọn kết quả âm nhạc tiếp tục tìm tài nguyên.
@@ -40,7 +40,7 @@ Sau khi kênh tin nhắn kết nối và lấy được ủy quyền kênh tươ
 
 Phiên bản V1 qua bảo trì biến `AUTO_DOWNLOAD_USER` đặt khi tìm từ xa là tự động chọn tốt nhất tải xuống hay gửi danh sách tài nguyên để người dùng chọn, phiên bản V2 có thể trực tiếp trong giao diện chỉnh cài đặt.
 
-Nếu đồng thời đã bật trợ lý thông minh, các lối vào tin nhắn này còn có thể tiếp tục đảm nhận năng lực tương tác từ xa của trợ lý thông minh, ví dụ gửi văn bản, hình ảnh, tập tin hoặc tin nhắn thoại phân tích thêm vấn đề. Xem [Thông báo](/notification) và [Trợ lý thông minh](/agent).
+Nếu đồng thời đã bật trợ lý thông minh, các lối vào tin nhắn này còn có thể tiếp tục đảm nhận năng lực tương tác từ xa của trợ lý thông minh, ví dụ gửi văn bản, hình ảnh, tập tin hoặc tin nhắn thoại phân tích thêm vấn đề. Xem [Thông báo](/vi/notification) và [Trợ lý thông minh](/agent).
 
 # Điều chỉnh tác vụ tải
 

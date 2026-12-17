@@ -14,15 +14,15 @@ Giữ lại thời gian lỗi và lỗi đầy đủ trước, rồi mới sửa
 
 | Hiện tượng | Kiểm tra trước | Chuyên đề |
 | --- | --- | --- |
-| Trang không mở được, khởi động mãi | Container/tiến trình, backend sẵn sàng, cơ sở dữ liệu, nhật ký khởi động | [Doctor](/doctor), [Vận hành](/operations) |
-| Có trang nhưng giao diện lập trình (API) thất bại | Phiên bản frontend/backend, đích proxy, có lấy HTML làm JSON không | [Reverse proxy](/reverse-proxy) |
+| Trang không mở được, khởi động mãi | Container/tiến trình, backend sẵn sàng, cơ sở dữ liệu, nhật ký khởi động | [Doctor](/vi/doctor), [Vận hành](/vi/operations) |
+| Có trang nhưng giao diện lập trình (API) thất bại | Phiên bản frontend/backend, đích proxy, có lấy HTML làm JSON không | [Reverse proxy](/vi/reverse-proxy) |
 | Không tìm thấy media hoặc nhận diện sai | Mạng nguồn, tiêu đề, năm, loại media và ID nguồn | [Tìm kiếm](/vi/search), [Cơ bản](/vi/basic) |
 | Trang nguồn đăng nhập được nhưng không tìm thấy tài nguyên | Tư cách xác thực, thông tin đăng nhập trang, loại chỉ mục, sàng lọc và giới hạn lưu lượng | [Trang nguồn](/vi/site) |
 | Đăng ký theo dõi không tải | Trạng thái, thư viện, số tập mục tiêu, quy tắc, hoạt động làm mới/tìm kiếm | [Đăng ký theo dõi](/vi/subscribe) |
-| Trình tải xong mà không vào thư viện | Đường dẫn, truy cập tập tin, giám sát, lịch sử sắp xếp và chính sách ghi đè | [Thư mục](/vi/directories), [Sắp xếp](/reorganize) |
+| Trình tải xong mà không vào thư viện | Đường dẫn, truy cập tập tin, giám sát, lịch sử sắp xếp và chính sách ghi đè | [Thư mục](/vi/directories), [Sắp xếp](/vi/reorganize) |
 | Thư viện không hiển thị tập tin mới | Tập tin đọc được, máy chủ quét, đồng bộ thư viện MoviePilot | [Máy chủ media](/vi/mediaserver) |
-| Thông báo gửi được nhưng không tương tác được | Ủy quyền kênh, liên kết tài khoản và quyền tính năng | [Người dùng và bảo mật](/security) |
-| Điện thoại kết nối hoặc đẩy thông báo thất bại | Địa chỉ phiên bản, phiên bản tương thích, năng lực ký và liên kết thiết bị | [iOS và PWA](/mobile) |
+| Thông báo gửi được nhưng không tương tác được | Ủy quyền kênh, liên kết tài khoản và quyền tính năng | [Người dùng và bảo mật](/vi/security) |
+| Điện thoại kết nối hoặc đẩy thông báo thất bại | Địa chỉ phiên bản, phiên bản tương thích, năng lực ký và liên kết thiết bị | [iOS và PWA](/vi/mobile) |
 
 # Trang hoặc backend không khởi động được
 
@@ -43,14 +43,14 @@ docker compose logs --tail 100 moviepilot
 docker compose exec moviepilot moviepilot doctor
 ```
 
-Sửa theo tên dịch vụ thực tế. Khi container đã thoát, dùng cách chẩn đoán một lần trong [Doctor](/doctor), tái sử dụng gắn kết và cài đặt kết nối gốc.
+Sửa theo tên dịch vụ thực tế. Khi container đã thoát, dùng cách chẩn đoán một lần trong [Doctor](/vi/doctor), tái sử dụng gắn kết và cài đặt kết nối gốc.
 
 - **Kết nối hoặc di chuyển cơ sở dữ liệu thất bại**: kiểm tra thư mục cấu hình thực tế, địa chỉ cơ sở dữ liệu, quyền, dung lượng còn lại và lỗi Alembic đầy đủ. Đừng xóa sạch cơ sở dữ liệu hoặc sửa thủ công revision.
 - **Plugin gây khởi động thất bại**: tạm vào backend bằng chế độ an toàn, định vị plugin cụ thể rồi xử lý; đừng xóa trực tiếp toàn bộ cấu hình.
 - **Cổng bị chiếm**: phân biệt cổng trong container, ánh xạ máy chủ và lắng nghe dịch vụ tại máy, xác nhận không khởi động phiên bản thứ hai cùng thư mục cấu hình.
 - **Khởi động lại lặp lại**: kiểm tra supervisor, nguyên nhân container thoát và trạng thái sức khỏe; chính sách restart thông thường không sửa được lỗi mã hoặc phụ thuộc.
 
-`/health/ready` của backend phản ánh khởi động cốt lõi hoàn thành hay chưa tốt hơn "cổng kết nối được", xem [Vận hành](/operations).
+`/health/ready` của backend phản ánh khởi động cốt lõi hoàn thành hay chưa tốt hơn "cổng kết nối được", xem [Vận hành](/vi/operations).
 
 # Nhận diện, tìm kiếm và đăng ký theo dõi
 
@@ -88,13 +88,13 @@ Kiểm tra riêng tập tin đích, mục của chính máy chủ media, trạng
 
 ## Âm nhạc sai album hoặc bản nhạc không đầy đủ
 
-Kiểm tra thẻ, CUE, thư mục, số bản nhạc và phiên bản phát hành cụ thể; xem bằng chứng nhận diện trong xem trước trước, khi cần sửa theo album rồi xem trước lại. Ảnh bìa, lời bài hát và danh tính âm thanh kiểm tra riêng, xem [Âm nhạc](/music) và [Sắp xếp âm nhạc](/reorganize).
+Kiểm tra thẻ, CUE, thư mục, số bản nhạc và phiên bản phát hành cụ thể; xem bằng chứng nhận diện trong xem trước trước, khi cần sửa theo album rồi xem trước lại. Ảnh bìa, lời bài hát và danh tính âm thanh kiểm tra riêng, xem [Âm nhạc](/vi/music) và [Sắp xếp âm nhạc](/vi/reorganize).
 
 # Chuyển hard link xuất hiện lỗi "-1"
 
 Nguyên nhân thường gặp là nguồn và đích khác hệ thống tập tin, bể lưu trữ hoặc gắn kết container riêng, không lập được hard link. Còn cần kiểm tra loại lưu trữ thực tế, quyền thư mục và xung đột đích.
 
-Theo [Thư mục và đường dẫn](/vi/directories) kiểm tra gốc gắn kết chung và hệ thống tập tin thật trước, đừng đổi mọi lỗi liên kết thành "tự động sao chép" che giấu thay đổi dung lượng và chính sách. Hành vi tương thích tự động sao chép của V1 thời đầu chỉ áp dụng phiên bản lịch sử, xem [Ghi chú phát hành](/release).
+Theo [Thư mục và đường dẫn](/vi/directories) kiểm tra gốc gắn kết chung và hệ thống tập tin thật trước, đừng đổi mọi lỗi liên kết thành "tự động sao chép" che giấu thay đổi dung lượng và chính sách. Hành vi tương thích tự động sao chép của V1 thời đầu chỉ áp dụng phiên bản lịch sử, xem [Ghi chú phát hành](/vi/release).
 
 # Giám sát thư mục không tự động sắp xếp tập tin
 
@@ -115,7 +115,7 @@ Nhận thông báo không đồng nghĩa có quyền thao tác. Thành viên V3 
 
 Kiểm tra theo từng lớp kết nối mô hình, giao thức nhà cung cấp, tên mô hình, Key, proxy, hết thời gian, kết quả công cụ và quyền tài khoản hiện tại. Mô hình văn bản bình thường không có nghĩa năng lực giọng nói hoặc hình ảnh cũng dùng được, âm thanh có tham số độc lập.
 
-Đừng khi mô hình hết thời gian mà gửi lặp lại cùng yêu cầu tải hoặc xóa, kiểm tra kết quả nghiệp vụ thực tế trước. Cài đặt đầy đủ xem [Trợ lý thông minh](/agent), [MCP](/mcp).
+Đừng khi mô hình hết thời gian mà gửi lặp lại cùng yêu cầu tải hoặc xóa, kiểm tra kết quả nghiệp vụ thực tế trước. Cài đặt đầy đủ xem [Trợ lý thông minh](/agent), [MCP](/vi/mcp).
 
 # Trang không cuộn bình thường được
 
@@ -145,7 +145,7 @@ Kiểm tra image, mã nguồn, môi trường Python và tài nguyên có từ p
 
 # Tìm kiếm báo lỗi: `SitesHelper' object has no attribute 'async_get_indexers'`
 
-Trong V2 cũ có thể là chương trình chính và phiên bản tài nguyên không khớp. V3 hiện tại cũng cần kiểm tra tổ hợp chương trình chính và tài nguyên V3, không sao chép phiên bản tài nguyên tối thiểu cũ hoặc trộn `resources.v2`; cách sửa xem [Nâng cấp](/upgrade), [Trang nguồn](/vi/site).
+Trong V2 cũ có thể là chương trình chính và phiên bản tài nguyên không khớp. V3 hiện tại cũng cần kiểm tra tổ hợp chương trình chính và tài nguyên V3, không sao chép phiên bản tài nguyên tối thiểu cũ hoặc trộn `resources.v2`; cách sửa xem [Nâng cấp](/vi/upgrade), [Trang nguồn](/vi/site).
 
 # Gửi phản hồi hiệu quả
 
@@ -157,4 +157,4 @@ Vui lòng cung cấp:
 - Lỗi đầy đủ và ngữ cảnh cần thiết trong cùng khoảng thời gian, khi cần kèm tóm tắt Doctor.
 - Hành động đã thử, và có ảnh hưởng trang nguồn, tài khoản hoặc thiết bị khác không.
 
-Đừng gửi cơ sở dữ liệu đầy đủ, `app.env`, Cookie, Authorization, Token, Passkey hoặc gói thu thập chưa che thông tin nhạy cảm. Lựa chọn kho phản hồi xem [Bản đồ dự án và tính năng](/projects); cũng có thể tới [nhóm trao đổi](https://t.me/moviepilot_official) trao đổi.
+Đừng gửi cơ sở dữ liệu đầy đủ, `app.env`, Cookie, Authorization, Token, Passkey hoặc gói thu thập chưa che thông tin nhạy cảm. Lựa chọn kho phản hồi xem [Bản đồ dự án và tính năng](/vi/projects); cũng có thể tới [nhóm trao đổi](https://t.me/moviepilot_official) trao đổi.

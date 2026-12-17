@@ -63,7 +63,7 @@ Khi trình tải không cùng một máy với MoviePilot, còn cần để Movi
 3. Rồi cấu hình cho trình tải ánh xạ từ lưu trữ nguồn tới đường dẫn lưu tải.
 4. Dùng một tập tin nhỏ kiểm chứng sắp xếp vào thư viện media, xác nhận cách truyền thực tế, thời gian tốn và quyền.
 
-Ánh xạ đường dẫn không gắn chia sẻ, không đồng bộ tập tin, cũng không để hai máy có năng lực hard link xuyên máy. Tình huống cần đọc ghi qua mạng xem [Lưu trữ và quản lý tập tin](/storage).
+Ánh xạ đường dẫn không gắn chia sẻ, không đồng bộ tập tin, cũng không để hai máy có năng lực hard link xuyên máy. Tình huống cần đọc ghi qua mạng xem [Lưu trữ và quản lý tập tin](/vi/storage).
 
 # Cấu hình thư mục chọn thế nào
 
@@ -75,7 +75,7 @@ ID phiên bản do hệ thống bảo trì, đừng thủ công thay thành tên
 
 - Nhiều thư mục phù hợp điều kiện xử lý theo độ ưu tiên, giá trị nhỏ hơn ưu tiên; đặt quy tắc phạm vi rõ ràng trước quy tắc dự phòng dùng chung.
 - Khi phim, phim truyền hình, âm nhạc cấu hình riêng, trước hết kiểm tra loại media có nhất quán kết quả nhận diện không.
-- Phân loại cố định tham chiếu phân loại trong [chính sách phân loại tự động](/classification) hiện tại; xuất hiện nhắc nhở hết hiệu lực hoặc không khớp, nên chọn lại phân loại hiệu lực rồi lưu.
+- Phân loại cố định tham chiếu phân loại trong [chính sách phân loại tự động](/vi/classification) hiện tại; xuất hiện nhắc nhở hết hiệu lực hoặc không khớp, nên chọn lại phân loại hiệu lực rồi lưu.
 - "Phân loại theo loại" và "Phân loại theo hạng mục" sẽ thêm đường dẫn tương ứng dưới thư mục gốc. Đừng trong đường dẫn gốc và công tắc thư mục con thêm lặp lại cùng một tầng.
 - "Danh mục/nhãn" của trình tải dùng cho quản lý tác vụ tải, không bằng hạng mục media của MoviePilot.
 
@@ -104,4 +104,4 @@ Hai tên của hard link chỉ cùng một nội dung, trực tiếp viết lạ
 
 Trong quản lý tập tin tìm một mẫu, vào sắp xếp thủ công, trước hết xem đường dẫn nguồn, đường dẫn đích, danh tính media và tên tập tin trong xem trước. Sau xác nhận sắp xếp thực tế, rồi kiểm tra riêng tập tin nguồn, tập tin đích, lịch sử sắp xếp và quét máy chủ media.
 
-Xem trước kiểm chứng là kế hoạch; thay đổi quyền, sự cố mạng, dung lượng đĩa hoặc đích cùng tên đều có thể ảnh hưởng thực thi thực tế. Hướng dẫn đầy đủ xem [Sắp xếp tập tin](/reorganize).
+Xem trước kiểm chứng là kế hoạch; thay đổi quyền, sự cố mạng, dung lượng đĩa hoặc đích cùng tên đều có thể ảnh hưởng thực thi thực tế. Hướng dẫn đầy đủ xem [Sắp xếp tập tin](/vi/reorganize).

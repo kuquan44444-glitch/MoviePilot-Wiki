@@ -26,7 +26,7 @@ Khuyến nghị trước hết hoàn thành một lần [tải thủ công và v
 
 Có thể tạo đăng ký theo dõi bài hát hoặc album, dùng lại quy trình trang nguồn, làm mới, lọc, tải xuống và sắp xếp hiện có. Trang nguồn phải có danh mục âm nhạc dùng được hoặc lối vào độc lập, và có thông tin đăng nhập hiệu lực.
 
-Đăng ký theo dõi âm nhạc không phụ trách danh sách phát, trình phát độc lập hoặc đồng bộ trạng thái phát của máy chủ media; hướng dẫn đầy đủ xem [Âm nhạc](/music).
+Đăng ký theo dõi âm nhạc không phụ trách danh sách phát, trình phát độc lập hoặc đồng bộ trạng thái phát của máy chủ media; hướng dẫn đầy đủ xem [Âm nhạc](/vi/music).
 
 # Nâng cấp bản tốt hơn
 
@@ -41,7 +41,7 @@ Nâng cấp bản tốt hơn dùng để trên nền phiên bản đã có tiế
 
 Sau khi đạt đích hoàn thành thế nào, chịu kiểm soát của chế độ đăng ký theo dõi và quy tắc chất lượng hiện tại. Trước hết kiểm tra tiến độ thực tế và phạm vi chờ nâng cấp, đừng lẫn lộn "đã có một tập tin" với "đã đạt chất lượng cao nhất".
 
-Phía sắp xếp cũng phải phối hợp: chọn chính sách ghi đè thích hợp, hoặc trong đặt tên giữ thông tin chất lượng phân biệt được phiên bản. Nếu dùng "không bao giờ ghi đè" và tên tập tin đích giống nhau, bản tải mới không nhất định thay thế tập tin cũ; cách cụ thể xem [Sắp xếp tập tin](/reorganize).
+Phía sắp xếp cũng phải phối hợp: chọn chính sách ghi đè thích hợp, hoặc trong đặt tên giữ thông tin chất lượng phân biệt được phiên bản. Nếu dùng "không bao giờ ghi đè" và tên tập tin đích giống nhau, bản tải mới không nhất định thay thế tập tin cũ; cách cụ thể xem [Sắp xếp tập tin](/vi/reorganize).
 
 # Trang nguồn đăng ký theo dõi
 
@@ -96,7 +96,7 @@ Sau khi dùng lại đăng ký theo dõi chia sẻ, đối chiếu lại danh t�
 
 # Đăng ký theo dõi từ xa
 
-Sau khi kênh tin nhắn hoàn thành kết nối và lấy được ủy quyền, có thể qua lệnh truyền thống của quản trị viên hoặc trợ lý thông minh có kiểm soát tạo đăng ký theo dõi. Phê duyệt và liên kết tài khoản V3 hiện tại xem [Người dùng và bảo mật](/security), chỉ cấu hình người nhận không đại diện cấp quyền tương tác.
+Sau khi kênh tin nhắn hoàn thành kết nối và lấy được ủy quyền, có thể qua lệnh truyền thống của quản trị viên hoặc trợ lý thông minh có kiểm soát tạo đăng ký theo dõi. Phê duyệt và liên kết tài khoản V3 hiện tại xem [Người dùng và bảo mật](/vi/security), chỉ cấu hình người nhận không đại diện cấp quyền tương tác.
 
 Ví dụ lệnh âm nhạc (giữ nguyên tiếng Trung):
 

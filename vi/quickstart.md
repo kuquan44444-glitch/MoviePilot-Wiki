@@ -22,9 +22,9 @@ MoviePilot phụ trách nhận diện, tìm kiếm, đăng ký theo dõi, điề
 # 1. Cài đặt và khởi tạo
 
 1. Đọc [Chuẩn bị môi trường](/vi/ready), xác nhận thiết bị chạy MoviePilot truy cập được metadata, trang nguồn và tài nguyên phát hành.
-2. Người dùng mới nên ưu tiên ví dụ Compose một container V3 trong [Hướng dẫn cài đặt](/vi/install); không dùng Docker thì xem [CLI tại máy](/cli). SQLite và bộ nhớ đệm tích hợp đã đủ để bắt đầu, không cần dựng PostgreSQL, Redis trước.
+2. Người dùng mới nên ưu tiên ví dụ Compose một container V3 trong [Hướng dẫn cài đặt](/vi/install); không dùng Docker thì xem [CLI tại máy](/vi/cli). SQLite và bộ nhớ đệm tích hợp đã đủ để bắt đầu, không cần dựng PostgreSQL, Redis trước.
 3. Mở `http://địa-chỉ-máy-chủ:3000`. Web V3 khi khởi tạo lần đầu sẽ tạo tên người dùng quản trị, mật khẩu và API Key, sau đó đăng nhập. Đừng theo ảnh chụp cũ của V1, V2 mà tìm mật khẩu quản trị ngẫu nhiên trong nhật ký.
-4. Nếu truy cập qua tên miền, HTTPS hoặc điện thoại, kiểm tra [lối vào truy cập](/reverse-proxy) trước, rồi mới bật các tính năng phụ thuộc địa chỉ như gọi ngược thông báo (callback), khóa truy cập (passkey).
+4. Nếu truy cập qua tên miền, HTTPS hoặc điện thoại, kiểm tra [lối vào truy cập](/vi/reverse-proxy) trước, rồi mới bật các tính năng phụ thuộc địa chỉ như gọi ngược thông báo (callback), khóa truy cập (passkey).
 
 > Phiên bản cũ tiếp tục dùng thư mục cấu hình gốc. Đừng vì nâng cấp mà tạo một `/config` trống mới rồi tưởng dữ liệu bị mất, cũng đừng để hai phiên bản MoviePilot cùng ghi một cơ sở dữ liệu.
 {.is-warning}
@@ -81,10 +81,10 @@ Năm bước này kiểm chứng các khâu khác nhau. "Gửi tải thành côn
 | --- | --- | --- |
 | Tải xong thì sắp xếp | Giám sát trình tải của thư mục, hoặc giám sát thư mục phù hợp | Một lần tải xong xuất hiện bản ghi sắp xếp thành công |
 | Liên tục theo dõi tập mới, bổ sung tập thiếu | [Đăng ký theo dõi](/vi/subscribe) và quy tắc lọc | Xem tiến độ đăng ký, hoạt động làm mới và bản ghi tải |
-| Chia thư mục theo phim điện ảnh, phim truyền hình, âm nhạc | [Phân loại tự động](/classification) | Xem trước phân loại và kiểm tra thư mục đích |
-| Nhận tin nhắn sau khi tải, vào thư viện | [Thông báo](/notification) | Cả tin kiểm tra và tin nghiệp vụ thật đều nhận được |
-| Nhiều hành động chạy theo thứ tự | [Quy trình](/workflow) | Chạy thủ công một quy trình phạm vi nhỏ trước |
-| Quản lý bằng điện thoại và thông tin màn hình chính | [iOS và PWA](/mobile) | Kiểm tra riêng kết nối máy thật, quyền và thông báo |
+| Chia thư mục theo phim điện ảnh, phim truyền hình, âm nhạc | [Phân loại tự động](/vi/classification) | Xem trước phân loại và kiểm tra thư mục đích |
+| Nhận tin nhắn sau khi tải, vào thư viện | [Thông báo](/vi/notification) | Cả tin kiểm tra và tin nghiệp vụ thật đều nhận được |
+| Nhiều hành động chạy theo thứ tự | [Quy trình](/vi/workflow) | Chạy thủ công một quy trình phạm vi nhỏ trước |
+| Quản lý bằng điện thoại và thông tin màn hình chính | [iOS và PWA](/vi/mobile) | Kiểm tra riêng kết nối máy thật, quyền và thông báo |
 
 # Danh sách nghiệm thu lần đầu
 
@@ -93,6 +93,6 @@ Năm bước này kiểm chứng các khâu khác nhau. "Gửi tải thành côn
 - Danh tính media, năm và mùa/tập nhận diện đúng.
 - Đường dẫn trình tải và MoviePilot dùng cho cùng một tập tin đối ứng được với nhau.
 - Chế độ sắp xếp phù hợp nhu cầu seed, không dùng nhầm di chuyển hoặc ghi đè.
-- Đã làm ít nhất một lần [sao lưu và kiểm tra cơ sở dữ liệu](/backup).
+- Đã làm ít nhất một lần [sao lưu và kiểm tra cơ sở dữ liệu](/vi/backup).
 
 Gặp vấn đề thì từ [Xử lý sự cố](/vi/troubleshooting) kiểm tra theo khâu bị lỗi, giữ nhật ký và bản ghi trước, rồi mới điều chỉnh cấu hình.

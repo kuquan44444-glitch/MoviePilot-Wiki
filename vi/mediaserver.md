@@ -54,7 +54,7 @@ Tạm dừng đăng ký theo dõi không tạm dừng tác vụ đã giao trình
 
 Tập tin âm nhạc sau khi MoviePilot sắp xếp và lấy thông tin, giao máy chủ media hỗ trợ âm nhạc quét. Navidrome là một trong loại máy chủ âm nhạc tích hợp hiện tại; đừng mặc định coi dịch vụ chỉ hỗ trợ phim/truyền hình là thư viện âm nhạc dùng.
 
-Vui lòng kiểm chứng riêng album, bản nhạc, thông tin nghệ sĩ và đường dẫn tập tin. Phiên bản bài hát, phiên bản album và tính đầy đủ bản nhạc đã có sẽ ảnh hưởng kiểm tra trùng, không thể chỉ xem tiêu đề album. Phạm vi hỗ trợ âm nhạc xem [Âm nhạc](/music).
+Vui lòng kiểm chứng riêng album, bản nhạc, thông tin nghệ sĩ và đường dẫn tập tin. Phiên bản bài hát, phiên bản album và tính đầy đủ bản nhạc đã có sẽ ảnh hưởng kiểm tra trùng, không thể chỉ xem tiêu đề album. Phạm vi hỗ trợ âm nhạc xem [Âm nhạc](/vi/music).
 
 # Webhook và thông báo
 

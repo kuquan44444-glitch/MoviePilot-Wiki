@@ -16,7 +16,7 @@ dateCreated: 2024-05-30T09:48:38.889Z
 Trong image Docker, MoviePilot còn tích hợp các đặc tính như `hiển thị ảo`, `mô phỏng trình duyệt`, `khởi động lại tích hợp`, `bộ nhớ đệm proxy`, **khuyến nghị cài đặt bằng Docker**.
 Khi dùng lệnh `docker run -itd` cài đặt, hãy bỏ các dòng chú thích bắt đầu bằng `#` trong đó để tránh báo lỗi.
 
-> V3 tương thích cấu hình và dữ liệu cơ sở dữ liệu của V2, plugin chưa dùng hợp đồng thay đổi của V3 có thể tái sử dụng trực tiếp; plugin cần thích ứng nên cài bản chuyên cho V3 do nhà phát triển cung cấp. Chuyển từ V2 sang V3 không cần di chuyển dữ liệu người dùng, giữ ánh xạ `/config` và cấu hình cơ sở dữ liệu gốc là được. Sao lưu dữ liệu trước, đổi image thành `jxxghp/moviepilot-v3:latest`, kéo lại và dựng lại container; không thể chỉ khởi động lại container V2 để nâng cấp xuyên phiên bản chính. Sau khi V3 hoàn thành nâng cấp cơ sở dữ liệu không đổi trực tiếp về image V2 được, cách quay lui xem [Từ V3 hạ xuống V2](/upgrade#从-v3-降级回-v2). Chi tiết xem [Giới thiệu phiên bản V3](/v3) và [Chuyển plugin V2 sang V3](https://github.com/jxxghp/MoviePilot-Plugins/blob/main/docs/V3_Plugin_Adaptation.md) của kho plugin.
+> V3 tương thích cấu hình và dữ liệu cơ sở dữ liệu của V2, plugin chưa dùng hợp đồng thay đổi của V3 có thể tái sử dụng trực tiếp; plugin cần thích ứng nên cài bản chuyên cho V3 do nhà phát triển cung cấp. Chuyển từ V2 sang V3 không cần di chuyển dữ liệu người dùng, giữ ánh xạ `/config` và cấu hình cơ sở dữ liệu gốc là được. Sao lưu dữ liệu trước, đổi image thành `jxxghp/moviepilot-v3:latest`, kéo lại và dựng lại container; không thể chỉ khởi động lại container V2 để nâng cấp xuyên phiên bản chính. Sau khi V3 hoàn thành nâng cấp cơ sở dữ liệu không đổi trực tiếp về image V2 được, cách quay lui xem [Từ V3 hạ xuống V2](/vi/upgrade). Chi tiết xem [Giới thiệu phiên bản V3](/vi/v3) và [Chuyển plugin V2 sang V3](https://github.com/jxxghp/MoviePilot-Plugins/blob/main/docs/V3_Plugin_Adaptation.md) của kho plugin.
 {.is-warning}
 
 ## docker-cli {.tabset}
@@ -224,7 +224,7 @@ services:
 
 Khi mật khẩu Redis nhúng trong URL kết nối, nếu chứa ký tự dành riêng như `@`, `:`, `/`, nên mã hóa URL đúng hoặc cấu hình chuỗi kết nối qua secret độc lập. PostgreSQL và Redis không phát hành cổng mạng công cộng, dịch vụ cùng mạng kết nối theo tên. Kiểm tra `docker compose config --quiet` trước, rồi thực thi `docker compose up -d`.
 
-Cơ sở dữ liệu và bộ nhớ đệm không phải thành phần bắt buộc cài; di chuyển và sao lưu lần lượt xem [Cơ sở dữ liệu và bộ nhớ đệm](/database), [Sao lưu và khôi phục](/backup).
+Cơ sở dữ liệu và bộ nhớ đệm không phải thành phần bắt buộc cài; di chuyển và sao lưu lần lượt xem [Cơ sở dữ liệu và bộ nhớ đệm](/vi/database), [Sao lưu và khôi phục](/vi/backup).
 
 ### V2-Bản đầy đủ tính năng
 ```shell
@@ -493,19 +493,19 @@ moviepilot logs --stdio
 moviepilot logs --frontend
 ```
 
-Thư mục cấu hình mặc định ngoài thư mục chương trình: macOS là `~/Library/Application Support/MoviePilot`, Linux là `${XDG_CONFIG_HOME:-~/.config}/moviepilot`. Nâng cấp, sao lưu, tự khởi động khi mở máy và lệnh đầy đủ xem [CLI tại máy](/cli).
+Thư mục cấu hình mặc định ngoài thư mục chương trình: macOS là `~/Library/Application Support/MoviePilot`, Linux là `${XDG_CONFIG_HOME:-~/.config}/moviepilot`. Nâng cấp, sao lưu, tự khởi động khi mở máy và lệnh đầy đủ xem [CLI tại máy](/vi/cli).
 
 # Chạy mã nguồn (gỡ lỗi phát triển)
 
 Nếu mục đích của bạn là phát triển thứ cấp, phát triển plugin hoặc liên thông frontend, tham khảo:
 
-- [CLI tại máy](/cli) hoàn thành khởi tạo môi trường chạy tại máy
-- [Phát triển plugin](/plugindev) xem giải thích liên quan chế độ phát triển
+- [CLI tại máy](/vi/cli) hoàn thành khởi tạo môi trường chạy tại máy
+- [Phát triển plugin](/vi/plugindev) xem giải thích liên quan chế độ phát triển
 
 Không khuyến nghị sao chép thủ công frontend, tài nguyên và phụ thuộc rồi khởi động riêng nhiều dự án nữa; tình huống chạy tại máy thông thường ưu tiên dùng CLI `moviepilot`.
 
 # Reverse proxy
 
-Khi cần tên miền, HTTPS hoặc gọi ngược bên ngoài, cấu hình theo [Tên miền và reverse proxy](/reverse-proxy). Proxy lớp ngoài thường trỏ lối vào Web 3000, giữ đường dẫn `/api`; phản hồi trực tuyến tìm kiếm, nhật ký, thông báo và trợ lý cần tắt đệm và bộ nhớ đệm chia sẻ.
+Khi cần tên miền, HTTPS hoặc gọi ngược bên ngoài, cấu hình theo [Tên miền và reverse proxy](/vi/reverse-proxy). Proxy lớp ngoài thường trỏ lối vào Web 3000, giữ đường dẫn `/api`; phản hồi trực tuyến tìm kiếm, nhật ký, thông báo và trợ lý cần tắt đệm và bộ nhớ đệm chia sẻ.
 
 `APP_DOMAIN` nên nhất quán tên miền truy cập thực tế. Điều kiện kết nối khóa truy cập, Web Push, App và gọi ngược khác nhau, cấu hình rồi nghiệm thu từng mục.
