@@ -6,7 +6,7 @@ Giữ nguyên: tên riêng, lệnh, biến cấu hình, placeholder, đường d
 
 ## Cách tổ chức
 
-- Wiki gốc là Wiki.js đồng bộ Git: trang gốc ở thư mục gốc kho mã, liên kết nội bộ dạng `/install`. Repo không có cơ chế đa ngôn ngữ sẵn; bản tiếng Anh đang dịch trong thư mục `en/` (checkpoint 5: 7/45 trang ưu tiên cài đặt/cấu hình/sử dụng/xử lý sự cố, tiến độ xem `en/README.md`).
+- Wiki gốc là Wiki.js đồng bộ Git: trang gốc ở thư mục gốc kho mã, liên kết nội bộ dạng `/install`. Repo không có cơ chế đa ngôn ngữ sẵn; bản tiếng Anh nằm trong thư mục `en/`, đã dịch đủ 45/45 trang ở checkpoint 7 ngày 2026-12-17 (tiến độ xem `en/README.md`).
 - Bản tiếng Việt nằm trong thư mục `vi/`, cùng tên tập tin với trang gốc. Liên kết `/vi/<trang>` trỏ trang tiếng Việt; đã dịch đủ 45/45 trang nên không còn liên kết nội bộ trỏ bản gốc tiếng Trung.
 - Để xuất bản trên wiki.movie-pilot.org, quản trị trang Wiki.js cần bật ngôn ngữ tiếng Việt (vi) và không gian tên ngôn ngữ (locale namespace) trong cấu hình trang; phần này thuộc cấu hình máy chủ Wiki.js, không nằm trong kho mã. Trước khi bật, bản dịch đọc trực tiếp trên GitHub trong thư mục `vi/`.
 
@@ -114,3 +114,8 @@ Tổng: 45 trang gốc (không tính README kho mã); đã dịch 45/45 (checkpo
 - Tiếng Việt xác nhận đủ 45/45 trang, không dịch lại phần đã xong.
 - Bắt đầu cây `en/` cùng tên tập tin: đã dịch 7 trang ưu tiên `home`, `quickstart`, `ready`, `install`, `basic`, `configuration`, `troubleshooting` kèm chỉ mục tiến độ `en/README.md`; còn 38 trang chưa dịch, liên kết trong trang tiếng Anh trỏ các trang đó vẫn về bản gốc tiếng Trung và sẽ đổi sang `/en/...` khi dịch xong.
 - Hai trang sinh tự động `configuration-reference.md` và `community.md` khi dịch tiếng Anh phải bản địa hóa ở nguồn/bộ sinh, không sửa tay bị ghi đè.
+
+## Checkpoint 7 — bản tiếng Anh đủ 45/45 (2026-12-17)
+
+- Dịch nốt 38 trang tiếng Anh còn lại (sau 7 trang ưu tiên của checkpoint 5), tiếng Anh đủ 45/45 trang kèm chỉ mục tiến độ `en/README.md`; liên kết nội bộ trong trang tiếng Anh đã đổi sang `/en/...`.
+- Hai trang sinh tự động `configuration-reference.md` và `community.md`: bản tiếng Anh dịch từ bản gốc sinh tự động ngày 2026-12-17; bản địa hóa bền vững phải làm ở nguồn/bộ sinh (`scripts/docs/generate_configuration.py`, `scripts/community_medals/`), không sửa tay bị ghi đè khi sinh lại.

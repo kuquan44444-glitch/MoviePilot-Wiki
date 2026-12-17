@@ -2,35 +2,72 @@
 
 English translation of the MoviePilot documentation (V3 main line), translated by functional context with consistent terminology: subscription, media library, media server, site, downloader, organizing into the library, media recognition, metadata, scraping, upgrading to a better release, following new episodes, filling missing episodes.
 
-Kept unchanged: proper names, commands, configuration variables, placeholders, paths, images and code blocks. Comments inside code blocks and placeholder values are translated; when copying commands, replace placeholders with your real values.
+Kept unchanged: proper names, commands, configuration variables, placeholders, paths, images and code blocks. Comments inside code blocks and placeholder values are translated; when copying commands, replace placeholders with your real values. Chinese kept intentionally where it is functional data: private/public site names, search keywords, command phrases, file-name examples and media titles.
 
 ## Organization
 
 - The original wiki is Wiki.js with Git sync: original pages live in the repository root, internal links look like `/install`. The repository has no built-in multilingual mechanism.
-- The English edition lives in the `en/` directory with the same file names as the original pages. Links in the form `/en/<page>` point to English pages; internal links without a language prefix point to original Chinese pages that are not translated yet, and will be switched to `/en/...` as those pages are translated.
+- The English edition lives in the `en/` directory with the same file names as the original pages. Internal links in English pages use the `/en/<page>` form and point to English pages.
 - To publish on wiki.movie-pilot.org, the Wiki.js site administrator needs to enable the English language (en) and locale namespace in the site configuration; that belongs to the Wiki.js server configuration, not this repository. Before that is enabled, read the translation directly on GitHub in the `en/` directory.
 - The Vietnamese edition is complete at 45/45 pages in `vi/`; see `vi/README.md` for its progress index.
 
-## Translated — checkpoint 5 (2026-12-17)
+## Translated — 45/45 pages
 
-Priority: installation, configuration, basic use, troubleshooting:
+Checkpoint 5 (2026-12-17) translated the 7 priority pages: `home.md`, `quickstart.md`, `ready.md`, `install.md`, `basic.md`, `configuration.md`, `troubleshooting.md`.
 
-| Page | Content |
+Checkpoint 7 (2026-12-17) translated the remaining 38 pages, completing 45/45 (excluding the repository README):
+
+| Page | Title |
 | --- | --- |
-| [home.md](home.md) | Home page / navigation for the whole documentation |
-| [quickstart.md](quickstart.md) | Quick start: from deployment to the first movie in the library |
-| [ready.md](ready.md) | Environment preparation: network, storage, companion services |
-| [install.md](install.md) | Installation guide: Docker, Windows, Synology, local CLI |
-| [basic.md](basic.md) | Basics: initial password, API_TOKEN, authentication, recognition, priority |
-| [configuration.md](configuration.md) | Configuration reference: configuration sources, environment variables, secrets |
-| [troubleshooting.md](troubleshooting.md) | Troubleshooting by failing stage |
+| [advanced.md](advanced.md) | Advanced |
+| [agent.md](agent.md) | Intelligent Assistant |
+| [backup.md](backup.md) | Backup and Restore |
+| [basic.md](basic.md) | Basics |
+| [classification.md](classification.md) | Automatic Classification |
+| [cli.md](cli.md) | Local CLI |
+| [community.md](community.md) | Community Honors |
+| [configuration-reference.md](configuration-reference.md) | Configuration Reference |
+| [configuration.md](configuration.md) | Configuration Reference |
+| [database.md](database.md) | Database and Cache |
+| [development.md](development.md) | Development Introduction |
+| [directories.md](directories.md) | Directories and Paths |
+| [doctor.md](doctor.md) | Doctor Diagnostics and Self-Rescue |
+| [documentation.md](documentation.md) | Building Documentation Together |
+| [download.md](download.md) | Downloading |
+| [downloaders.md](downloaders.md) | Connecting Downloaders |
+| [ecosystem.md](ecosystem.md) | Ecosystem Projects |
+| [home.md](home.md) | Getting Started |
+| [install.md](install.md) | Installation Guide |
+| [integrations.md](integrations.md) | External Integrations |
+| [mcp.md](mcp.md) | MCP Server |
+| [mediaserver.md](mediaserver.md) | Media Servers |
+| [mobile.md](mobile.md) | Mobile App and PWA |
+| [music.md](music.md) | Music |
+| [notification.md](notification.md) | Notifications |
+| [operations.md](operations.md) | Operations and Maintenance |
+| [plugin.md](plugin.md) | Plugins |
+| [plugindev.md](plugindev.md) | Plugin Development |
+| [projects.md](projects.md) | Project and Feature Map |
+| [quickstart.md](quickstart.md) | Quick Start |
+| [ready.md](ready.md) | Environment Preparation |
+| [release.md](release.md) | Release Notes |
+| [reorganize.md](reorganize.md) | File Organizing |
+| [reverse-proxy.md](reverse-proxy.md) | Domain and Reverse Proxy |
+| [search.md](search.md) | Search |
+| [security.md](security.md) | Users and Security |
+| [site.md](site.md) | Sites |
+| [storage.md](storage.md) | Storage and File Management |
+| [subscribe.md](subscribe.md) | Subscriptions |
+| [tencent_cdn_qywx.md](tencent_cdn_qywx.md) | Using Tencent Cloud CDN as a WeCom Reverse Proxy |
+| [themedev.md](themedev.md) | Theme Styles |
+| [troubleshooting.md](troubleshooting.md) | Troubleshooting |
+| [upgrade.md](upgrade.md) | Upgrading |
+| [v3.md](v3.md) | V3 Version Notes |
+| [workflow.md](workflow.md) | Workflows |
 
-Progress: 7/45 pages translated (excluding the repository README). Not yet complete.
+## Generated pages — localize at the source
 
-## Not yet translated — 38 pages
+Two pages are generated automatically; their English versions are translations of the generated originals as of 2026-12-17 and must be regenerated/checked against the source when the originals change. Localization belongs at the source/generator, not hand edits that regeneration overwrites:
 
-Next priority (core use and integrations): `site.md`, `search.md`, `downloaders.md`, `download.md`, `subscribe.md`, `directories.md`, `mediaserver.md`, `integrations.md`.
-
-Then: `advanced.md`, `agent.md`, `backup.md`, `classification.md`, `cli.md`, `database.md`, `development.md`, `doctor.md`, `documentation.md`, `ecosystem.md`, `mcp.md`, `mobile.md`, `music.md`, `notification.md`, `operations.md`, `plugin.md`, `plugindev.md`, `projects.md`, `release.md`, `reorganize.md`, `reverse-proxy.md`, `security.md`, `storage.md`, `tencent_cdn_qywx.md`, `themedev.md`, `upgrade.md`, `v3.md`, `workflow.md`.
-
-Generated pages, to be localized at the source/generator rather than hand-edited in a way that gets overwritten: `configuration-reference.md` (generated from the backend configuration model by `scripts/docs/generate_configuration.py`) and `community.md` (generated by the community medals workflow in `scripts/community_medals/`). Their English versions must be regenerated/checked against the source when the originals change.
+- `configuration-reference.md` — generated from the backend configuration model by `scripts/docs/generate_configuration.py`.
+- `community.md` — generated by the community medals workflow in `scripts/community_medals/` (`generate.py` writes the page, `medals.py` produces its content).

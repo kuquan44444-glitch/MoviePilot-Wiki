@@ -14,15 +14,15 @@ Keep the error time and full error first, then change configuration. Change only
 
 | Symptom | Check first | Topic |
 | --- | --- | --- |
-| Page does not open, startup never finishes | Container/process, backend readiness, database, startup logs | [Doctor](/doctor), [Operations](/operations) |
-| Page loads but the API fails | Frontend/backend versions, proxy destination, whether HTML is being taken as JSON | [Reverse Proxy](/reverse-proxy) |
-| Media not found or recognized wrongly | Source network, title, year, media type and source ID | [Search](/search), [Basics](/en/basic) |
-| Site login works but no resources found | Authentication qualification, site credentials, indexer type, filtering and rate limits | [Sites](/site) |
-| Subscription does not download | Status, library, target episode count, rules, refresh/search activity | [Subscriptions](/subscribe) |
-| Downloader finishes but nothing enters the library | Paths, file access, monitoring, organizing history and overwrite policy | [Directories](/directories), [Organizing](/reorganize) |
-| Library does not show new files | File readability, media server scan, MoviePilot library sync | [Media Server](/mediaserver) |
-| Notifications arrive but interaction fails | Channel authorization, account linking and feature permissions | [Users and Security](/security) |
-| Phone connection or push notification fails | Instance address, compatible versions, signing capability and device linking | [iOS and PWA](/mobile) |
+| Page does not open, startup never finishes | Container/process, backend readiness, database, startup logs | [Doctor](/en/doctor), [Operations](/en/operations) |
+| Page loads but the API fails | Frontend/backend versions, proxy destination, whether HTML is being taken as JSON | [Reverse Proxy](/en/reverse-proxy) |
+| Media not found or recognized wrongly | Source network, title, year, media type and source ID | [Search](/en/search), [Basics](/en/basic) |
+| Site login works but no resources found | Authentication qualification, site credentials, indexer type, filtering and rate limits | [Sites](/en/site) |
+| Subscription does not download | Status, library, target episode count, rules, refresh/search activity | [Subscriptions](/en/subscribe) |
+| Downloader finishes but nothing enters the library | Paths, file access, monitoring, organizing history and overwrite policy | [Directories](/en/directories), [Organizing](/en/reorganize) |
+| Library does not show new files | File readability, media server scan, MoviePilot library sync | [Media Server](/en/mediaserver) |
+| Notifications arrive but interaction fails | Channel authorization, account linking and feature permissions | [Users and Security](/en/security) |
+| Phone connection or push notification fails | Instance address, compatible versions, signing capability and device linking | [iOS and PWA](/en/mobile) |
 
 # Page or backend does not start
 
@@ -43,14 +43,14 @@ docker compose logs --tail 100 moviepilot
 docker compose exec moviepilot moviepilot doctor
 ```
 
-Adjust to the actual service name. When the container has exited, use the one-off diagnostics method in [Doctor](/doctor), reusing the original mounts and connection settings.
+Adjust to the actual service name. When the container has exited, use the one-off diagnostics method in [Doctor](/en/doctor), reusing the original mounts and connection settings.
 
 - **Database connection or migration failure**: check the actual configuration directory, database address, permissions, remaining capacity and the full Alembic error. Do not wipe the database or manually edit the revision.
 - **Plugin causing startup failure**: temporarily enter the backend in safe mode, locate the specific plugin, then handle it; do not directly delete all configuration.
 - **Port occupied**: distinguish container ports, host mappings and local service listening, and confirm a second instance is not started with the same configuration directory.
 - **Repeated restarts**: check supervisor, the container exit cause and health status; ordinary restart policies cannot fix code or dependency errors.
 
-The backend's `/health/ready` reflects whether core startup is complete better than "the port connects"; see [Operations](/operations).
+The backend's `/health/ready` reflects whether core startup is complete better than "the port connects"; see [Operations](/en/operations).
 
 # Recognition, search and subscriptions
 
@@ -58,7 +58,7 @@ The backend's `/health/ready` reflects whether core startup is complete better t
 
 Exact media search matches target identity, type, year and season/episode, and applies related rules. Original search results on the site's web page do not mean all of them suit MoviePilot's current task.
 
-Look at the specific reasons candidates were filtered first, then consider adjusting rules; do not disable all checks for the sake of quantity. For differences between direct site search and exact media search, see [Search](/search).
+Look at the specific reasons candidates were filtered first, then consider adjusting rules; do not disable all checks for the sake of quantity. For differences between direct site search and exact media search, see [Search](/en/search).
 
 ## User authentication succeeds, but a site cannot be searched
 
@@ -70,7 +70,7 @@ If only one site fails, locate that site first; do not replace every site's Cook
 
 Check whether the subscription is paused, not yet started, already satisfied by the library or upgrading to a better release; then look at candidates, filtering, refresh/search records, site waiting time and queueing. Current automatic refresh has day/night time windows; do not judge faults by the old explanation "completely stops at night".
 
-Manually specifying a paused subscription can still trigger one supplementary search, and pausing does not revoke tasks already handed to the downloader. For full semantics, see [Subscriptions](/subscribe).
+Manually specifying a paused subscription can still trigger one supplementary search, and pausing does not revoke tasks already handed to the downloader. For full semantics, see [Subscriptions](/en/subscribe).
 
 # Download, organizing and library
 
@@ -84,17 +84,17 @@ Preview is a plan; it does not lock subsequent file permissions, capacity, netwo
 
 ## File entered the library, page still shows it does not exist
 
-Check separately the destination file, the media server's own entries, scan status and MoviePilot's library sync scope. A media server query failure means unknown, not that the library is empty. See [Media Server](/mediaserver).
+Check separately the destination file, the media server's own entries, scan status and MoviePilot's library sync scope. A media server query failure means unknown, not that the library is empty. See [Media Server](/en/mediaserver).
 
 ## Music has wrong album or incomplete tracks
 
-Check tags, CUE, directories, track numbers and the specific release version; look at recognition evidence in preview first, and when needed correct by album then preview again. Covers, lyrics and audio identity are checked separately; see [Music](/music) and [Music Organizing](/reorganize).
+Check tags, CUE, directories, track numbers and the specific release version; look at recognition evidence in preview first, and when needed correct by album then preview again. Covers, lyrics and audio identity are checked separately; see [Music](/en/music) and [Music Organizing](/en/reorganize).
 
 # Hard link transfer shows error "-1"
 
 The common cause is source and destination being on different file systems, storage pools or separate container mounts, so a hard link cannot be created. Also check the actual storage type, directory permissions and destination conflicts.
 
-Following [Directories and Paths](/directories), check the shared mount root and real file system first; do not turn every link error into "automatic copy" hiding capacity and policy changes. The early V1 automatic-copy compatibility behavior applies only to historical versions; see [Release Notes](/release).
+Following [Directories and Paths](/en/directories), check the shared mount root and real file system first; do not turn every link error into "automatic copy" hiding capacity and policy changes. The early V1 automatic-copy compatibility behavior applies only to historical versions; see [Release Notes](/en/release).
 
 # Directory monitoring does not automatically organize files
 
@@ -115,7 +115,7 @@ Receiving notifications does not mean having operation permission. Current V3 me
 
 Check layer by layer: model connection, provider protocol, model name, Key, proxy, timeout, tool results and current account permissions. A normal text model does not mean voice or image capabilities work; audio has independent parameters.
 
-Do not repeatedly send the same download or delete request when the model times out; check the actual business result first. For complete settings, see [AI Assistant](/agent) and [MCP](/mcp).
+Do not repeatedly send the same download or delete request when the model times out; check the actual business result first. For complete settings, see [AI Assistant](/en/agent) and [MCP](/en/mcp).
 
 # Page does not scroll normally
 
@@ -145,7 +145,7 @@ Check whether the image, source code, Python environment and resources come from
 
 # Search reports error: `SitesHelper' object has no attribute 'async_get_indexers'`
 
-In old V2 this could be a main program and resource version mismatch. Current V3 also needs the main program and V3 resource combination checked; do not copy old minimum resource versions or mix `resources.v2`. For fixes see [Upgrade](/upgrade) and [Sites](/site).
+In old V2 this could be a main program and resource version mismatch. Current V3 also needs the main program and V3 resource combination checked; do not copy old minimum resource versions or mix `resources.v2`. For fixes see [Upgrade](/en/upgrade) and [Sites](/en/site).
 
 # Sending effective feedback
 
@@ -157,4 +157,4 @@ Please provide:
 - Full errors and necessary context from the same time period, with a Doctor summary when needed.
 - Actions already tried, and whether other sites, accounts or devices are affected.
 
-Do not send complete databases, `app.env`, Cookies, Authorization, Tokens, Passkeys or unmasked collection packages. For choosing the feedback repository see [Project and Feature Map](/projects); you can also discuss in the [discussion group](https://t.me/moviepilot_official).
+Do not send complete databases, `app.env`, Cookies, Authorization, Tokens, Passkeys or unmasked collection packages. For choosing the feedback repository see [Project and Feature Map](/en/projects); you can also discuss in the [discussion group](https://t.me/moviepilot_official).

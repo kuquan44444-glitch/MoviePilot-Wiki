@@ -16,7 +16,7 @@ dateCreated: 2024-05-30T09:48:38.889Z
 In the Docker image, MoviePilot also integrates features such as `virtual display`, `browser simulation`, `built-in restart` and `proxy cache`; **Docker installation is recommended**.
 When installing with the `docker run -itd` command, remove comment lines starting with `#` to avoid errors.
 
-> V3 is compatible with V2 configuration and database data, and plugins that do not use V3's changed contracts can be reused directly; plugins needing adaptation should use the V3-specific builds provided by their developers. Migrating from V2 to V3 does not require migrating user data; keep the original `/config` mapping and database configuration. Back up data first, change the image to `jxxghp/moviepilot-v3:latest`, pull again and rebuild the container; you cannot upgrade across major versions by merely restarting the V2 container. After V3 completes the database upgrade, you cannot switch directly back to the V2 image; for rollback see [Downgrading from V3 to V2](/upgrade). See [Introducing V3](/v3) and the plugin repository's [Migrating V2 Plugins to V3](https://github.com/jxxghp/MoviePilot-Plugins/blob/main/docs/V3_Plugin_Adaptation.md) for details.
+> V3 is compatible with V2 configuration and database data, and plugins that do not use V3's changed contracts can be reused directly; plugins needing adaptation should use the V3-specific builds provided by their developers. Migrating from V2 to V3 does not require migrating user data; keep the original `/config` mapping and database configuration. Back up data first, change the image to `jxxghp/moviepilot-v3:latest`, pull again and rebuild the container; you cannot upgrade across major versions by merely restarting the V2 container. After V3 completes the database upgrade, you cannot switch directly back to the V2 image; for rollback see [Downgrading from V3 to V2](/en/upgrade). See [Introducing V3](/en/v3) and the plugin repository's [Migrating V2 Plugins to V3](https://github.com/jxxghp/MoviePilot-Plugins/blob/main/docs/V3_Plugin_Adaptation.md) for details.
 {.is-warning}
 
 ## docker-cli {.tabset}
@@ -69,7 +69,7 @@ docker run -itd \
     -e 'UMASK=000' \
     -e 'TZ=Asia/Shanghai' \
     -e 'SUPERUSER=admin' \ #Super administrator username
-    -e 'SUPERUSER_PASSWORD=mật-khẩu-đăng-nhập-ban-đầu-của-bạn' \ #Mật khẩu ban đầu siêu quản trị
+    -e 'SUPERUSER_PASSWORD=your-initial-admin-password' \ # Initial super administrator password, change it yourself
     --restart always \
     jxxghp/moviepilot-v2:latest
 ```
@@ -93,7 +93,7 @@ docker run -itd \
     -e 'AUTH_SITE=iyuu' \
     -e 'IYUU_SIGN=xxxx' \
     -e 'SUPERUSER=admin' \
-    -e 'API_TOKEN=chuỗi-phức-tạp-nên-lớn-hơn-16-ký-tự' \
+    -e 'API_TOKEN=your-api-token' \
     --restart always \
     jxxghp/moviepilot:latest
 ```
@@ -224,7 +224,7 @@ services:
 
 When the Redis password is embedded in the connection URL and contains reserved characters such as `@`, `:`, `/`, URL-encode it correctly or configure the connection string via an independent secret. PostgreSQL and Redis do not publish public network ports; services on the same network connect by name. Check `docker compose config --quiet` first, then run `docker compose up -d`.
 
-Database and cache are not required components; for migration and backup see [Database and Cache](/database) and [Backup and Restore](/backup) respectively.
+Database and cache are not required components; for migration and backup see [Database and Cache](/en/database) and [Backup and Restore](/en/backup) respectively.
 
 ### V2 - Full-featured edition
 ```shell
@@ -253,7 +253,7 @@ services:
       - 'UMASK=000'
       - 'TZ=Asia/Shanghai'
       - 'SUPERUSER=admin'
-      - 'SUPERUSER_PASSWORD=mật-khẩu-đăng-nhập-ban-đầu-của-bạn'
+      - 'SUPERUSER_PASSWORD=your-initial-admin-password'
       - 'DB_TYPE=postgresql'
       - 'DB_POSTGRESQL_HOST=postgresql'
       - 'DB_POSTGRESQL_PORT=5432'
@@ -337,7 +337,7 @@ services:
       - 'UMASK=000'
       - 'TZ=Asia/Shanghai'
       - 'SUPERUSER=admin' #Super administrator username
-      - 'SUPERUSER_PASSWORD=mật-khẩu-đăng-nhập-ban-đầu-của-bạn' #Mật khẩu ban đầu siêu quản trị
+      - 'SUPERUSER_PASSWORD=your-initial-admin-password' # Initial super administrator password, change it yourself
 
     restart: always
     image: jxxghp/moviepilot-v2:latest
@@ -385,7 +385,7 @@ services:
       - 'UMASK=000'  #Default permission mask when creating files, 000 means no permission restriction
       - 'TZ=Asia/Shanghai'  #Set time zone to Shanghai (Asia/Shanghai)
       - 'SUPERUSER=admin'  #Set super user to admin
-      - 'SUPERUSER_PASSWORD=mật-khẩu-đăng-nhập-ban-đầu-của-bạn' #Mật khẩu ban đầu siêu quản trị
+      - 'SUPERUSER_PASSWORD=your-initial-admin-password' # Initial super administrator password, change it yourself
       - 'ADVANCED_MODE=false' #Disable advanced mode, only show simplified settings
       
     # Restart mode: 
@@ -432,7 +432,7 @@ services:
             - 'AUTH_SITE=iyuu'
             - 'IYUU_SIGN=xxxx'
             - 'SUPERUSER=admin'
-            - 'API_TOKEN=chuỗi-phức-tạp-nên-lớn-hơn-16-ký-tự'
+            - 'API_TOKEN=your-api-token'
         restart: always
         image: jxxghp/moviepilot:latest
 
@@ -493,19 +493,19 @@ moviepilot logs --stdio
 moviepilot logs --frontend
 ```
 
-The default configuration directory is outside the program directory: `~/Library/Application Support/MoviePilot` on macOS, `${XDG_CONFIG_HOME:-~/.config}/moviepilot` on Linux. For upgrade, backup, autostart on boot and full commands, see [Local CLI](/cli).
+The default configuration directory is outside the program directory: `~/Library/Application Support/MoviePilot` on macOS, `${XDG_CONFIG_HOME:-~/.config}/moviepilot` on Linux. For upgrade, backup, autostart on boot and full commands, see [Local CLI](/en/cli).
 
 # Running from source (development debugging)
 
 If your goal is secondary development, plugin development or frontend integration, refer to:
 
-- [Local CLI](/cli) to complete local runtime environment initialization
-- [Plugin Development](/plugindev) for development-mode related explanations
+- [Local CLI](/en/cli) to complete local runtime environment initialization
+- [Plugin Development](/en/plugindev) for development-mode related explanations
 
 Manually copying frontend, resources and dependencies and starting multiple projects separately is no longer recommended; for ordinary local running, prefer the `moviepilot` CLI.
 
 # Reverse proxy
 
-When a domain, HTTPS or external callbacks are needed, configure following [Domain and Reverse Proxy](/reverse-proxy). The outer proxy usually points to the web entry 3000 and keeps the `/api` path; streaming responses for search, logs, notifications and the assistant need buffering and shared cache disabled.
+When a domain, HTTPS or external callbacks are needed, configure following [Domain and Reverse Proxy](/en/reverse-proxy). The outer proxy usually points to the web entry 3000 and keeps the `/api` path; streaming responses for search, logs, notifications and the assistant need buffering and shared cache disabled.
 
 `APP_DOMAIN` should match the actual access domain. Connection conditions for passkeys, Web Push, the App and callbacks differ; verify each item after configuring.

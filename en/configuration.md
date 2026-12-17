@@ -18,7 +18,7 @@ dateCreated: 2024-05-30T09:48:02.073Z
 | Deployment secrets such as API Key, database password | Secret files or trusted deployment configuration | Secret mounts or the corresponding configuration source |
 | Site authentication | User Authentication in the avatar menu | Stored per current resource requirements |
 
-For complete main-program configuration fields, types and defaults, see the [Configuration Item Index](/configuration-reference). That index is generated from the backend configuration model and catalog; container-script-specific variables are still explained on this page and in the [Installation Guide](/en/install).
+For complete main-program configuration fields, types and defaults, see the [Configuration Item Index](/en/configuration-reference). That index is generated from the backend configuration model and catalog; container-script-specific variables are still explained on this page and in the [Installation Guide](/en/install).
 
 > Runtime configuration priority is: **explicit constructor parameters > process environment variables > `<CONFIG_DIR>/app.env` > secret files > default values**. Daily deployment mainly concerns the latter four. The UI saving successfully does not mean it can override a same-named environment variable; prefer one clear management source.
 {.is-warning}
@@ -63,7 +63,7 @@ Environment variables suit settings that must be determined before startup. Afte
 
 `AUTH_SITE` and site-specific parameters are determined by the current authentication resources. Prefer the `User Authentication` UI, which dynamically shows usable sites and required parameters; do not judge current support from fixed site tables from years ago.
 
-The environment variable method still applies to automated deployment; parameter names and meanings follow the current authentication UI and resource explanations. Authentication qualification and a site's Cookie/API Key validity are checked separately; see [Basics](/en/basic) and [Sites](/site) for details.
+The environment variable method still applies to automated deployment; parameter names and meanings follow the current authentication UI and resource explanations. Authentication qualification and a site's Cookie/API Key validity are checked separately; see [Basics](/en/basic) and [Sites](/en/site) for details.
 
 ## Basic settings
 
@@ -91,7 +91,7 @@ HTTPS can be managed by an outer reverse proxy, or configured via the Docker bui
 | `AUTO_ISSUE_CERT` | Automatic certificate issuance switch; when enabled, prepare DNS verification |
 | `DNS_PROVIDER` / `ACME_ENV_*` | acme.sh DNS provider and its authorization parameters |
 
-Manual certificates use `/config/certs/latest/fullchain.pem` and `privkey.pem`. Certificate application capability only solves certificates and listening; it does not replace domain resolution, port forwarding or access control. For reverse proxy, streaming response and passkey requirements, see [Domain and Reverse Proxy](/reverse-proxy).
+Manual certificates use `/config/certs/latest/fullchain.pem` and `privkey.pem`. Certificate application capability only solves certificates and listening; it does not replace domain resolution, port forwarding or access control. For reverse proxy, streaming response and passkey requirements, see [Domain and Reverse Proxy](/en/reverse-proxy).
 
 # Configuration file
 
@@ -124,7 +124,7 @@ List or dictionary parameters use valid JSON. Do not publicly share `config list
 | Entry | Common content |
 | --- | --- |
 | `Settings → System` | Basic, advanced, network, search, subscription, site, AI assistant and laboratory groups... |
-| `Settings → Advanced Settings → Media` | Master switch for [music features](/music), on by default; when off, hides music features and settings and stops background music branches, while keeping separate access to the music page |
+| `Settings → Advanced Settings → Media` | Master switch for [music features](/en/music), on by default; when off, hides music features and settings and stops background music branches, while keeping separate access to the music page |
 | `Settings → Connection` | Downloaders and media servers |
 | `Settings → Directories` | Storage, source and destination directories, organizing, scraping and automatic classification |
 | `Settings → Notifications` | Notification channels, message types and sending scope |
@@ -136,7 +136,7 @@ Specific groups adjust with the compatible frontend; names follow the current ve
 
 ## Basic configuration
 
-`APP_DOMAIN` is the root address of the domain users actually access; `API_V1_STR` defaults to `/api/v1` and usually needs no change; `FRONTEND_PATH` is managed by the image or CLI installation process. For differences between administrators, ordinary users and API Key, see [Users and Security](/security).
+`APP_DOMAIN` is the root address of the domain users actually access; `API_V1_STR` defaults to `/api/v1` and usually needs no change; `FRONTEND_PATH` is managed by the image or CLI installation process. For differences between administrators, ordinary users and API Key, see [Users and Security](/en/security).
 
 ## Network & proxy
 
@@ -150,15 +150,15 @@ Specific groups adjust with the compatible frontend; names follow the current ve
 - `AUTO_UPDATE_RESOURCE`: independently controls site resource checking; installing resources still needs confirmation and applies on restart.
 - `MOVIEPILOT_UPDATE_DEV`: independent development-mode switch; Docker startup tracks the development branch, and the local CLI affects the default mode of manual `update`.
 
-Ordinary restart, stable upgrade and image rebuild are explained separately in [Upgrade](/upgrade). The legacy value conversion `dev/release` is not a current way to fill these in.
+Ordinary restart, stable upgrade and image rebuild are explained separately in [Upgrade](/en/upgrade). The legacy value conversion `dev/release` is not a current way to fill these in.
 
 ## Cache
 
-Default `CACHE_BACKEND_TYPE=cachetools`. Redis connects via `CACHE_BACKEND_URL` and does not replace the main database. Image, package and temporary file caches have separate capacity or retention configuration; see [Database and Cache](/database) and [Operations](/operations).
+Default `CACHE_BACKEND_TYPE=cachetools`. Redis connects via `CACHE_BACKEND_URL` and does not replace the main database. Image, package and temporary file caches have separate capacity or retention configuration; see [Database and Cache](/en/database) and [Operations](/en/operations).
 
 ## Database configuration
 
-SQLite by default; for PostgreSQL configure `DB_TYPE` and `DB_POSTGRESQL_*`. Switching connections does not migrate old data; do not manually edit `alembic_version` to bypass schema migration. For deployment and migration boundaries see [Database and Cache](/database), and for automatic backup configuration see [Backup and Restore](/backup).
+SQLite by default; for PostgreSQL configure `DB_TYPE` and `DB_POSTGRESQL_*`. Switching connections does not migrate old data; do not manually edit `alembic_version` to bypass schema migration. For deployment and migration boundaries see [Database and Cache](/en/database), and for automatic backup configuration see [Backup and Restore](/en/backup).
 
 ## Security authentication configuration
 
@@ -166,11 +166,11 @@ SQLite by default; for PostgreSQL configure `DB_TYPE` and `DB_POSTGRESQL_*`. Swi
 
 ## Log configuration
 
-Log level, rotation size and retained count are controlled by `LOG_LEVEL`, `LOG_MAX_FILE_SIZE`, `LOG_BACKUP_COUNT`... For log format and async-write compatibility items see the [Configuration Item Index](/configuration-reference), and for reading and masking sensitive information see [Operations](/operations).
+Log level, rotation size and retained count are controlled by `LOG_LEVEL`, `LOG_MAX_FILE_SIZE`, `LOG_BACKUP_COUNT`... For log format and async-write compatibility items see the [Configuration Item Index](/en/configuration-reference), and for reading and masking sensitive information see [Operations](/en/operations).
 
 ## Security
 
-Image proxy domain configuration and private-network passthrough affect SSRF protection; configure only for clearly needed sources, and do not use wildcards to exclude all checks. For plugin code data scope, MCP keys and AI attachments, see [Users and Security](/security).
+Image proxy domain configuration and private-network passthrough affect SSRF protection; configure only for clearly needed sources, and do not use wildcards to exclude all checks. For plugin code data scope, MCP keys and AI attachments, see [Users and Security](/en/security).
 
 ## AI assistant
 
@@ -182,11 +182,11 @@ Minimum configuration is enabling `AI_AGENT_ENABLE` and choosing a usable `LLM_P
 - Image input, voice input and voice output have separate switches; audio also fills in `AUDIO_INPUT_*`, `AUDIO_OUTPUT_*` independently.
 - For timeout, context, tool and scheduled task parameters see the configuration index; do not casually release all resource limits in pursuit of speed.
 
-For use cases and channel explanations, see [AI Assistant](/agent).
+For use cases and channel explanations, see [AI Assistant](/en/agent).
 
 ## Media organizing
 
-The directories page maintains source, destination, monitoring method, organizing method and overwrite mode. `MOVIE_RENAME_FORMAT`, `TV_RENAME_FORMAT`, `MUSIC_RENAME_FORMAT` affect naming; the organizing flow, task timeout and failure retry have other independent parameters. Preview before executing; see [Directories and Paths](/directories) and [File Organizing](/reorganize).
+The directories page maintains source, destination, monitoring method, organizing method and overwrite mode. `MOVIE_RENAME_FORMAT`, `TV_RENAME_FORMAT`, `MUSIC_RENAME_FORMAT` affect naming; the organizing flow, task timeout and failure retry have other independent parameters. Preview before executing; see [Directories and Paths](/en/directories) and [File Organizing](/en/reorganize).
 
 ## Media recognition
 
@@ -194,19 +194,19 @@ The directories page maintains source, destination, monitoring method, organizin
 
 ## Media server
 
-Connection parameters are configured on the connection page; `MEDIASERVER_SYNC_INTERVAL` is the global sync-interval related item. Library sync, scan requests and playback are checked separately; see [Media Server](/mediaserver).
+Connection parameters are configured on the connection page; `MEDIASERVER_SYNC_INTERVAL` is the global sync-interval related item. Library sync, scan requests and playback are checked separately; see [Media Server](/en/mediaserver).
 
 ## Subscriptions
 
-`SUBSCRIBE_MODE` selects automatic fetching or RSS mode, `SUBSCRIBE_SEARCH` and `SUBSCRIBE_SEARCH_INTERVAL` control proactive search, and `LOCAL_EXISTS_SEARCH` relates to checking existing media. Refresh and search are not the same cycle; see [Subscriptions](/subscribe) for details.
+`SUBSCRIBE_MODE` selects automatic fetching or RSS mode, `SUBSCRIBE_SEARCH` and `SUBSCRIBE_SEARCH_INTERVAL` control proactive search, and `LOCAL_EXISTS_SEARCH` relates to checking existing media. Refresh and search are not the same cycle; see [Subscriptions](/en/subscribe) for details.
 
 ## Sites
 
-Site details maintain credentials, RSS, priority and connection parameters. Browser simulation, FlareSolverr... are special-scenario capabilities and do not mean every site must enable them. For current resource support and error types, see [Sites](/site).
+Site details maintain credentials, RSS, priority and connection parameters. Browser simulation, FlareSolverr... are special-scenario capabilities and do not mean every site must enable them. For current resource support and error types, see [Sites](/en/site).
 
 ## Search & download
 
-Global search sources, filter rules and specific subscription conditions together affect results. Downloaders and directories are maintained via their pages; for actual types and defaults of advanced items such as `SEARCH_RESOURCE_PAGES`, see the index. For current directory selection in manual download, see [Download](/download).
+Global search sources, filter rules and specific subscription conditions together affect results. Downloaders and directories are maintained via their pages; for actual types and defaults of advanced items such as `SEARCH_RESOURCE_PAGES`, see the index. For current directory selection in manual download, see [Download](/en/download).
 
 ## CookieCloud
 
@@ -214,27 +214,27 @@ The UI maintains the service address, user key, end-to-end encryption password a
 
 ## Background services
 
-Task IDs follow the current scheduler list, viewable via `moviepilot scheduler list`. `MP_SERVER_HOST` refers to the peripheral central service, not this machine's backend API address; for related boundaries see [External Integrations](/integrations).
+Task IDs follow the current scheduler list, viewable via `moviepilot scheduler list`. `MP_SERVER_HOST` refers to the peripheral central service, not this machine's backend API address; for related boundaries see [External Integrations](/en/integrations).
 
 ## Plugins
 
-The plugin market and per-plugin configuration are maintained separately. `PLUGIN_INSTALL_FROM_RELEASE`, `PLUGIN_RELEASE_TIMEOUT`, `PLUGIN_AUTO_RELOAD`... control server installation and development behavior; for dependency and V3 compatibility requirements see [Plugins](/plugin) and [Plugin Development](/plugindev).
+The plugin market and per-plugin configuration are maintained separately. `PLUGIN_INSTALL_FROM_RELEASE`, `PLUGIN_RELEASE_TIMEOUT`, `PLUGIN_AUTO_RELOAD`... control server installation and development behavior; for dependency and V3 compatibility requirements see [Plugins](/en/plugin) and [Plugin Development](/en/plugindev).
 
 ## Sharing
 
-Usage statistics, plugin statistics, subscriptions and workflow sharing have separate switches. Before enabling, understand the sending scope; do not share credentials, private RSS or workflows without sensitive information masked. For central service responsibilities, see [Project and Feature Map](/projects).
+Usage statistics, plugin statistics, subscriptions and workflow sharing have separate switches. Before enabling, understand the sending scope; do not share credentials, private RSS or workflows without sensitive information masked. For central service responsibilities, see [Project and Feature Map](/en/projects).
 
 ## Cloud drives
 
-Alibaba cloud drive, 115 and pooled storage complete authorization and access verification on the directories page first. Main-program open platform identifiers are not the user's own credentials; do not merely edit global identifiers in place of actual account authorization. See [Storage and File Management](/storage).
+Alibaba cloud drive, 115 and pooled storage complete authorization and access verification on the directories page first. Main-program open platform identifiers are not the user's own credentials; do not merely edit global identifiers in place of actual account authorization. See [Storage and File Management](/en/storage).
 
 ## Personalization
 
-UI settings, wallpaper, primary color... fall within user or client scope, and adjustable items differ between the App and ordinary web. Confirm you are adjusting the current account and current entry first; see [iOS and PWA](/mobile) and [Interface Theming](/themedev).
+UI settings, wallpaper, primary color... fall within user or client scope, and adjustable items differ between the App and ordinary web. Confirm you are adjusting the current account and current entry first; see [iOS and PWA](/en/mobile) and [Interface Theming](/en/themedev).
 
 ## Performance
 
-`RUST_ACCEL`, `BIG_MEMORY_MODE`, encoding probing and background concurrency affect different stages. Look at load and bottlenecks first, then adjust item by item; do not increase the full-featured instance's background process count by raising `API_WORKERS`. See [Operations](/operations).
+`RUST_ACCEL`, `BIG_MEMORY_MODE`, encoding probing and background concurrency affect different stages. Look at load and bottlenecks first, then adjust item by item; do not increase the full-featured instance's background process count by raising `API_WORKERS`. See [Operations](/en/operations).
 
 ## Data cleanup
 
@@ -246,11 +246,11 @@ After enabling scheduled data cleanup, subscription rounds generated from search
 - `DATA_CLEANUP_SUBSCRIBE_ACTIVITY_DAYS` keeps other final-state rounds for 90 days by default.
 
 Setting an item to `0` disables time-based cleanup for that round type. In-progress rounds, rounds awaiting retry and subscription lifecycle events are kept.
-When SQLite main database disk space needs releasing, compaction can be arranged while stopped. See [Database and Cache](/database#sqlite).
+When SQLite main database disk space needs releasing, compaction can be arranged while stopped. See [Database and Cache](/en/database#sqlite).
 
 # Settings item and variable cross-reference
 
-For complete static fields, types, defaults and source commits, see the [Configuration Item Index](/configuration-reference). When confirming a specific parameter in the current version:
+For complete static fields, types, defaults and source commits, see the [Configuration Item Index](/en/configuration-reference). When confirming a specific parameter in the current version:
 
 ```shell
 moviepilot config keys
@@ -261,11 +261,11 @@ The index does not show actual runtime values. External management, compatibilit
 
 # Installing Redis
 
-Not required for first deployment. When external cache is needed, set authentication, network, persistence and the connection URL following [Database and Cache](/database); for full combined deployment see the [Installation Guide](/en/install). Do not misjudge an anonymous `PING` failing against password-protected Redis as the service not having started.
+Not required for first deployment. When external cache is needed, set authentication, network, persistence and the connection URL following [Database and Cache](/en/database); for full combined deployment see the [Installation Guide](/en/install). Do not misjudge an anonymous `PING` failing against password-protected Redis as the service not having started.
 
 # Installing Postgresql
 
-Not required for first deployment. For differences between new deployments and version directories see [Database and Cache](/database); before migrating, use [Backup and Restore](/backup) to create a consistent backup, and do not copy old pinned revisions or table-dropping scripts.
+Not required for first deployment. For differences between new deployments and version directories see [Database and Cache](/en/database); before migrating, use [Backup and Restore](/en/backup) to create a consistent backup, and do not copy old pinned revisions or table-dropping scripts.
 
 # External service paths
 
@@ -275,4 +275,4 @@ Common callback paths:
 - Webhook: `/api/v1/webhook?token=<API_TOKEN>&source=<configuration-name>`.
 - HTTP MCP: `/api/v1/mcp`, prefer the `X-API-KEY` request header.
 
-Different notification channels do not necessarily all use the same HTTP callback. For complete authentication and applicable scope, see [External Integrations](/integrations), [Notifications](/notification) and [MCP](/mcp).
+Different notification channels do not necessarily all use the same HTTP callback. For complete authentication and applicable scope, see [External Integrations](/en/integrations), [Notifications](/en/notification) and [MCP](/en/mcp).

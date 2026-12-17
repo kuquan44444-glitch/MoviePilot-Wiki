@@ -22,9 +22,9 @@ MoviePilot handles recognition, search, subscriptions, download orchestration an
 # 1. Install and initialize
 
 1. Read [Environment Preparation](/en/ready) and confirm the device running MoviePilot can reach metadata, sites and release resources.
-2. New users should prefer the V3 single-container Compose example in the [Installation Guide](/en/install); without Docker, see [Local CLI](/cli). SQLite and the built-in cache are enough to start; there is no need to set up PostgreSQL or Redis first.
+2. New users should prefer the V3 single-container Compose example in the [Installation Guide](/en/install); without Docker, see [Local CLI](/en/cli). SQLite and the built-in cache are enough to start; there is no need to set up PostgreSQL or Redis first.
 3. Open `http://server-address:3000`. On first initialization, the V3 web UI creates the administrator username, password and API Key, then you log in. Do not follow old V1/V2 screenshots looking for a random administrator password in the logs.
-4. If accessing via a domain, HTTPS or a phone, check the [access entry](/reverse-proxy) first, then enable address-dependent features such as notification callbacks and passkeys.
+4. If accessing via a domain, HTTPS or a phone, check the [access entry](/en/reverse-proxy) first, then enable address-dependent features such as notification callbacks and passkeys.
 
 > Upgrades keep using the original configuration directory. Do not create a new empty `/config` for an upgrade and then think data is lost, and do not let two MoviePilot instances write to the same database at once.
 {.is-warning}
@@ -46,13 +46,13 @@ An easy-to-troubleshoot example on a single disk:
 - When seeding needs to continue, prefer hard links or copying; moving changes the source file location.
 - Hard links require the same file system and a shared mount root in the containers. Across machines or cloud drives, evaluate copying first.
 
-For complete examples covering the same machine, remote downloaders and differing paths, see [Directories and Paths](/directories).
+For complete examples covering the same machine, remote downloaders and differing paths, see [Directories and Paths](/en/directories).
 
 # 3. Connect the downloader and media server
 
 1. In `Settings → Connection → Downloader`, add a downloader, enable it, select it as default, and test the connection.
 2. Fill in the download address as **an address reachable from the environment running MoviePilot**. `localhost` inside a container refers to that container itself, not the host or another container.
-3. Check the downloader's save path; if paths do not match, configure mapping as described in [Downloader Connection](/downloaders). Mapping only converts paths; it does not transfer remote files to this machine.
+3. Check the downloader's save path; if paths do not match, configure mapping as described in [Downloader Connection](/en/downloaders). Mapping only converts paths; it does not transfer remote files to this machine.
 4. In the connection settings, add a media server, select the libraries to sync, and confirm the libraries can be read. The library folders in the media server must see the organizing destination.
 
 If you only organize files, you can skip the downloader for now; without a media server you can first verify files are written to disk, but that does not confirm library deduplication and playback.
@@ -63,7 +63,7 @@ In the avatar menu under `User Authentication`, choose a currently supported aut
 
 Then in site management, add the sites used for search and subscriptions, maintain the Cookie, API Key or other parameters each site needs, and test connectivity. **User authentication passing** and **a given site being searchable and downloadable** are two different checks; one succeeding does not mean the other is configured.
 
-For syncing Cookies from the browser, see [Sites](/site). Do not paste Cookies, Passkeys or full download links into public feedback.
+For syncing Cookies from the browser, see [Sites](/en/site). Do not paste Cookies, Passkeys or full download links into public feedback.
 
 # 5. Manually complete one library import
 
@@ -80,11 +80,11 @@ These five steps verify different stages. "Download submitted successfully" is n
 | Desired effect | Configure next | How to confirm |
 | --- | --- | --- |
 | Organize after download completes | Directory downloader monitoring, or suitable directory monitoring | A successful organizing record appears after a download completes |
-| Continuously follow new episodes and fill missing ones | [Subscriptions](/subscribe) and filter rules | Check subscription progress, refresh activity and download records |
-| Split directories by movies, TV and music | [Automatic Classification](/classification) | Preview classification and check the destination directory |
-| Receive messages after download and library import | [Notifications](/notification) | Both test messages and real business messages are received |
-| Run multiple actions in order | [Workflow](/workflow) | Manually run a small-scope workflow first |
-| Manage from a phone and home-screen info | [iOS and PWA](/mobile) | Verify real-device connection, permissions and notifications separately |
+| Continuously follow new episodes and fill missing ones | [Subscriptions](/en/subscribe) and filter rules | Check subscription progress, refresh activity and download records |
+| Split directories by movies, TV and music | [Automatic Classification](/en/classification) | Preview classification and check the destination directory |
+| Receive messages after download and library import | [Notifications](/en/notification) | Both test messages and real business messages are received |
+| Run multiple actions in order | [Workflow](/en/workflow) | Manually run a small-scope workflow first |
+| Manage from a phone and home-screen info | [iOS and PWA](/en/mobile) | Verify real-device connection, permissions and notifications separately |
 
 # First-time acceptance checklist
 
@@ -93,6 +93,6 @@ These five steps verify different stages. "Download submitted successfully" is n
 - Media identity, year and season/episode are recognized correctly.
 - The paths the downloader and MoviePilot use for the same file correspond to each other.
 - The organizing method fits seeding needs, without mistakenly using move or overwrite.
-- At least one [backup and database check](/backup) has been done.
+- At least one [backup and database check](/en/backup) has been done.
 
 When problems occur, check by failing stage starting from [Troubleshooting](/en/troubleshooting), keep logs and records first, then adjust configuration.

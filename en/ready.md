@@ -38,7 +38,7 @@ Third-party relays can access the content they forward, so choose a trusted serv
 
 - Put the configuration directory and media on reliable, persistent storage, leaving space for the database, backups, logs and temporary operations.
 - For container deployment, check host mounts, user UID/GID and NAS ACLs; having host root permission does not mean the container identity can write.
-- Local V3 is prepared by the installer with Python 3.14+ and uv; see [Local CLI](/cli) for details.
+- Local V3 is prepared by the installer with Python 3.14+ and uv; see [Local CLI](/en/cli) for details.
 - When using directory event monitoring, Linux needs sufficient inotify quota. Only adjust host limits according to the actual monitoring scale when the corresponding shortage error appears in the logs.
 
 On Linux you can first check read-only:
@@ -48,7 +48,7 @@ sysctl fs.inotify.max_user_watches
 sysctl fs.inotify.max_user_instances
 ```
 
-Do not copy host kernel tuning commands into non-Linux systems or containers, and do not unconditionally raise limits to extreme values. For event support of SMB, NFS and cloud drive mounts, see [Directories and Paths](/directories).
+Do not copy host kernel tuning commands into non-Linux systems or containers, and do not unconditionally raise limits to extreme values. For event support of SMB, NFS and cloud drive mounts, see [Directories and Paths](/en/directories).
 
 # Sites
 
@@ -60,25 +60,25 @@ The authentication scope changes with resource updates; the selectable items in 
 
 ### Downloader
 
-Built-in connections include qBittorrent, Transmission and rTorrent. Enable the corresponding Web API / RPC first, set the account and a persistent download directory, then test the connection from MoviePilot. For specific fields and path mapping, see [Downloader Connection](/downloaders).
+Built-in connections include qBittorrent, Transmission and rTorrent. Enable the corresponding Web API / RPC first, set the account and a persistent download directory, then test the connection from MoviePilot. For specific fields and path mapping, see [Downloader Connection](/en/downloaders).
 
 ### Media server
 
-Used for playback display, library deduplication and refresh after import; choose as needed from the types supported by your version, such as Emby, Jellyfin, Plex, 极影视, 飞牛影视, 绿联影视, Navidrome and Vyo. Capabilities differ per service, and music requires a service with music support; see [Media Server](/mediaserver).
+Used for playback display, library deduplication and refresh after import; choose as needed from the types supported by your version, such as Emby, Jellyfin, Plex, 极影视, 飞牛影视, 绿联影视, Navidrome and Vyo. Capabilities differ per service, and music requires a service with music support; see [Media Server](/en/mediaserver).
 
 ### CookieCloud
 
-Used to sync site Cookies from the browser, via a supported remote service or MoviePilot's built-in service. The browser side still needs the [CookieCloud extension](https://github.com/easychen/CookieCloud), maintaining the corresponding service address, user key and end-to-end encryption password. Syncing does not replace site accounts and user authentication; see [Sites](/site).
+Used to sync site Cookies from the browser, via a supported remote service or MoviePilot's built-in service. The browser side still needs the [CookieCloud extension](https://github.com/easychen/CookieCloud), maintaining the corresponding service address, user key and end-to-end encryption password. Syncing does not replace site accounts and user authentication; see [Sites](/en/site).
 
 ### Docker manager
 
 Being able to edit Compose, view logs, pull images and rebuild containers is enough; there is no need to expose an extra container management panel for MoviePilot. Before formal operations, confirm the configuration directory, data volumes and environment variables are preserved.
 
-The V3 single container can start with SQLite and the in-process cache; PostgreSQL and Redis are optional, see [Database and Cache](/database).
+The V3 single container can start with SQLite and the in-process cache; PostgreSQL and Redis are optional, see [Database and Cache](/en/database).
 
 ### Overseerr/Jellyseerr
 
-When multiple people need to pick movies, request and approve, this kind of request management tool can be evaluated; MoviePilot connects subscriptions through part of the Radarr/Sonarr-compatible interface. Verify MoviePilot's own complete flow first, then connect external approval; see [External Integrations](/integrations).
+When multiple people need to pick movies, request and approve, this kind of request management tool can be evaluated; MoviePilot connects subscriptions through part of the Radarr/Sonarr-compatible interface. Verify MoviePilot's own complete flow first, then connect external approval; see [External Integrations](/en/integrations).
 
 ![Overseerr/Jellyseerr interface](/seerr.png)
 

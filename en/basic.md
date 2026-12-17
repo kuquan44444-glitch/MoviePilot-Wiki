@@ -26,7 +26,7 @@ After logging in, you can change the password in `Settings -> Users`.
 {.is-danger}
 
 # API_TOKEN
-A fresh V3 web installation generates and saves the API Key on the initialization page, and after login it is maintained in the system basic settings. This is administrator-level integration information, at least 16 characters; do not rely on startup logs to find it or print it in plain text publicly. After changing it, update consumers such as MCP, Webhook and message callbacks in sync. For full permissions and rotation guidance, see [Users and Security](/security).
+A fresh V3 web installation generates and saves the API Key on the initialization page, and after login it is maintained in the system basic settings. This is administrator-level integration information, at least 16 characters; do not rely on startup logs to find it or print it in plain text publicly. After changing it, update consumers such as MCP, Webhook and message callbacks in sync. For full permissions and rotation guidance, see [Users and Security](/en/security).
 
 The following is historical V2 behavior:
 
@@ -34,7 +34,7 @@ For security, V2 checks at each startup whether `API_TOKEN` meets the minimum se
 
 - The log file path is the `logs/moviepilot.log` file under the directory mapped to `/config`.
 - Search for the keyword `API_TOKEN` to quickly locate the relevant log content.
-- If you want to connect MoviePilot in third-party Agent tools such as OpenClaw or Claude Code, the same `API_TOKEN` is used as the MCP authentication key; see [MCP Server](/mcp).
+- If you want to connect MoviePilot in third-party Agent tools such as OpenClaw or Claude Code, the same `API_TOKEN` is used as the MCP authentication key; see [MCP Server](/en/mcp).
 
 # User authentication
 **To control the number of users and avoid large-scale abuse**, MoviePilot introduced a PT user authentication mechanism; you need an account within the authentication site scope to use the software's resource search, subscription and download features. This measure is unrelated to profit and is a reluctant lesson learned from failures on the NAStool journey.
@@ -59,8 +59,8 @@ MoviePilot parses resource names with built-in rules, extracts title keywords, a
 The V1/V2 first-installation wizard uses `themoviedb` as the recognition source by default, to reduce recognition drift from switching sources at first use. V3 first initialization only creates the administrator and API Key; complete settings such as the recognition source are adjusted as needed after login.
 
 MoviePilot's built-in recognition program is optimized for PT site resources, but in practice not all resources are named conventionally, especially **cloud drive, BT and anime** resources; besides the built-in recognition rules, the following methods currently improve the recognition rate:
-- `Custom recognition words`: set manual rules to preprocess resource titles to meet recognition format requirements; see the related explanation in the [Advanced](/advanced) chapter.
-- `Recognition enhancement`: for example, after enabling recognition enhancement in the `ChatGPT` plugin, ChatGPT's AI capability can assist MoviePilot in analyzing resource names and supplementing recognition information; see the related explanation in the [Plugins](/plugin) chapter.
+- `Custom recognition words`: set manual rules to preprocess resource titles to meet recognition format requirements; see the related explanation in the [Advanced](/en/advanced) chapter.
+- `Recognition enhancement`: for example, after enabling recognition enhancement in the `ChatGPT` plugin, ChatGPT's AI capability can assist MoviePilot in analyzing resource names and supplementing recognition information; see the related explanation in the [Plugins](/en/plugin) chapter.
 - `Complete the metadata`: log in to http://www.themoviedb.org, add metadata, alternative titles and translated titles, convenient for yourself and for others.
 
 > In the top right of the web management UI, `Shortcuts -> Recognition` opens a recognition test window to quickly determine how a resource name is recognized.
@@ -72,14 +72,14 @@ Compared with finding more resources, **MoviePilot leans toward finding resource
 
 Therefore, search and subscriptions in MoviePilot's default mode both perform matching; the matching process uses metadata to determine whether a resource is that movie or TV show, and **if it is not, or is doubtful, the resource is filtered out and not used**. This is also why many MoviePilot users find fewer resources than searching directly on the site.
 
-Of course, MoviePilot also provides a non-matching direct site search as a manual search supplement; see the explanation in the [Search](/search) chapter.
+Of course, MoviePilot also provides a non-matching direct site search as a manual search supplement; see the explanation in the [Search](/en/search) chapter.
 
 # Priority
 `Priority` is a core concept in MoviePilot, and many scenarios have priority settings, for example `site priority`, `directory priority`, `filter rule priority`, `classification strategy priority`...
 
 Understand priority according to each setting's semantics: ordered configurations such as directories usually prefer earlier items, and the UI supports drag-and-drop adjustment where available. The first-matching filter rule and the quality score saved when upgrading to a better release are not the same kind of ordinal number; do not directly compare values across different pages.
 
-- `Site priority`: in site-priority mode, resources from earlier-ranked sites are downloaded first; see the explanation in the [Sites](/site) chapter.
-- `Directory priority`: earlier-ranked download and library directories are matched first, and a match is used; see the explanations in the [Download](/download) and [File Organizing](/reorganize) chapters.
-- `Filter rule priority`: rules are matched in priority order, and the priority of the first matching rule becomes the resource's priority; if none match, the resource is filtered out; see the explanation in the [Subscriptions](/subscribe) chapter.
-- `Classification strategy priority`: matched top-down in configuration order, and a match uses that category; see the explanation in the [Advanced](/advanced) chapter.
+- `Site priority`: in site-priority mode, resources from earlier-ranked sites are downloaded first; see the explanation in the [Sites](/en/site) chapter.
+- `Directory priority`: earlier-ranked download and library directories are matched first, and a match is used; see the explanations in the [Download](/en/download) and [File Organizing](/en/reorganize) chapters.
+- `Filter rule priority`: rules are matched in priority order, and the priority of the first matching rule becomes the resource's priority; if none match, the resource is filtered out; see the explanation in the [Subscriptions](/en/subscribe) chapter.
+- `Classification strategy priority`: matched top-down in configuration order, and a match uses that category; see the explanation in the [Advanced](/en/advanced) chapter.
