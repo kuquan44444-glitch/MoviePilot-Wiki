@@ -45,7 +45,7 @@ Năng lực thường gặp gồm:
 - Trong kênh hỗ trợ năng lực tệp đính kèm gửi tập tin, và do hệ thống lưu tệp đính kèm gốc, rồi giao đường dẫn tập tin tại máy cho trợ lý thông minh xử lý
 - Trong kênh hỗ trợ năng lực giọng nói gửi giọng nói, và trước hoàn thành nhận diện giọng nói, rồi tiếp tục đối thoại trợ lý thông minh
 
-Về mục cấu hình của chính trợ lý thông minh, cách dùng CLI, công tắc đầu vào ảnh v.v., tham khảo [Trợ lý thông minh](/agent).
+Về mục cấu hình của chính trợ lý thông minh, cách dùng CLI, công tắc đầu vào ảnh v.v., tham khảo [Trợ lý thông minh](/vi/agent).
 {.is-info}
 
 # WeChat

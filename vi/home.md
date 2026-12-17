@@ -18,7 +18,7 @@ dateCreated: 2024-05-30T04:38:01.345Z
 > Vui lòng không đăng hoặc trích dẫn bất kỳ nội dung nào của wiki này trên **bất kỳ nền tảng trong nước (Trung Quốc) nào**, hạn chế nhắc tên đầy đủ `MoviePilot` nơi công cộng trong nước; nếu thật cần, hãy dùng tên viết tắt: `MP`.
 {.is-danger}
 
-> Bản tiếng Việt đang dịch theo từng đợt. Liên kết dạng `/vi/...` là trang đã dịch; liên kết dạng `/...` còn lại vẫn là bản gốc tiếng Trung, danh sách tiến độ xem tại `vi/README.md` trong kho GitHub.
+> Bản tiếng Việt đã dịch đủ 45/45 trang. Liên kết dạng `/vi/...` là trang tiếng Việt; danh sách tiến độ xem tại `vi/README.md` trong kho GitHub.
 {.is-info}
 
 # Bắt đầu sử dụng
@@ -39,7 +39,7 @@ Tài liệu này lấy **V3** làm dòng chính hiện tại. Nội dung riêng 
 - [Hướng dẫn cài đặt *Docker, Windows, gói Synology và triển khai tại máy.*](/vi/install)
 - [CLI tại máy *Cài đặt, khởi tạo và quản lý bằng dòng lệnh trên macOS/Linux.*](/vi/cli)
 - [Tham chiếu cấu hình *Nguồn cấu hình, lối vào giao diện và cài đặt thường dùng.*](/vi/configuration)
-- [Chỉ mục mục cấu hình *Kiểu, giá trị mặc định và công dụng sinh từ mã nguồn.*](/configuration-reference)
+- [Chỉ mục mục cấu hình *Kiểu, giá trị mặc định và công dụng sinh từ mã nguồn.*](/vi/configuration-reference)
 - [Thư mục và đường dẫn *Ánh xạ container, khớp thư mục và điều kiện hard link.*](/vi/directories)
 {.links-list}
 
@@ -67,7 +67,7 @@ Nên chạy thông **nhận diện → tìm kiếm → tải xuống → sắp x
 - [Thông báo *Kênh thông báo, loại tin nhắn và tương tác từ xa.*](/vi/notification)
 - [Người dùng và bảo mật *Tài khoản, ủy quyền kênh, API Key và khóa truy cập (passkey).*](/vi/security)
 - [Plugin *Chợ plugin, cài đặt, nâng cấp và dữ liệu plugin.*](/vi/plugin)
-- [Trợ lý thông minh *Cài đặt mô hình, công cụ, kỹ năng và tình huống sử dụng.*](/agent)
+- [Trợ lý thông minh *Cài đặt mô hình, công cụ, kỹ năng và tình huống sử dụng.*](/vi/agent)
 - [MCP *Kết nối HTTP cho Agent bên thứ ba và khám phá tham số.*](/vi/mcp)
 - [iOS và PWA *Cài đặt, kết nối, nhiều phiên bản, thông báo và widget.*](/vi/mobile)
 - [Tích hợp bên ngoài *Seerr, Webhook, OCR và trung tâm tin nhắn riêng.*](/vi/integrations)
@@ -100,7 +100,7 @@ Nên chạy thông **nhận diện → tìm kiếm → tải xuống → sắp x
 - [:question: Hỏi đáp trao đổi *Vào nhóm Telegram trao đổi, tôn trọng người khác, giao tiếp văn minh lịch sự.*](https://t.me/moviepilot_official)
 - [:fire: Báo lỗi *Trước khi gửi, định vị khâu bị lỗi và chuẩn bị nhật ký đã che thông tin nhạy cảm.*](https://github.com/jxxghp/MoviePilot/issues/new?assignees=&labels=bug&projects=&template=bug_report.yml&title=%5B%E9%94%99%E8%AF%AF%E6%8A%A5%E5%91%8A%5D%3A+)
 - [:bulb: Đề xuất tính năng *Hoan nghênh đề xuất cải tiến có tình huống sử dụng cụ thể.*](https://github.com/jxxghp/MoviePilot/issues/new?assignees=&labels=feature+request&projects=&template=feature_request.yml&title=%5BFeature+Request%5D%3A+)
-- [Vinh danh cộng đồng *Người cùng xây dựng, huy chương và quy tắc thống kê.*](/community)
+- [Vinh danh cộng đồng *Người cùng xây dựng, huy chương và quy tắc thống kê.*](/vi/community)
 {.links-list}
 
 # Kho mã dự án

@@ -59,7 +59,7 @@ Sao lưu mặc định trong `database_backup/` của thư mục cấu hình, c�
 | `DB_BACKUP_RETENTION_DAYS` | `30` | Số ngày giữ tại máy, `0` biểu thị không dọn theo thời gian |
 | `DB_BACKUP_MAX_COUNT` | `30` | Số bản tối đa giữ tại máy, `0` biểu thị không dọn theo số lượng |
 
-Chi tiết cấu hình xem [Chỉ mục mục cấu hình](/configuration-reference). Sao lưu tự động và điểm khôi phục trước nâng cấp không thể thay thế sao lưu khác máy; khi đĩa cấu hình hư hỏng, sao lưu trong cùng thư mục cũng có thể cùng mất.
+Chi tiết cấu hình xem [Chỉ mục mục cấu hình](/vi/configuration-reference). Sao lưu tự động và điểm khôi phục trước nâng cấp không thể thay thế sao lưu khác máy; khi đĩa cấu hình hư hỏng, sao lưu trong cùng thư mục cũng có thể cùng mất.
 
 # Lưu trữ thư mục cấu hình
 

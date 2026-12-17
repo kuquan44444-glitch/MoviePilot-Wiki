@@ -115,7 +115,7 @@ Nhận thông báo không đồng nghĩa có quyền thao tác. Thành viên V3 
 
 Kiểm tra theo từng lớp kết nối mô hình, giao thức nhà cung cấp, tên mô hình, Key, proxy, hết thời gian, kết quả công cụ và quyền tài khoản hiện tại. Mô hình văn bản bình thường không có nghĩa năng lực giọng nói hoặc hình ảnh cũng dùng được, âm thanh có tham số độc lập.
 
-Đừng khi mô hình hết thời gian mà gửi lặp lại cùng yêu cầu tải hoặc xóa, kiểm tra kết quả nghiệp vụ thực tế trước. Cài đặt đầy đủ xem [Trợ lý thông minh](/agent), [MCP](/vi/mcp).
+Đừng khi mô hình hết thời gian mà gửi lặp lại cùng yêu cầu tải hoặc xóa, kiểm tra kết quả nghiệp vụ thực tế trước. Cài đặt đầy đủ xem [Trợ lý thông minh](/vi/agent), [MCP](/vi/mcp).
 
 # Trang không cuộn bình thường được
 

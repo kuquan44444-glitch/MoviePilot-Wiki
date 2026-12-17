@@ -18,7 +18,7 @@ dateCreated: 2024-05-30T09:48:02.073Z
 | Bí mật triển khai như API Key, mật khẩu cơ sở dữ liệu | Tập tin secret hoặc cấu hình triển khai tin cậy | Gắn kết secret hoặc nguồn cấu hình tương ứng |
 | Xác thực trang nguồn | Xác thực người dùng trong menu ảnh đại diện | Lưu theo yêu cầu tài nguyên hiện tại |
 
-Trường cấu hình chương trình chính đầy đủ, kiểu và giá trị mặc định xem [Chỉ mục mục cấu hình](/configuration-reference). Chỉ mục đó sinh từ mô hình cấu hình backend và danh mục; biến chuyên của script container vẫn giải thích ở trang này và [Hướng dẫn cài đặt](/vi/install).
+Trường cấu hình chương trình chính đầy đủ, kiểu và giá trị mặc định xem [Chỉ mục mục cấu hình](/vi/configuration-reference). Chỉ mục đó sinh từ mô hình cấu hình backend và danh mục; biến chuyên của script container vẫn giải thích ở trang này và [Hướng dẫn cài đặt](/vi/install).
 
 > Độ ưu tiên cấu hình chạy là: **tham số cấu tạo tường minh > biến môi trường tiến trình > `<CONFIG_DIR>/app.env` > tập tin secret > giá trị mặc định**. Triển khai hằng ngày chủ yếu quan tâm bốn mục sau. Giao diện lưu thành công không có nghĩa nó ghi đè được biến môi trường cùng tên; ưu tiên dùng một nguồn quản lý rõ ràng.
 {.is-warning}
@@ -166,7 +166,7 @@ Mặc định SQLite; dùng PostgreSQL cấu hình `DB_TYPE` và `DB_POSTGRESQL_
 
 ## Cấu hình nhật ký
 
-Cấp nhật ký, dung lượng luân chuyển và số bản giữ do `LOG_LEVEL`, `LOG_MAX_FILE_SIZE`, `LOG_BACKUP_COUNT`... kiểm soát. Định dạng nhật ký và mục tương thích ghi bất đồng bộ xem [Chỉ mục mục cấu hình](/configuration-reference), đọc và che thông tin nhạy cảm xem [Vận hành](/vi/operations).
+Cấp nhật ký, dung lượng luân chuyển và số bản giữ do `LOG_LEVEL`, `LOG_MAX_FILE_SIZE`, `LOG_BACKUP_COUNT`... kiểm soát. Định dạng nhật ký và mục tương thích ghi bất đồng bộ xem [Chỉ mục mục cấu hình](/vi/configuration-reference), đọc và che thông tin nhạy cảm xem [Vận hành](/vi/operations).
 
 ## Bảo mật
 
@@ -182,7 +182,7 @@ Cấu hình tối thiểu là bật `AI_AGENT_ENABLE`, chọn `LLM_PROVIDER`, `L
 - Nhập hình ảnh, nhập giọng nói, xuất giọng nói công tắc riêng; âm thanh còn điền độc lập `AUDIO_INPUT_*`, `AUDIO_OUTPUT_*`.
 - Tham số hết thời gian, ngữ cảnh, công cụ và tác vụ hẹn giờ xem chỉ mục cấu hình, không vì theo đuổi tốc độ mà thả tùy tiện mọi giới hạn tài nguyên.
 
-Tình huống sử dụng và giải thích kênh xem [Trợ lý thông minh](/agent).
+Tình huống sử dụng và giải thích kênh xem [Trợ lý thông minh](/vi/agent).
 
 ## Sắp xếp media
 
@@ -250,7 +250,7 @@ Khi cần giải phóng không gian đĩa cơ sở dữ liệu chính SQLite chi
 
 # Bảng đối chiếu mục cài đặt và biến
 
-Trường tĩnh đầy đủ, kiểu, giá trị mặc định và commit nguồn xem [Chỉ mục mục cấu hình](/configuration-reference). Khi cần xác nhận tham số cụ thể phiên bản hiện tại:
+Trường tĩnh đầy đủ, kiểu, giá trị mặc định và commit nguồn xem [Chỉ mục mục cấu hình](/vi/configuration-reference). Khi cần xác nhận tham số cụ thể phiên bản hiện tại:
 
 ```shell
 moviepilot config keys

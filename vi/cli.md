@@ -158,7 +158,7 @@ moviepilot agent --session cli-debug-1 giúp tôi xem vì sao không tự độn
 moviepilot agent --new-session giúp tôi tổng kết vấn đề rõ ràng trong cấu hình
 ```
 
-Trước bật trợ lý thông minh và cấu hình mô hình dùng được. CLI Agent trong tiến trình độc lập tại máy lắp ráp năng lực chính thức; cùng người dùng và phiên có thể khôi phục lịch sử bền vững, không phải bộ truy vấn nhật ký chỉ đọc. Khi cần giới hạn hành động trong nhu cầu rõ ràng, chi tiết xem [Trợ lý thông minh](/agent).
+Trước bật trợ lý thông minh và cấu hình mô hình dùng được. CLI Agent trong tiến trình độc lập tại máy lắp ráp năng lực chính thức; cùng người dùng và phiên có thể khôi phục lịch sử bền vững, không phải bộ truy vấn nhật ký chỉ đọc. Khi cần giới hạn hành động trong nhu cầu rõ ràng, chi tiết xem [Trợ lý thông minh](/vi/agent).
 
 ## Cấu hình, công cụ và lên lịch
 

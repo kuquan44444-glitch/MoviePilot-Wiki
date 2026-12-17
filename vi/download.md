@@ -40,7 +40,7 @@ Sau khi kênh tin nhắn kết nối và lấy được ủy quyền kênh tươ
 
 Phiên bản V1 qua bảo trì biến `AUTO_DOWNLOAD_USER` đặt khi tìm từ xa là tự động chọn tốt nhất tải xuống hay gửi danh sách tài nguyên để người dùng chọn, phiên bản V2 có thể trực tiếp trong giao diện chỉnh cài đặt.
 
-Nếu đồng thời đã bật trợ lý thông minh, các lối vào tin nhắn này còn có thể tiếp tục đảm nhận năng lực tương tác từ xa của trợ lý thông minh, ví dụ gửi văn bản, hình ảnh, tập tin hoặc tin nhắn thoại phân tích thêm vấn đề. Xem [Thông báo](/vi/notification) và [Trợ lý thông minh](/agent).
+Nếu đồng thời đã bật trợ lý thông minh, các lối vào tin nhắn này còn có thể tiếp tục đảm nhận năng lực tương tác từ xa của trợ lý thông minh, ví dụ gửi văn bản, hình ảnh, tập tin hoặc tin nhắn thoại phân tích thêm vấn đề. Xem [Thông báo](/vi/notification) và [Trợ lý thông minh](/vi/agent).
 
 # Điều chỉnh tác vụ tải
 

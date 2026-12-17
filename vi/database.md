@@ -75,7 +75,7 @@ Quy ước thư mục và nâng cấp ảnh chính thức xem [Giải thích ả
 
 ## Hồ kết nối
 
-Kích thước hồ mặc định và tham số tràn xem [Chỉ mục mục cấu hình](/configuration-reference). Trước khi tăng lớn hồ kết nối, nên đối chiếu tổng hạn mức `max_connections` cơ sở dữ liệu, hồ kết nối đồng bộ và bất đồng bộ, kết nối plugin và máy khách khác.
+Kích thước hồ mặc định và tham số tràn xem [Chỉ mục mục cấu hình](/vi/configuration-reference). Trước khi tăng lớn hồ kết nối, nên đối chiếu tổng hạn mức `max_connections` cơ sở dữ liệu, hồ kết nối đồng bộ và bất đồng bộ, kết nối plugin và máy khách khác.
 
 MoviePilot đầy đủ chức năng dùng một API worker đơn. Đừng qua tăng lớn `API_WORKERS` giải quyết vấn đề đồng thời cơ sở dữ liệu, nếu không sẽ liên quan chạy trùng mặt điều khiển lên lịch, giám sát và plugin; chẩn đoán xem [Doctor](/vi/doctor).
 

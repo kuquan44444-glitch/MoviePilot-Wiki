@@ -78,4 +78,4 @@ Cách dùng:
 - Khi chuyển từ `Kết quả gốc` sang `Kết quả gợi ý AI`, sẽ tự động lưu điều kiện lọc hiện tại
 - Lại chuyển về `Kết quả gốc`, sẽ tự động khôi phục điều kiện lọc ban đầu
 
-Cách cấu hình trợ lý thông minh xem tại [Trợ lý thông minh](/agent) và [Tham chiếu cấu hình](/vi/configuration).
+Cách cấu hình trợ lý thông minh xem tại [Trợ lý thông minh](/vi/agent) và [Tham chiếu cấu hình](/vi/configuration).

@@ -63,7 +63,7 @@ Ghi thẻ và bìa âm nhạc của MoviePilot hiện tại sẽ bảo vệ ngu�
 | Ưu tiên phát hành | `MUSIC_RELEASE_REGION_PRIORITY`, `MUSIC_RELEASE_SCRIPT_PRIORITY` |
 | Lời bài hát trực tuyến | `LRCLIB_BASE_URL`, `AMLL_BASE_URL` và plugin lời bài hát đã cài |
 
-Giá trị mặc định và giải thích xem [Chỉ mục mục cấu hình](/configuration-reference). Lời bài hát, bìa thiếu không nhất định có nghĩa nhận diện âm thanh thất bại, nên kiểm tra riêng nguồn và nhật ký.
+Giá trị mặc định và giải thích xem [Chỉ mục mục cấu hình](/vi/configuration-reference). Lời bài hát, bìa thiếu không nhất định có nghĩa nhận diện âm thanh thất bại, nên kiểm tra riêng nguồn và nhật ký.
 
 Công tắc CUE biểu thị có đọc thông tin liên quan hay không, không nên dựa vào đó cho rằng mọi định dạng nguyên track đều tự động chia thành bài hát độc lập. Lấy xem trước sắp xếp, định dạng âm thanh hỗ trợ và kết quả thực tế làm chuẩn.
 

@@ -7,7 +7,7 @@ Giữ nguyên: tên riêng, lệnh, biến cấu hình, placeholder, đường d
 ## Cách tổ chức
 
 - Wiki gốc là Wiki.js đồng bộ Git: trang gốc ở thư mục gốc kho mã, liên kết nội bộ dạng `/install`. Repo không có cơ chế đa ngôn ngữ sẵn và không có bản tiếng Anh.
-- Bản tiếng Việt nằm trong thư mục `vi/`, cùng tên tập tin với trang gốc. Liên kết `/vi/<trang>` trỏ trang đã dịch; liên kết `/<trang>` còn lại trỏ bản gốc tiếng Trung chưa dịch.
+- Bản tiếng Việt nằm trong thư mục `vi/`, cùng tên tập tin với trang gốc. Liên kết `/vi/<trang>` trỏ trang tiếng Việt; đã dịch đủ 45/45 trang nên không còn liên kết nội bộ trỏ bản gốc tiếng Trung.
 - Để xuất bản trên wiki.movie-pilot.org, quản trị trang Wiki.js cần bật ngôn ngữ tiếng Việt (vi) và không gian tên ngôn ngữ (locale namespace) trong cấu hình trang; phần này thuộc cấu hình máy chủ Wiki.js, không nằm trong kho mã. Trước khi bật, bản dịch đọc trực tiếp trên GitHub trong thư mục `vi/`.
 
 ## Đã dịch — checkpoint 1 (2026-12-17)
@@ -90,10 +90,14 @@ Nhà phát triển và khác:
 | [themedev.md](themedev.md) | Phong cách chủ đề: CSS tùy chỉnh |
 | [documentation.md](documentation.md) | Cùng xây tài liệu: định dạng Wiki.js, kiểm chứng mã nguồn, kiểm tra tại máy |
 
-## Chưa dịch — danh sách còn lại
+## Đã dịch thêm — checkpoint 4 (2026-12-17)
 
-- `agent` (trợ lý thông minh, trang dịch thủ công cuối cùng còn lại)
-- `configuration-reference` (chỉ mục sinh tự động từ mã nguồn, không dịch thủ công)
-- `community` (bảng vinh danh sinh tự động, không dịch thủ công)
+Dịch nốt 3 trang còn lại, đồng thời cập nhật liên kết chéo trong các trang đã dịch trước đó trỏ tới 3 trang này sang `/vi/...`.
 
-Tổng: 45 trang gốc (không tính README kho mã); đã dịch 42 (checkpoint 1: 7, checkpoint 2: 8, checkpoint 3: 27), còn lại 3 (trong đó `configuration-reference` và `community` là trang sinh tự động).
+| Trang | Nội dung |
+| --- | --- |
+| [agent.md](agent.md) | Trợ lý thông minh: năng lực, cài đặt WEB/LLM/âm thanh, công cụ, kỹ năng, quyền, hình tượng, tình huống thường gặp |
+| [configuration-reference.md](configuration-reference.md) | Chỉ mục mục cấu hình: 290 mục, 36 nhóm, kiểu/giá trị mặc định/giải thích (dịch từ bản gốc sinh tự động từ mã nguồn; mã nguồn đổi thì sinh lại bản gốc rồi đối chiếu cập nhật) |
+| [community.md](community.md) | Vinh danh cộng đồng: quy tắc huy chương và bảng vinh danh (dịch từ bản gốc sinh tự động ngày 2026-12-17; danh sách đổi theo lần sinh sau, cần đối chiếu cập nhật) |
+
+Tổng: 45 trang gốc (không tính README kho mã); đã dịch 45/45 (checkpoint 1: 7, checkpoint 2: 8, checkpoint 3: 27, checkpoint 4: 3), không còn trang chưa dịch.

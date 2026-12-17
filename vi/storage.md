@@ -75,7 +75,7 @@ MoviePilot kết nối ổ đĩa mạng, không đại diện Emby, Plex hoặc 
 
 Đĩa tại máy thường dùng được giám sát sự kiện. Chia sẻ mạng, gắn ổ đĩa mạng và dịch vụ tổng hợp chưa chắc cung cấp sự kiện tập tin đầy đủ, có thể theo tình huống chọn quét tương thích, giám sát trình tải hoặc quy trình công việc định giờ.
 
-Thời gian sửa thư mục không luôn theo thay đổi tập tin con cập nhật, vì vậy cài đặt ảnh chụp không thể áp cùng giá trị tới mọi lưu trữ. Mục nâng cao liên quan hiện tại gồm `RCLONE_SNAPSHOT_CHECK_FOLDER_MODTIME`, `OPENLIST_SNAPSHOT_CHECK_FOLDER_MODTIME` và `ALIPAN_SNAPSHOT_CHECK_FOLDER_MODTIME`, giá trị mặc định xem [Chỉ mục mục cấu hình](/configuration-reference).
+Thời gian sửa thư mục không luôn theo thay đổi tập tin con cập nhật, vì vậy cài đặt ảnh chụp không thể áp cùng giá trị tới mọi lưu trữ. Mục nâng cao liên quan hiện tại gồm `RCLONE_SNAPSHOT_CHECK_FOLDER_MODTIME`, `OPENLIST_SNAPSHOT_CHECK_FOLDER_MODTIME` và `ALIPAN_SNAPSHOT_CHECK_FOLDER_MODTIME`, giá trị mặc định xem [Chỉ mục mục cấu hình](/vi/configuration-reference).
 
 # Nâng cấp và quay lại
 

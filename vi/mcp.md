@@ -287,4 +287,4 @@ Nếu công cụ Agent nào đó chỉ hỗ trợ `stdio` hoặc cưỡng ép y�
 
 - [Cơ bản](/vi/basic)
 - [Tham chiếu cấu hình](/vi/configuration)
-- [Trợ lý thông minh](/agent)
+- [Trợ lý thông minh](/vi/agent)
