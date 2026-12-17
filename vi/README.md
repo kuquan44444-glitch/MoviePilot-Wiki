@@ -6,7 +6,7 @@ Giữ nguyên: tên riêng, lệnh, biến cấu hình, placeholder, đường d
 
 ## Cách tổ chức
 
-- Wiki gốc là Wiki.js đồng bộ Git: trang gốc ở thư mục gốc kho mã, liên kết nội bộ dạng `/install`. Repo không có cơ chế đa ngôn ngữ sẵn và không có bản tiếng Anh.
+- Wiki gốc là Wiki.js đồng bộ Git: trang gốc ở thư mục gốc kho mã, liên kết nội bộ dạng `/install`. Repo không có cơ chế đa ngôn ngữ sẵn; bản tiếng Anh đang dịch trong thư mục `en/` (checkpoint 5: 7/45 trang ưu tiên cài đặt/cấu hình/sử dụng/xử lý sự cố, tiến độ xem `en/README.md`).
 - Bản tiếng Việt nằm trong thư mục `vi/`, cùng tên tập tin với trang gốc. Liên kết `/vi/<trang>` trỏ trang tiếng Việt; đã dịch đủ 45/45 trang nên không còn liên kết nội bộ trỏ bản gốc tiếng Trung.
 - Để xuất bản trên wiki.movie-pilot.org, quản trị trang Wiki.js cần bật ngôn ngữ tiếng Việt (vi) và không gian tên ngôn ngữ (locale namespace) trong cấu hình trang; phần này thuộc cấu hình máy chủ Wiki.js, không nằm trong kho mã. Trước khi bật, bản dịch đọc trực tiếp trên GitHub trong thư mục `vi/`.
 
@@ -108,3 +108,9 @@ Tổng: 45 trang gốc (không tính README kho mã); đã dịch 45/45 (checkpo
 - **Liên kết chéo:** rà 1.173 liên kết trong `vi/`; 320 liên kết nội bộ đã trỏ `/vi/...` và 45 liên kết tập tin tương đối trong trang chỉ mục này đều trỏ trang tiếng Việt, không còn liên kết nội dung trỏ bản gốc tiếng Trung. Loại trừ có chủ đích: 4 liên kết dạng `/install`, `/directories`, `/quickstart`, `/troubleshooting` nằm trong khối mã ví dụ ở `documentation.md` (minh họa định dạng liên kết gốc của Wiki), cùng các liên kết ngoài tới kho mã/script/issue của MoviePilot-Wiki.
 - **Tiếng Trung còn sót:** quét chữ Hán trong `vi/` còn 32 dòng sau đợt bổ sung này, đều thuộc loại giữ nguyên có chủ đích: thuật ngữ gốc đối chiếu trong ngoặc, tên riêng trang nguồn/dịch vụ, lệnh và từ khóa thật phải gõ nguyên văn, ví dụ tên tập tin/tên phim, giá trị định dạng đổi tên mặc định và đường dẫn tập tin ảnh gốc. Không còn đoạn văn tiếng Trung chưa dịch.
 - **Bản tiếng Anh:** kiểm chứng ngày 2026-12-17, repo chưa có cây `en/` và chưa có cơ chế đa ngôn ngữ sẵn; bản gốc tiếng Trung ở thư mục gốc là bản duy nhất ngoài `vi/`. Phạm vi nếu làm tiếng Anh: 45 trang gốc (không tính README kho mã), khoảng 433 KB Markdown, trong đó lớn nhất là `community.md`, `configuration-reference.md` và `agent.md`; cần tạo cây `en/` cùng tên tập tin, đổi liên kết chéo sang `/en/...`, giữ nguyên ảnh/lệnh/biến cấu hình và bật ngôn ngữ tiếng Anh trên Wiki.js khi xuất bản. Đợt bổ sung này không dịch tiếng Anh; đây là việc riêng cần quyết định phạm vi và checkpoint riêng.
+
+## Checkpoint 5 — bản tiếng Anh (2026-12-17)
+
+- Tiếng Việt xác nhận đủ 45/45 trang, không dịch lại phần đã xong.
+- Bắt đầu cây `en/` cùng tên tập tin: đã dịch 7 trang ưu tiên `home`, `quickstart`, `ready`, `install`, `basic`, `configuration`, `troubleshooting` kèm chỉ mục tiến độ `en/README.md`; còn 38 trang chưa dịch, liên kết trong trang tiếng Anh trỏ các trang đó vẫn về bản gốc tiếng Trung và sẽ đổi sang `/en/...` khi dịch xong.
+- Hai trang sinh tự động `configuration-reference.md` và `community.md` khi dịch tiếng Anh phải bản địa hóa ở nguồn/bộ sinh, không sửa tay bị ghi đè.
