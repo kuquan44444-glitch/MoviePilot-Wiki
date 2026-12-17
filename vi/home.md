@@ -40,7 +40,7 @@ Tài liệu này lấy **V3** làm dòng chính hiện tại. Nội dung riêng 
 - [CLI tại máy *Cài đặt, khởi tạo và quản lý bằng dòng lệnh trên macOS/Linux.*](/cli)
 - [Tham chiếu cấu hình *Nguồn cấu hình, lối vào giao diện và cài đặt thường dùng.*](/vi/configuration)
 - [Chỉ mục mục cấu hình *Kiểu, giá trị mặc định và công dụng sinh từ mã nguồn.*](/configuration-reference)
-- [Thư mục và đường dẫn *Ánh xạ container, khớp thư mục và điều kiện hard link.*](/directories)
+- [Thư mục và đường dẫn *Ánh xạ container, khớp thư mục và điều kiện hard link.*](/vi/directories)
 {.links-list}
 
 # Hướng dẫn sử dụng
@@ -48,13 +48,13 @@ Tài liệu này lấy **V3** làm dòng chính hiện tại. Nội dung riêng 
 Nên chạy thông **nhận diện → tìm kiếm → tải xuống → sắp xếp → máy chủ media quét** trước, rồi mới bật đăng ký theo dõi và các tự động hóa khác.
 
 - [Cơ bản *Khởi tạo, xác thực người dùng, nhận diện và độ ưu tiên.*](/vi/basic)
-- [Trang nguồn *Thông tin đăng nhập trang nguồn, chỉ mục, CookieCloud và kết nối.*](/site)
-- [Tìm kiếm *Media, tài nguyên trên trang nguồn, tìm kiếm trực tuyến và gợi ý AI.*](/search)
-- [Kết nối trình tải *Loại trình tải, đường dẫn lưu và ánh xạ đường dẫn.*](/downloaders)
-- [Tải xuống *Tải thủ công, sắp xếp tự động và tương tác từ xa.*](/download)
-- [Đăng ký theo dõi *Theo dõi tập mới, bổ sung tập thiếu, làm mới, tìm kiếm và nâng cấp bản tốt hơn.*](/subscribe)
+- [Trang nguồn *Thông tin đăng nhập trang nguồn, chỉ mục, CookieCloud và kết nối.*](/vi/site)
+- [Tìm kiếm *Media, tài nguyên trên trang nguồn, tìm kiếm trực tuyến và gợi ý AI.*](/vi/search)
+- [Kết nối trình tải *Loại trình tải, đường dẫn lưu và ánh xạ đường dẫn.*](/vi/downloaders)
+- [Tải xuống *Tải thủ công, sắp xếp tự động và tương tác từ xa.*](/vi/download)
+- [Đăng ký theo dõi *Theo dõi tập mới, bổ sung tập thiếu, làm mới, tìm kiếm và nâng cấp bản tốt hơn.*](/vi/subscribe)
 - [Sắp xếp tập tin *Cách sắp xếp, chính sách ghi đè, xem trước và sắp xếp lại.*](/reorganize)
-- [Máy chủ media *Kết nối, đồng bộ thư viện, làm mới và lối vào phát.*](/mediaserver)
+- [Máy chủ media *Kết nối, đồng bộ thư viện, làm mới và lối vào phát.*](/vi/mediaserver)
 - [Âm nhạc *Tìm kiếm, đăng ký theo dõi, sắp xếp và lấy thông tin bài hát, album.*](/music)
 - [Phân loại tự động *Danh mục, quy tắc, xem trước, phân tích ảnh hưởng và phát hành.*](/classification)
 - [Lưu trữ và quản lý tập tin *Tại máy, SMB, ổ đĩa đám mây và lưu trữ gộp.*](/storage)
@@ -70,7 +70,7 @@ Nên chạy thông **nhận diện → tìm kiếm → tải xuống → sắp x
 - [Trợ lý thông minh *Cài đặt mô hình, công cụ, kỹ năng và tình huống sử dụng.*](/agent)
 - [MCP *Kết nối HTTP cho Agent bên thứ ba và khám phá tham số.*](/mcp)
 - [iOS và PWA *Cài đặt, kết nối, nhiều phiên bản, thông báo và widget.*](/mobile)
-- [Tích hợp bên ngoài *Seerr, Webhook, OCR và trung tâm tin nhắn riêng.*](/integrations)
+- [Tích hợp bên ngoài *Seerr, Webhook, OCR và trung tâm tin nhắn riêng.*](/vi/integrations)
 - [Dự án xung quanh *Ứng dụng khách cộng đồng và tiện ích trình duyệt.*](/ecosystem)
 {.links-list}
 

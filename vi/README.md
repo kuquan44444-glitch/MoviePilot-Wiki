@@ -24,16 +24,31 @@ Giữ nguyên: tên riêng, lệnh, biến cấu hình, placeholder, đường d
 | [configuration.md](configuration.md) | Tham chiếu cấu hình: nguồn cấu hình, biến môi trường, secrets |
 | [troubleshooting.md](troubleshooting.md) | Xử lý sự cố theo từng khâu |
 
+## Đã dịch thêm — checkpoint 2 (2026-12-17)
+
+Ưu tiên sử dụng lõi và tích hợp: trang nguồn → tìm kiếm → trình tải → tải xuống → đăng ký theo dõi → thư mục/đường dẫn → máy chủ media → tích hợp bên ngoài. Đồng thời cập nhật liên kết chéo trong các trang checkpoint 1 trỏ tới 8 trang này sang `/vi/...`.
+
+| Trang | Nội dung |
+| --- | --- |
+| [site.md](site.md) | Trang nguồn: danh sách hỗ trợ, chỉ mục V3, AniBT, Cookie/CookieCloud, độ ưu tiên |
+| [search.md](search.md) | Tìm kiếm: media, tài nguyên, âm nhạc, chính xác/mờ, dạng luồng, gợi ý AI |
+| [downloaders.md](downloaders.md) | Kết nối trình tải: qBittorrent/Transmission/rTorrent, ánh xạ đường dẫn, sắp xếp tự động |
+| [download.md](download.md) | Tải xuống: thư mục tải, tải thủ công/âm nhạc/từ xa, điều chỉnh tác vụ |
+| [subscribe.md](subscribe.md) | Đăng ký theo dõi: theo dõi tập mới, bổ sung tập thiếu, nâng cấp bản tốt hơn, làm mới/tìm kiếm |
+| [directories.md](directories.md) | Thư mục và đường dẫn: gắn container, ánh xạ, trình tải từ xa, hard link |
+| [mediaserver.md](mediaserver.md) | Máy chủ media: kết nối, đồng bộ tồn kho, làm mới, phát, âm nhạc |
+| [integrations.md](integrations.md) | Tích hợp bên ngoài: Seerr, Webhook, OCR, MoviePilot-Server/AppPush, API |
+
 ## Chưa dịch — danh sách còn lại
 
 Các trang dưới đây vẫn là bản gốc tiếng Trung ở thư mục gốc, sẽ dịch ở checkpoint tiếp theo theo thứ tự người dùng cần (sử dụng → kết nối/mở rộng → bảo trì → nhà phát triển). Không dịch máy móc hàng loạt để giữ chất lượng thuật ngữ.
 
-Sử dụng: `site`, `search`, `downloaders`, `download`, `subscribe`, `reorganize`, `directories`, `mediaserver`, `music`, `classification`, `storage`, `workflow`, `advanced`
+Sử dụng: `reorganize`, `music`, `classification`, `storage`, `workflow`, `advanced`
 
-Kết nối và mở rộng: `notification`, `security`, `plugin`, `agent`, `mcp`, `mobile`, `integrations`, `ecosystem`
+Kết nối và mở rộng: `notification`, `security`, `plugin`, `agent`, `mcp`, `mobile`, `ecosystem`
 
 Bảo trì và xử lý sự cố: `upgrade`, `backup`, `database`, `reverse-proxy`, `operations`, `doctor`, `release`, `cli`, `v3`, `tencent_cdn_qywx`
 
 Nhà phát triển và khác: `projects`, `development`, `plugindev`, `themedev`, `documentation`, `configuration-reference` (chỉ mục sinh tự động từ mã nguồn), `community` (bảng vinh danh sinh tự động, không dịch thủ công)
 
-Tổng: 45 trang gốc (không tính README kho mã); đã dịch 7, còn lại 38 (trong đó `configuration-reference` và `community` là trang sinh tự động).
+Tổng: 45 trang gốc (không tính README kho mã); đã dịch 15 (checkpoint 1: 7, checkpoint 2: 8), còn lại 30 (trong đó `configuration-reference` và `community` là trang sinh tự động).

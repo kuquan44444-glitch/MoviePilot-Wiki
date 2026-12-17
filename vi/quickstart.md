@@ -46,13 +46,13 @@ Một ví dụ cùng ổ đĩa dễ kiểm tra sự cố:
 - Khi cần tiếp tục seed, ưu tiên cân nhắc hard link hoặc sao chép; di chuyển sẽ thay đổi vị trí tập tin nguồn.
 - Hard link yêu cầu cùng hệ thống tập tin và giữ gốc gắn kết chung trong container. Khác máy hoặc ổ đĩa đám mây thì đánh giá theo phương án sao chép trước.
 
-Ví dụ đầy đủ cùng máy, trình tải từ xa và khác đường dẫn xem [Thư mục và đường dẫn](/directories).
+Ví dụ đầy đủ cùng máy, trình tải từ xa và khác đường dẫn xem [Thư mục và đường dẫn](/vi/directories).
 
 # 3. Kết nối trình tải và máy chủ media
 
 1. Trong `Cài đặt → Kết nối → Trình tải` thêm trình tải, bật, chọn mục mặc định, kiểm tra kết nối.
 2. Địa chỉ tải xuống điền **địa chỉ mà môi trường chạy MoviePilot truy cập được**. `localhost` trong container chỉ chính container đó, không phải máy chủ hay container khác.
-3. Kiểm tra đường dẫn lưu của trình tải; đường dẫn không khớp thì cấu hình ánh xạ theo [Kết nối trình tải](/downloaders). Ánh xạ chỉ chuyển đổi đường dẫn, không truyền tập tin từ xa về máy này.
+3. Kiểm tra đường dẫn lưu của trình tải; đường dẫn không khớp thì cấu hình ánh xạ theo [Kết nối trình tải](/vi/downloaders). Ánh xạ chỉ chuyển đổi đường dẫn, không truyền tập tin từ xa về máy này.
 4. Trong cài đặt kết nối thêm máy chủ media, chọn thư viện cần đồng bộ, xác nhận đọc được thư viện. Thư mục thư viện trong máy chủ media phải nhìn thấy đích sắp xếp.
 
 Chỉ sắp xếp tập tin thì có thể bỏ qua trình tải trước; chưa triển khai máy chủ media thì có thể kiểm chứng tập tin đã ghi xuống đĩa trước, nhưng không thể dựa vào đó xác nhận khâu chống trùng thư viện và phát phim.
@@ -63,7 +63,7 @@ Trong menu ảnh đại diện, mục `Xác thực người dùng`, chọn trang
 
 Sau đó trong quản lý trang nguồn, thêm trang dùng để tìm kiếm, đăng ký theo dõi, duy trì Cookie, API Key hoặc tham số khác trang đó cần, rồi kiểm tra kết nối. **Xác thực người dùng đạt** và **một trang nguồn nào đó tìm được, tải được** là hai kiểm tra khác nhau; một bên thành công không có nghĩa bên kia đã cấu hình xong.
 
-Cách đồng bộ Cookie từ trình duyệt xem [Trang nguồn](/site). Đừng dán Cookie, Passkey hoặc liên kết tải đầy đủ vào phản hồi công khai.
+Cách đồng bộ Cookie từ trình duyệt xem [Trang nguồn](/vi/site). Đừng dán Cookie, Passkey hoặc liên kết tải đầy đủ vào phản hồi công khai.
 
 # 5. Thủ công hoàn thành một lần vào thư viện
 
@@ -80,7 +80,7 @@ Năm bước này kiểm chứng các khâu khác nhau. "Gửi tải thành côn
 | Hiệu quả cần | Tiếp theo cấu hình | Cách xác nhận |
 | --- | --- | --- |
 | Tải xong thì sắp xếp | Giám sát trình tải của thư mục, hoặc giám sát thư mục phù hợp | Một lần tải xong xuất hiện bản ghi sắp xếp thành công |
-| Liên tục theo dõi tập mới, bổ sung tập thiếu | [Đăng ký theo dõi](/subscribe) và quy tắc lọc | Xem tiến độ đăng ký, hoạt động làm mới và bản ghi tải |
+| Liên tục theo dõi tập mới, bổ sung tập thiếu | [Đăng ký theo dõi](/vi/subscribe) và quy tắc lọc | Xem tiến độ đăng ký, hoạt động làm mới và bản ghi tải |
 | Chia thư mục theo phim điện ảnh, phim truyền hình, âm nhạc | [Phân loại tự động](/classification) | Xem trước phân loại và kiểm tra thư mục đích |
 | Nhận tin nhắn sau khi tải, vào thư viện | [Thông báo](/notification) | Cả tin kiểm tra và tin nghiệp vụ thật đều nhận được |
 | Nhiều hành động chạy theo thứ tự | [Quy trình](/workflow) | Chạy thủ công một quy trình phạm vi nhỏ trước |

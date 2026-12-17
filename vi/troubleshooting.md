@@ -16,11 +16,11 @@ Giữ lại thời gian lỗi và lỗi đầy đủ trước, rồi mới sửa
 | --- | --- | --- |
 | Trang không mở được, khởi động mãi | Container/tiến trình, backend sẵn sàng, cơ sở dữ liệu, nhật ký khởi động | [Doctor](/doctor), [Vận hành](/operations) |
 | Có trang nhưng giao diện lập trình (API) thất bại | Phiên bản frontend/backend, đích proxy, có lấy HTML làm JSON không | [Reverse proxy](/reverse-proxy) |
-| Không tìm thấy media hoặc nhận diện sai | Mạng nguồn, tiêu đề, năm, loại media và ID nguồn | [Tìm kiếm](/search), [Cơ bản](/vi/basic) |
-| Trang nguồn đăng nhập được nhưng không tìm thấy tài nguyên | Tư cách xác thực, thông tin đăng nhập trang, loại chỉ mục, sàng lọc và giới hạn lưu lượng | [Trang nguồn](/site) |
-| Đăng ký theo dõi không tải | Trạng thái, thư viện, số tập mục tiêu, quy tắc, hoạt động làm mới/tìm kiếm | [Đăng ký theo dõi](/subscribe) |
-| Trình tải xong mà không vào thư viện | Đường dẫn, truy cập tập tin, giám sát, lịch sử sắp xếp và chính sách ghi đè | [Thư mục](/directories), [Sắp xếp](/reorganize) |
-| Thư viện không hiển thị tập tin mới | Tập tin đọc được, máy chủ quét, đồng bộ thư viện MoviePilot | [Máy chủ media](/mediaserver) |
+| Không tìm thấy media hoặc nhận diện sai | Mạng nguồn, tiêu đề, năm, loại media và ID nguồn | [Tìm kiếm](/vi/search), [Cơ bản](/vi/basic) |
+| Trang nguồn đăng nhập được nhưng không tìm thấy tài nguyên | Tư cách xác thực, thông tin đăng nhập trang, loại chỉ mục, sàng lọc và giới hạn lưu lượng | [Trang nguồn](/vi/site) |
+| Đăng ký theo dõi không tải | Trạng thái, thư viện, số tập mục tiêu, quy tắc, hoạt động làm mới/tìm kiếm | [Đăng ký theo dõi](/vi/subscribe) |
+| Trình tải xong mà không vào thư viện | Đường dẫn, truy cập tập tin, giám sát, lịch sử sắp xếp và chính sách ghi đè | [Thư mục](/vi/directories), [Sắp xếp](/reorganize) |
+| Thư viện không hiển thị tập tin mới | Tập tin đọc được, máy chủ quét, đồng bộ thư viện MoviePilot | [Máy chủ media](/vi/mediaserver) |
 | Thông báo gửi được nhưng không tương tác được | Ủy quyền kênh, liên kết tài khoản và quyền tính năng | [Người dùng và bảo mật](/security) |
 | Điện thoại kết nối hoặc đẩy thông báo thất bại | Địa chỉ phiên bản, phiên bản tương thích, năng lực ký và liên kết thiết bị | [iOS và PWA](/mobile) |
 
@@ -58,7 +58,7 @@ Sửa theo tên dịch vụ thực tế. Khi container đã thoát, dùng cách 
 
 Tìm kiếm media chính xác sẽ khớp danh tính mục tiêu, loại, năm và mùa/tập, áp dụng quy tắc liên quan. Kết quả tìm kiếm gốc trên trang web của trang nguồn không đồng nghĩa tất cả đều phù hợp nhiệm vụ hiện tại của MoviePilot.
 
-Xem nguyên nhân cụ thể ứng viên bị lọc trước, rồi mới cân nhắc điều chỉnh quy tắc; đừng vì số lượng mà tắt mọi kiểm tra. Khác biệt tìm trực tiếp trang nguồn và tìm media chính xác xem [Tìm kiếm](/search).
+Xem nguyên nhân cụ thể ứng viên bị lọc trước, rồi mới cân nhắc điều chỉnh quy tắc; đừng vì số lượng mà tắt mọi kiểm tra. Khác biệt tìm trực tiếp trang nguồn và tìm media chính xác xem [Tìm kiếm](/vi/search).
 
 ## Xác thực người dùng thành công, nhưng một trang nguồn không tìm được
 
@@ -70,7 +70,7 @@ Chỉ một trang thất bại thì định vị trang đó trước, không vì
 
 Kiểm tra đăng ký có tạm dừng, chưa bắt đầu, đã thỏa thư viện hoặc đang nâng cấp bản tốt hơn không; rồi xem ứng viên, lọc, bản ghi làm mới/tìm kiếm, thời gian chờ trang nguồn và xếp hàng. Làm mới tự động hiện tại có khung thời gian ngày đêm, không thể theo giải thích cũ "ban đêm dừng hoàn toàn" mà phán đoán sự cố.
 
-Chỉ định thủ công đăng ký đang tạm dừng vẫn bổ sung tìm một lần được, tạm dừng cũng không thu hồi nhiệm vụ đã giao trình tải. Ngữ nghĩa đầy đủ xem [Đăng ký theo dõi](/subscribe).
+Chỉ định thủ công đăng ký đang tạm dừng vẫn bổ sung tìm một lần được, tạm dừng cũng không thu hồi nhiệm vụ đã giao trình tải. Ngữ nghĩa đầy đủ xem [Đăng ký theo dõi](/vi/subscribe).
 
 # Tải xuống, sắp xếp và thư viện
 
@@ -84,7 +84,7 @@ Xem trước là kế hoạch, không khóa quyền tập tin, dung lượng, m�
 
 ## Tập tin đã vào thư viện, trang vẫn hiển thị không tồn tại
 
-Kiểm tra riêng tập tin đích, mục của chính máy chủ media, trạng thái quét và phạm vi đồng bộ thư viện của MoviePilot. Máy chủ truy vấn thất bại nghĩa là chưa biết, không đồng nghĩa thư viện trống. Xem [Máy chủ media](/mediaserver).
+Kiểm tra riêng tập tin đích, mục của chính máy chủ media, trạng thái quét và phạm vi đồng bộ thư viện của MoviePilot. Máy chủ truy vấn thất bại nghĩa là chưa biết, không đồng nghĩa thư viện trống. Xem [Máy chủ media](/vi/mediaserver).
 
 ## Âm nhạc sai album hoặc bản nhạc không đầy đủ
 
@@ -94,7 +94,7 @@ Kiểm tra thẻ, CUE, thư mục, số bản nhạc và phiên bản phát hàn
 
 Nguyên nhân thường gặp là nguồn và đích khác hệ thống tập tin, bể lưu trữ hoặc gắn kết container riêng, không lập được hard link. Còn cần kiểm tra loại lưu trữ thực tế, quyền thư mục và xung đột đích.
 
-Theo [Thư mục và đường dẫn](/directories) kiểm tra gốc gắn kết chung và hệ thống tập tin thật trước, đừng đổi mọi lỗi liên kết thành "tự động sao chép" che giấu thay đổi dung lượng và chính sách. Hành vi tương thích tự động sao chép của V1 thời đầu chỉ áp dụng phiên bản lịch sử, xem [Ghi chú phát hành](/release).
+Theo [Thư mục và đường dẫn](/vi/directories) kiểm tra gốc gắn kết chung và hệ thống tập tin thật trước, đừng đổi mọi lỗi liên kết thành "tự động sao chép" che giấu thay đổi dung lượng và chính sách. Hành vi tương thích tự động sao chép của V1 thời đầu chỉ áp dụng phiên bản lịch sử, xem [Ghi chú phát hành](/release).
 
 # Giám sát thư mục không tự động sắp xếp tập tin
 
@@ -145,7 +145,7 @@ Kiểm tra image, mã nguồn, môi trường Python và tài nguyên có từ p
 
 # Tìm kiếm báo lỗi: `SitesHelper' object has no attribute 'async_get_indexers'`
 
-Trong V2 cũ có thể là chương trình chính và phiên bản tài nguyên không khớp. V3 hiện tại cũng cần kiểm tra tổ hợp chương trình chính và tài nguyên V3, không sao chép phiên bản tài nguyên tối thiểu cũ hoặc trộn `resources.v2`; cách sửa xem [Nâng cấp](/upgrade), [Trang nguồn](/site).
+Trong V2 cũ có thể là chương trình chính và phiên bản tài nguyên không khớp. V3 hiện tại cũng cần kiểm tra tổ hợp chương trình chính và tài nguyên V3, không sao chép phiên bản tài nguyên tối thiểu cũ hoặc trộn `resources.v2`; cách sửa xem [Nâng cấp](/upgrade), [Trang nguồn](/vi/site).
 
 # Gửi phản hồi hiệu quả
 

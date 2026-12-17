@@ -48,7 +48,7 @@ sysctl fs.inotify.max_user_watches
 sysctl fs.inotify.max_user_instances
 ```
 
-Đừng sao chép lệnh tinh chỉnh nhân máy chủ vào hệ không phải Linux hoặc trong container, cũng đừng vô điều kiện nâng giới hạn lên cực lớn. Hỗ trợ sự kiện của SMB, NFS, gắn kết ổ đĩa đám mây xem thêm [Thư mục và đường dẫn](/directories).
+Đừng sao chép lệnh tinh chỉnh nhân máy chủ vào hệ không phải Linux hoặc trong container, cũng đừng vô điều kiện nâng giới hạn lên cực lớn. Hỗ trợ sự kiện của SMB, NFS, gắn kết ổ đĩa đám mây xem thêm [Thư mục và đường dẫn](/vi/directories).
 
 # Trang nguồn
 
@@ -60,15 +60,15 @@ Phạm vi xác thực thay đổi theo cập nhật tài nguyên, lấy các m�
 
 ### Trình tải
 
-Kết nối tích hợp gồm qBittorrent, Transmission và rTorrent. Bật Web API / RPC tương ứng trước, đặt tài khoản, thư mục tải lưu bền vững, rồi kiểm tra kết nối từ MoviePilot. Trường cụ thể và ánh xạ đường dẫn xem [Kết nối trình tải](/downloaders).
+Kết nối tích hợp gồm qBittorrent, Transmission và rTorrent. Bật Web API / RPC tương ứng trước, đặt tài khoản, thư mục tải lưu bền vững, rồi kiểm tra kết nối từ MoviePilot. Trường cụ thể và ánh xạ đường dẫn xem [Kết nối trình tải](/vi/downloaders).
 
 ### Máy chủ media
 
-Dùng để hiển thị phát, chống trùng thư viện và làm mới sau khi vào thư viện, có thể chọn theo nhu cầu các loại phiên bản hỗ trợ như Emby, Jellyfin, Plex, 极影视, 飞牛影视, 绿联影视, Navidrome, Vyo. Năng lực từng dịch vụ khác nhau, âm nhạc cần chọn dịch vụ hỗ trợ âm nhạc, xem [Máy chủ media](/mediaserver).
+Dùng để hiển thị phát, chống trùng thư viện và làm mới sau khi vào thư viện, có thể chọn theo nhu cầu các loại phiên bản hỗ trợ như Emby, Jellyfin, Plex, 极影视, 飞牛影视, 绿联影视, Navidrome, Vyo. Năng lực từng dịch vụ khác nhau, âm nhạc cần chọn dịch vụ hỗ trợ âm nhạc, xem [Máy chủ media](/vi/mediaserver).
 
 ### CookieCloud
 
-Dùng để đồng bộ Cookie trang nguồn từ trình duyệt, có thể dùng dịch vụ từ xa được hỗ trợ hoặc dịch vụ tích hợp của MoviePilot. Phía trình duyệt vẫn cần cài [tiện ích CookieCloud](https://github.com/easychen/CookieCloud), duy trì địa chỉ dịch vụ, khóa người dùng và mật khẩu mã hóa đầu-cuối tương ứng. Đồng bộ không thay thế tài khoản trang nguồn và xác thực người dùng, xem [Trang nguồn](/site).
+Dùng để đồng bộ Cookie trang nguồn từ trình duyệt, có thể dùng dịch vụ từ xa được hỗ trợ hoặc dịch vụ tích hợp của MoviePilot. Phía trình duyệt vẫn cần cài [tiện ích CookieCloud](https://github.com/easychen/CookieCloud), duy trì địa chỉ dịch vụ, khóa người dùng và mật khẩu mã hóa đầu-cuối tương ứng. Đồng bộ không thay thế tài khoản trang nguồn và xác thực người dùng, xem [Trang nguồn](/vi/site).
 
 ### Trình quản lý Docker
 
@@ -78,7 +78,7 @@ Container đơn V3 dùng SQLite và bộ nhớ đệm trong tiến trình là b�
 
 ### Overseerr/Jellyseerr
 
-Khi cần nhiều người chọn phim, yêu cầu và phê duyệt, có thể đánh giá loại công cụ quản lý yêu cầu này, MoviePilot nối đăng ký theo dõi qua một phần giao diện tương thích Radarr/Sonarr. Kiểm chứng quy trình đầy đủ của chính MoviePilot trước, rồi mới nối phê duyệt bên ngoài, xem [Tích hợp bên ngoài](/integrations).
+Khi cần nhiều người chọn phim, yêu cầu và phê duyệt, có thể đánh giá loại công cụ quản lý yêu cầu này, MoviePilot nối đăng ký theo dõi qua một phần giao diện tương thích Radarr/Sonarr. Kiểm chứng quy trình đầy đủ của chính MoviePilot trước, rồi mới nối phê duyệt bên ngoài, xem [Tích hợp bên ngoài](/vi/integrations).
 
 ![seerr.png](/seerr.png)
 

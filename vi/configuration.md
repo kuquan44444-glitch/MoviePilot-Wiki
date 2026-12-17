@@ -63,7 +63,7 @@ Biến môi trường phù hợp cài đặt phải xác định trước khi kh
 
 `AUTH_SITE` và tham số chuyên trang do tài nguyên xác thực hiện tại quyết định. Ưu tiên dùng giao diện `Xác thực người dùng`, giao diện hiển thị động trang dùng được và tham số bắt buộc; đừng theo bảng trang cố định nhiều năm trước phán đoán hiện có hỗ trợ hay không.
 
-Cách biến môi trường vẫn áp dụng triển khai tự động, tên tham số và ý nghĩa lấy giao diện xác thực hiện tại và giải thích tài nguyên làm chuẩn. Tư cách xác thực và hiệu lực Cookie/API Key của một trang kiểm tra riêng, chi tiết xem [Cơ bản](/vi/basic), [Trang nguồn](/site).
+Cách biến môi trường vẫn áp dụng triển khai tự động, tên tham số và ý nghĩa lấy giao diện xác thực hiện tại và giải thích tài nguyên làm chuẩn. Tư cách xác thực và hiệu lực Cookie/API Key của một trang kiểm tra riêng, chi tiết xem [Cơ bản](/vi/basic), [Trang nguồn](/vi/site).
 
 ## Cài đặt cơ bản
 
@@ -186,7 +186,7 @@ Tình huống sử dụng và giải thích kênh xem [Trợ lý thông minh](/a
 
 ## Sắp xếp media
 
-Trang thư mục duy trì nguồn, đích, cách giám sát, cách sắp xếp và chế độ ghi đè. `MOVIE_RENAME_FORMAT`, `TV_RENAME_FORMAT`, `MUSIC_RENAME_FORMAT` ảnh hưởng đặt tên; luồng sắp xếp, hết thời gian nhiệm vụ, thử lại khi thất bại có tham số độc lập khác. Xem trước rồi thực thi, xem [Thư mục và đường dẫn](/directories), [Sắp xếp tập tin](/reorganize).
+Trang thư mục duy trì nguồn, đích, cách giám sát, cách sắp xếp và chế độ ghi đè. `MOVIE_RENAME_FORMAT`, `TV_RENAME_FORMAT`, `MUSIC_RENAME_FORMAT` ảnh hưởng đặt tên; luồng sắp xếp, hết thời gian nhiệm vụ, thử lại khi thất bại có tham số độc lập khác. Xem trước rồi thực thi, xem [Thư mục và đường dẫn](/vi/directories), [Sắp xếp tập tin](/reorganize).
 
 ## Nhận diện media
 
@@ -194,19 +194,19 @@ Trang thư mục duy trì nguồn, đích, cách giám sát, cách sắp xếp v
 
 ## Máy chủ media
 
-Tham số kết nối cấu hình ở trang kết nối, `MEDIASERVER_SYNC_INTERVAL` là mục liên quan khoảng đồng bộ toàn cục. Đồng bộ thư viện, yêu cầu quét và chuyển phát kiểm tra riêng, xem [Máy chủ media](/mediaserver).
+Tham số kết nối cấu hình ở trang kết nối, `MEDIASERVER_SYNC_INTERVAL` là mục liên quan khoảng đồng bộ toàn cục. Đồng bộ thư viện, yêu cầu quét và chuyển phát kiểm tra riêng, xem [Máy chủ media](/vi/mediaserver).
 
 ## Đăng ký theo dõi
 
-`SUBSCRIBE_MODE` chọn chế độ tự động lấy hoặc RSS, `SUBSCRIBE_SEARCH` và `SUBSCRIBE_SEARCH_INTERVAL` kiểm soát tìm kiếm chủ động, `LOCAL_EXISTS_SEARCH` liên quan kiểm tra media đã có. Làm mới và tìm kiếm không cùng chu kỳ, chi tiết xem [Đăng ký theo dõi](/subscribe).
+`SUBSCRIBE_MODE` chọn chế độ tự động lấy hoặc RSS, `SUBSCRIBE_SEARCH` và `SUBSCRIBE_SEARCH_INTERVAL` kiểm soát tìm kiếm chủ động, `LOCAL_EXISTS_SEARCH` liên quan kiểm tra media đã có. Làm mới và tìm kiếm không cùng chu kỳ, chi tiết xem [Đăng ký theo dõi](/vi/subscribe).
 
 ## Trang nguồn
 
-Chi tiết trang duy trì thông tin đăng nhập, RSS, độ ưu tiên và tham số kết nối. Mô phỏng trình duyệt, FlareSolverr... là năng lực tình huống đặc biệt, không đồng nghĩa mọi trang đều phải bật. Xem hỗ trợ tài nguyên hiện tại và loại lỗi, xem [Trang nguồn](/site).
+Chi tiết trang duy trì thông tin đăng nhập, RSS, độ ưu tiên và tham số kết nối. Mô phỏng trình duyệt, FlareSolverr... là năng lực tình huống đặc biệt, không đồng nghĩa mọi trang đều phải bật. Xem hỗ trợ tài nguyên hiện tại và loại lỗi, xem [Trang nguồn](/vi/site).
 
 ## Tìm kiếm & tải xuống
 
-Nguồn tìm kiếm toàn cục, quy tắc lọc và điều kiện đăng ký cụ thể cùng ảnh hưởng kết quả. Trình tải và thư mục duy trì qua trang tương ứng; kiểu thực tế và giá trị mặc định mục nâng cao như `SEARCH_RESOURCE_PAGES` xem chỉ mục. Lựa chọn thư mục hiện tại của tải thủ công xem [Tải xuống](/download).
+Nguồn tìm kiếm toàn cục, quy tắc lọc và điều kiện đăng ký cụ thể cùng ảnh hưởng kết quả. Trình tải và thư mục duy trì qua trang tương ứng; kiểu thực tế và giá trị mặc định mục nâng cao như `SEARCH_RESOURCE_PAGES` xem chỉ mục. Lựa chọn thư mục hiện tại của tải thủ công xem [Tải xuống](/vi/download).
 
 ## CookieCloud
 
@@ -214,7 +214,7 @@ Giao diện duy trì địa chỉ dịch vụ, khóa người dùng, mật khẩ
 
 ## Dịch vụ nền
 
-ID nhiệm vụ lấy danh sách điều phối hiện tại làm chuẩn, xem qua `moviepilot scheduler list`. `MP_SERVER_HOST` chỉ dịch vụ trung tâm ngoại vi, không phải địa chỉ API backend máy này, ranh giới liên quan xem [Tích hợp bên ngoài](/integrations).
+ID nhiệm vụ lấy danh sách điều phối hiện tại làm chuẩn, xem qua `moviepilot scheduler list`. `MP_SERVER_HOST` chỉ dịch vụ trung tâm ngoại vi, không phải địa chỉ API backend máy này, ranh giới liên quan xem [Tích hợp bên ngoài](/vi/integrations).
 
 ## Plugin
 
@@ -275,4 +275,4 @@ Triển khai lần đầu không bắt buộc. Khác biệt triển khai mới v
 - Webhook: `/api/v1/webhook?token=<API_TOKEN>&source=<tên-cấu-hình>`.
 - HTTP MCP: `/api/v1/mcp`, ưu tiên dùng đầu yêu cầu `X-API-KEY`.
 
-Kênh thông báo khác nhau không nhất định đều dùng cùng gọi ngược HTTP. Xác thực đầy đủ và phạm vi áp dụng xem [Tích hợp bên ngoài](/integrations), [Thông báo](/notification), [MCP](/mcp).
+Kênh thông báo khác nhau không nhất định đều dùng cùng gọi ngược HTTP. Xác thực đầy đủ và phạm vi áp dụng xem [Tích hợp bên ngoài](/vi/integrations), [Thông báo](/notification), [MCP](/mcp).

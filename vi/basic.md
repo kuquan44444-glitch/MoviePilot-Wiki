@@ -72,14 +72,14 @@ So với tìm được nhiều tài nguyên hơn, **MoviePilot thiên về tìm 
 
 Vì vậy tìm kiếm và đăng ký theo dõi ở chế độ mặc định của MoviePilot đều khớp; quá trình khớp là dựa vào metadata xác định tài nguyên này có phải phim điện ảnh hay phim truyền hình đó không, **nếu không phải hoặc đáng ngờ, tài nguyên đều bị lọc không dùng**; đây cũng là lý do nhiều người dùng MoviePilot tìm tài nguyên kết quả ít hơn tìm trực tiếp trên trang nguồn.
 
-Đương nhiên, MoviePilot cũng cung cấp cách không khớp mà tìm trực tiếp trang nguồn làm bổ sung tìm kiếm thủ công, cụ thể tham khảo giải thích chương [Tìm kiếm](/search).
+Đương nhiên, MoviePilot cũng cung cấp cách không khớp mà tìm trực tiếp trang nguồn làm bổ sung tìm kiếm thủ công, cụ thể tham khảo giải thích chương [Tìm kiếm](/vi/search).
 
 # Độ ưu tiên
 `Độ ưu tiên` là khái niệm cốt lõi trong MoviePilot, nhiều tình huống có cài đặt độ ưu tiên, ví dụ `độ ưu tiên trang nguồn`, `độ ưu tiên thư mục`, `độ ưu tiên quy tắc lọc`, `độ ưu tiên chiến lược phân loại`...
 
 Cần hiểu độ ưu tiên theo ngữ nghĩa từng cài đặt: cấu hình có thứ tự như thư mục thường ưu tiên dùng mục phía trước, giao diện hỗ trợ thì kéo thả điều chỉnh được. Quy tắc lọc tài nguyên khớp trước và điểm chất lượng lưu khi nâng cấp bản tốt hơn không cùng một loại số thứ tự, đừng so trực tiếp giá trị các trang khác nhau.
 
-- `Độ ưu tiên trang nguồn`: ở chế độ ưu tiên trang nguồn, ưu tiên tải tài nguyên của trang xếp phía trước, chi tiết tham khảo giải thích chương [Trang nguồn](/site).
-- `Độ ưu tiên thư mục`: ưu tiên khớp thư mục tải xuống và thư mục thư viện xếp phía trước, khớp là dùng, chi tiết tham khảo giải thích chương [Tải xuống](/download) và [Sắp xếp tập tin](/reorganize).
-- `Độ ưu tiên quy tắc lọc`: khớp lần lượt theo thứ tự ưu tiên quy tắc, lấy độ ưu tiên của quy tắc đầu tiên khớp đạt làm độ ưu tiên của tài nguyên này, tất cả không khớp thì tài nguyên bị lọc, chi tiết tham khảo giải thích chương [Đăng ký theo dõi](/subscribe).
+- `Độ ưu tiên trang nguồn`: ở chế độ ưu tiên trang nguồn, ưu tiên tải tài nguyên của trang xếp phía trước, chi tiết tham khảo giải thích chương [Trang nguồn](/vi/site).
+- `Độ ưu tiên thư mục`: ưu tiên khớp thư mục tải xuống và thư mục thư viện xếp phía trước, khớp là dùng, chi tiết tham khảo giải thích chương [Tải xuống](/vi/download) và [Sắp xếp tập tin](/reorganize).
+- `Độ ưu tiên quy tắc lọc`: khớp lần lượt theo thứ tự ưu tiên quy tắc, lấy độ ưu tiên của quy tắc đầu tiên khớp đạt làm độ ưu tiên của tài nguyên này, tất cả không khớp thì tài nguyên bị lọc, chi tiết tham khảo giải thích chương [Đăng ký theo dõi](/vi/subscribe).
 - `Độ ưu tiên chiến lược phân loại`: khớp từ trên xuống theo thứ tự cấu hình, khớp là dùng danh mục đó, chi tiết tham khảo giải thích chương [Nâng cao](/advanced).
