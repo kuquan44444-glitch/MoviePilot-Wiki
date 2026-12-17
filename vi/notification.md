@@ -21,7 +21,7 @@ Mẫu thông báo V3 có thể dùng `{{ instance_name }}` hiển thị tên má
 > 2, Nếu cùng loại tin nhắn cấu hình nhiều, địa chỉ yêu cầu gọi lại còn cần thêm tham số **&source=tên cấu hình**, trong đó tên cấu hình kiến nghị dùng tiếng Anh, nếu tên cấu hình là tiếng Trung hoặc tồn tại ký tự đặc biệt (như khoảng trắng), một số nền tảng (như WeChat doanh nghiệp) có thể cần mã hóa URL.
 3, Để tiện nhận diện và quản lý, kiến nghị thống nhất thêm tham số `source` trong mọi địa chỉ gọi lại, để bảo đảm phân biệt và gọi giữa các cấu hình rõ ràng hơn.
 4, Đường lấy API_TOKEN: Cài đặt -> Hệ thống -> Cài đặt cơ bản -> Mã API
-![api_token.jpg](/api_token.jpg)
+![Minh họa đường lấy API_TOKEN](/api_token.jpg)
 {.is-info}
 
 # Cách ly thông báo

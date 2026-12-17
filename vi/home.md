@@ -111,4 +111,4 @@ Trách nhiệm và lối vào kho mã của chương trình chính, frontend, pl
 
 > **https://movie-pilot.org**
 
-![仪表盘.png](/仪表盘.png)
+![Bảng điều khiển MoviePilot](/仪表盘.png)

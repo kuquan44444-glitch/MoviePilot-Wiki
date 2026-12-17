@@ -10,15 +10,15 @@ dateCreated: 2024-08-21T04:36:55.554Z
 
 ## 0. Công tác chuẩn bị
 1. Xin tài khoản đám mây Tencent, và mở dịch vụ cdn
-2. Xin WeChat doanh nghiệp, và tạo một ứng dụng ![Như hình](https://p.sda1.dev/18/858800e3a3d5d5f9bf788d50273e7b59/image.png)
+2. Xin WeChat doanh nghiệp, và tạo một ứng dụng ![Minh họa tạo ứng dụng WeChat doanh nghiệp](https://p.sda1.dev/18/858800e3a3d5d5f9bf788d50273e7b59/image.png)
 3. Một tên miền, đăng ký lưu trữ hay không đều được
 4. Chứng chỉ ssl (bắt buộc chọn)
 ## 1. Cấu hình cdn
 1. Đăng nhập đám mây Tencent, vào [trang quản lý cdn](https://console.cloud.tencent.com/cdn/domains)
 2. Bấm thêm tên miền, nhập tên miền tăng tốc, nếu đã đăng ký lưu trữ xin chọn tăng tốc trong nước, nếu không chọn tăng tốc ngoài nước
-3. Mục cấu hình khác như hình, kiến nghị thêm một quy tắc giới hạn lượng dùng (mỗi tháng 1G là đủ), phòng lưu lượng quá lớn dẫn tới số dư tài khoản không đủ, cũng có thể thêm giới hạn tần suất truy cập IP đơn phòng ngự một phần tấn công CC ![image.png](https://p.sda1.dev/18/a3756e3b08412d9c8623173b26542d1e/image.png)
+3. Mục cấu hình khác như hình, kiến nghị thêm một quy tắc giới hạn lượng dùng (mỗi tháng 1G là đủ), phòng lưu lượng quá lớn dẫn tới số dư tài khoản không đủ, cũng có thể thêm giới hạn tần suất truy cập IP đơn phòng ngự một phần tấn công CC ![Minh họa cấu hình khác của CDN Tencent](https://p.sda1.dev/18/a3756e3b08412d9c8623173b26542d1e/image.png)
 4. Cấu hình https và bản ghi CNAME, phân giải tên miền tới tên miền đám mây Tencent cung cấp, sau khi kiểm chứng thành công gửi là được
-5. Vào giao diện cấu hình về nguồn trong cấu hình tên miền tăng tốc, cấu hình tiêu đề yêu cầu HTTP về nguồn, thêm quy tắc, như hình ![X-Forwarded-For](https://p.sda1.dev/18/1b6baf8d5b5fc2821357a86acedc6570/image.png)
+5. Vào giao diện cấu hình về nguồn trong cấu hình tên miền tăng tốc, cấu hình tiêu đề yêu cầu HTTP về nguồn, thêm quy tắc, như hình ![Minh họa thêm quy tắc tiêu đề X-Forwarded-For](https://p.sda1.dev/18/1b6baf8d5b5fc2821357a86acedc6570/image.png)
 6. Sau khi cấu hình toàn bộ xong, chờ cấu hình tên miền tăng tốc có hiệu lực là được
 ## 2. Cấu hình WeChat doanh nghiệp
 1. Vào [hậu đài quản lý WeChat doanh nghiệp](https://work.weixin.qq.com/wework_admin/frame#apps), bấm quản lý ứng dụng, chọn ứng dụng vừa tạo

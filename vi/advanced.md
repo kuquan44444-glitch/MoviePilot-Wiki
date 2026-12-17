@@ -24,7 +24,7 @@ Quy tắc độ ưu tiên gồm: độ ưu tiên đăng ký theo dõi, độ ưu
  SPECSUB & !BLU & !DOLBY & 1080P > CNSUB & !BLU & !DOLBY & 1080P > SPECSUB & BLU & !DOLBY & 4K > CNSUB & !BLU & !DOLBY & 4K  
 ```
 
-![subscribe_rule.png](/subscribe_rule.png)
+![Ví dụ cấu hình quy tắc độ ưu tiên đăng ký theo dõi](/subscribe_rule.png)
 
 Trong đó quy tắc `phụ đề tiếng Trung` chỉ có hiệu lực với phim lẻ và phim bộ không phải của Trung Quốc.
 

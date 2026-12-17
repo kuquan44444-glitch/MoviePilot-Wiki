@@ -21,7 +21,7 @@ Sau khi đăng nhập có thể đổi mật khẩu trong `Cài đặt -> Ngư�
 - Đường dẫn tập tin nhật ký của V1, V2 là tập tin `logs/moviepilot.log` dưới thư mục ánh xạ tương ứng `/config`.
 - Có thể tìm từ khóa `超级管理员` (siêu quản trị viên) để định vị nhanh vị trí mật khẩu.
 
-![password.gif](/password.gif)
+![Minh họa mật khẩu ban đầu của người dùng quản trị](/password.gif)
 > Người dùng quản trị không dùng mật khẩu yếu! Không cần thiết thì đừng phơi ra mạng công cộng. Nếu bị đánh cắp quyền tài khoản quản lý sẽ dẫn đến rò rỉ dữ liệu nhạy cảm như Cookie trang nguồn!
 {.is-danger}
 

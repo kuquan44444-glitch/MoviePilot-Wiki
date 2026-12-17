@@ -62,4 +62,4 @@ Thay đổi chính:
 
 **So sánh thay đổi mục cài đặt:**
 
-![dir.png](/dir.png)
+![So sánh thay đổi mục cài đặt thư mục](/dir.png)

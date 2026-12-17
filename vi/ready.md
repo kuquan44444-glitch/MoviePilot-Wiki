@@ -80,7 +80,7 @@ Container đơn V3 dùng SQLite và bộ nhớ đệm trong tiến trình là b�
 
 Khi cần nhiều người chọn phim, yêu cầu và phê duyệt, có thể đánh giá loại công cụ quản lý yêu cầu này, MoviePilot nối đăng ký theo dõi qua một phần giao diện tương thích Radarr/Sonarr. Kiểm chứng quy trình đầy đủ của chính MoviePilot trước, rồi mới nối phê duyệt bên ngoài, xem [Tích hợp bên ngoài](/vi/integrations).
 
-![seerr.png](/seerr.png)
+![Giao diện Overseerr/Jellyseerr](/seerr.png)
 
 # Danh sách trước khi cài đặt
 
